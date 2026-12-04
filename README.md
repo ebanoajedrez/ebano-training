@@ -11,9 +11,8 @@ ningún servidor.
 
 ## De dónde sale esto
 
-Soy delegado de la Federación Tinerfeña de Ajedrez y llevo el entrenamiento de los chavales del
-**Club de Ajedrez Ébano**. En el local no hay un wifi decente y no todas las familias quieren pagar
-una suscripción a una plataforma de ajedrez. Quería una app que un crío pudiera abrir en el móvil de
+Soy monitor de ajedrez y llevo el entrenamiento de los chicos y chicas  del
+**Club de Ajedrez Ébano**. Quería una app que un canterano pudiera abrir en el móvil de
 su casa, sin datos y sin registrarse, con los ejercicios y el motor ya dentro.
 
 No soy programador: soy aficionado a la IA y a la tecnología. He dirigido el desarrollo describiendo
@@ -43,7 +42,7 @@ herramientas; los fallos de criterio son míos.**
 
 ## Qué quiero conseguir
 
-Que un club modesto entrene con las mismas herramientas que uno grande, sin pagar por alumno y sin
+Que un club entrene con herramientas unificadas en una misma app, sin pagar por alumno y sin
 depender de la conexión del local. Por eso es **software libre**: si mañana el club desaparece o yo
 dejo de mantenerlo, cualquiera puede coger el código y seguir.
 
