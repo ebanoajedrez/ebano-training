@@ -1,7 +1,7 @@
 # ÉbanoTraining — Propuesta de proyecto
 
 **Versión:** 0.1 · 29 de noviembre de 2026
-**Autor:** propuesta técnica para Jesús F. (delegado, Federación Tinerfeña de Ajedrez)
+**Autor:** propuesta técnica para Jesús F. (monitor de ajedrez, Club de Ajedrez Ébano)
 **Estado:** documento para discutir, no cerrado
 
 ---

@@ -11,8 +11,8 @@ ningún servidor.
 
 ## De dónde sale esto
 
-Soy monitor de ajedrez y llevo el entrenamiento de los chicos y chicas  del
-**Club de Ajedrez Ébano**. Quería una app que un canterano pudiera abrir en el móvil de
+Soy monitor de ajedrez del **Club de Ajedrez Ébano** (Tenerife) y llevo el entrenamiento de los
+chicos y chicas del club. Quería una app que un canterano pudiera abrir en el móvil de
 su casa, sin datos y sin registrarse, con los ejercicios y el motor ya dentro.
 
 No soy programador: soy aficionado a la IA y a la tecnología. He dirigido el desarrollo describiendo
@@ -99,7 +99,7 @@ repositorio: pesan cientos de MB y se descargan desde la app o desde *Releases*.
 
 | Pieza | Quién | Licencia |
 |---|---|---|
-| App Android | Club de Ajedrez Ébano, dirigido por su delegado | AGPL-3.0 |
+| App Android | Club de Ajedrez Ébano, hecha por su monitor de ajedrez | AGPL-3.0 |
 | [Maia-3](https://github.com/CSSLab/maia3) (5M y 23M) | CSSLab, Universidad de Toronto | AGPL-3.0 |
 | [Stockfish](https://stockfishchess.org/) | Los Stockfish developers | GPL-3.0 |
 | [chesslib](https://github.com/bhlangonijr/chesslib) | bhlangonijr | Apache-2.0 |

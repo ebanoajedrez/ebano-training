@@ -2,9 +2,8 @@
 
 ## Quién ha hecho esto
 
-**Club de Ajedrez Ébano** (Tenerife), a través de su delegado en la Federación Tinerfeña de Ajedrez:
-la idea, las decisiones, las pruebas en el emulador y la corrección del rumbo. El club presta su
-nombre y su escudo.
+**Club de Ajedrez Ébano** (Tenerife), a través de su monitor de ajedrez: la idea, las decisiones, las
+pruebas en el emulador y la corrección del rumbo. El club presta su nombre y su escudo.
 
 **Desarrollo asistido por IA**: [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous
 Research), que escribe el código, compila, prueba en el emulador y saca capturas a partir de lo que se

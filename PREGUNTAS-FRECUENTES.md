@@ -66,5 +66,5 @@ Abre un *issue* en el repositorio con: qué hacías, qué esperabas y qué pasó
 Si es de un ejercicio, el número de ejercicio ayuda mucho.
 
 **¿Quién lo mantiene?**
-El club, con el delegado al frente. Es un proyecto pequeño: si quieres ayudar, mira
+El club, con su monitor de ajedrez al frente. Es un proyecto pequeño: si quieres ayudar, mira
 [CONTRIBUTING.md](CONTRIBUTING.md).
