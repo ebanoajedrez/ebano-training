@@ -48,7 +48,7 @@ dejo de mantenerlo, cualquiera puede coger el código y seguir.
 
 ## Instalación
 
-**En el móvil (lo normal):** descarga el APK `arm64` de la sección *Releases*, instálalo (Android te
+**En el móvil (lo normal):** [descarga el APK `arm64`](../../releases/latest) de la sección *Releases*, instálalo (Android te
 pedirá permitir apps de origen desconocido) y abre la app. La primera vez descarga sola lo que
 necesita; si no hay wifi, pulsa «Seguir sin descargar» y hazlo luego desde Ajustes ⚙.
 
@@ -111,6 +111,12 @@ repositorio: pesan cientos de MB y se descargan desde la app o desde *Releases*.
 | Desarrollo asistido por IA | [Hermes Agent](https://hermes-agent.nousresearch.com/), Nous Research | — |
 
 Los créditos completos están en [CREDITOS.md](CREDITOS.md).
+
+## ¿Quieres probarla?
+
+Hay una guía para quien va a testearla, con la lista de lo que conviene probar y cómo contar los
+fallos: **[PROBADORES.md](PROBADORES.md)**. Para repartirla en el club, el QR y el cartel están en
+`difusion/`.
 
 ## Licencia
 
