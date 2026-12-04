@@ -1,0 +1,174 @@
+package es.ebano.training
+
+import android.app.Activity
+import android.app.AlertDialog
+import android.os.Bundle
+import android.widget.Button
+import android.widget.CheckBox
+import android.widget.EditText
+import android.widget.TextView
+import android.widget.Toast
+import java.io.File
+import java.util.concurrent.Executors
+
+/**
+ * Ajustes: quién juega (nombre, FIDE ID y sus Elo), sonidos y la descarga inicial de todo
+ * —modelos de Maia, red de análisis y biblioteca de ejercicios— para poder entrenar sin conexión.
+ */
+class AjustesActivity : Activity() {
+
+    companion object {
+        /** El paquete de ejercicios del club, en Drive. */
+        const val BIBLIOTECA_URL = Preparacion.BIBLIOTECA_URL
+    }
+
+    private lateinit var nombre: EditText
+    private lateinit var fide: EditText
+    private lateinit var clasico: EditText
+    private lateinit var rapido: EditText
+    private lateinit var blitz: EditText
+    private lateinit var estadoFide: TextView
+    private lateinit var estadoDescargas: TextView
+    private val io = Executors.newSingleThreadExecutor()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_ajustes)
+
+        nombre = findViewById(R.id.nombre)
+        fide = findViewById(R.id.fide)
+        clasico = findViewById(R.id.eloClasico)
+        rapido = findViewById(R.id.eloRapido)
+        blitz = findViewById(R.id.eloBlitz)
+        estadoFide = findViewById(R.id.estadoFide)
+        estadoDescargas = findViewById(R.id.estadoDescargas)
+        findViewById<CheckBox>(R.id.sonidos).isChecked =
+            getSharedPreferences("ajustes", MODE_PRIVATE).getBoolean("sonidos", true)
+
+        val p = Perfil.leer(this)
+        nombre.setText(p.nombre)
+        fide.setText(p.fide)
+        clasico.setText(if (p.clasico > 0) p.clasico.toString() else "")
+        rapido.setText(if (p.rapido > 0) p.rapido.toString() else "")
+        blitz.setText(if (p.blitz > 0) p.blitz.toString() else "")
+
+        findViewById<Button>(R.id.btnBuscarFide).setOnClickListener { buscarFide() }
+        findViewById<Button>(R.id.btnGuardar).setOnClickListener { guardar() }
+        findViewById<Button>(R.id.btnDescargarTodo).setOnClickListener { descargarTodo() }
+        mirarQueFalta()
+    }
+
+    private fun buscarFide() {
+        val id = fide.text.toString().trim()
+        if (id.isEmpty()) {
+            Toast.makeText(this, "Escribe antes el FIDE ID", Toast.LENGTH_SHORT).show()
+            return
+        }
+        estadoFide.text = "Buscando $id en la lista de la FIDE…"
+        io.execute {
+            val ficha = Fide.buscar(id)
+            runOnUiThread {
+                if (ficha == null) {
+                    estadoFide.text = "No se pudo consultar (sin conexión o el ID no existe). " +
+                        "Escribe los datos a mano."
+                    return@runOnUiThread
+                }
+                if (ficha.nombre.isNotBlank()) nombre.setText(ficha.nombre)
+                if (ficha.clasico > 0) clasico.setText(ficha.clasico.toString())
+                if (ficha.rapido > 0) rapido.setText(ficha.rapido.toString())
+                if (ficha.blitz > 0) blitz.setText(ficha.blitz.toString())
+                estadoFide.text = "${ficha.nombre} · clásico ${ficha.clasico} · " +
+                    "rápido ${ficha.rapido} · blitz ${ficha.blitz}"
+            }
+        }
+    }
+
+    private fun guardar() {
+        val datos = Perfil.Datos(
+            nombre = nombre.text.toString(),
+            fide = fide.text.toString(),
+            clasico = clasico.text.toString().toIntOrNull() ?: 0,
+            rapido = rapido.text.toString().toIntOrNull() ?: 0,
+            blitz = blitz.text.toString().toIntOrNull() ?: 0
+        )
+        Perfil.guardar(this, datos)
+        getSharedPreferences("ajustes", MODE_PRIVATE).edit()
+            .putBoolean("sonidos", findViewById<CheckBox>(R.id.sonidos).isChecked)
+            .apply()
+        Toast.makeText(this, "Guardado", Toast.LENGTH_SHORT).show()
+        finish()
+    }
+
+    /** Qué hay ya descargado y qué falta. */
+    private fun mirarQueFalta() {
+        val maia = Modelos.disponibles(this).isNotEmpty()
+        val red = Modelos.red(this) != null
+        val biblioteca = Biblioteca.existe(this)
+        estadoDescargas.text = buildString {
+            append(if (maia) "✓ Maia" else "✗ Maia")
+            append("   ")
+            append(if (red) "✓ Análisis" else "✗ Análisis")
+            append("   ")
+            append(if (biblioteca) "✓ Ejercicios" else "✗ Ejercicios")
+            append("\n")
+            append(
+                if (maia && red && biblioteca) "Ya está todo: se puede entrenar sin conexión."
+                else "Descarga lo que falta ahora (unos 270 MB) y después ya no hace falta internet."
+            )
+        }
+    }
+
+    /** Descarga seguida de lo que falte: Maia 23M, red de Stockfish y la biblioteca del club. */
+    private fun descargarTodo() {
+        val faltantes = ArrayList<String>()
+        if (Modelos.disponibles(this).isEmpty()) faltantes.add("Maia 23M")
+        if (Modelos.red(this) == null) faltantes.add("análisis")
+        if (!Biblioteca.existe(this)) faltantes.add("ejercicios")
+        if (faltantes.isEmpty()) {
+            Toast.makeText(this, "No falta nada por descargar", Toast.LENGTH_SHORT).show()
+            return
+        }
+        AlertDialog.Builder(this)
+            .setTitle("Descargar todo")
+            .setMessage("Se van a descargar: ${faltantes.joinToString(", ")}.\n\n" +
+                "Son unos 270 MB en total y solo se hace una vez.")
+            .setPositiveButton("Descargar") { _, _ -> lanzarDescargas() }
+            .setNegativeButton("Ahora no", null)
+            .show()
+    }
+
+    private fun lanzarDescargas() {
+        findViewById<Button>(R.id.btnDescargarTodo).isEnabled = false
+        io.execute {
+            Preparacion.ejecutar(
+                this,
+                progreso = { texto, hecho, total ->
+                    runOnUiThread { estadoDescargas.text = "$texto: " + porcentaje(hecho, total) }
+                },
+                fin = { fallos ->
+                    runOnUiThread {
+                        findViewById<Button>(R.id.btnDescargarTodo).isEnabled = true
+                        mirarQueFalta()
+                        if (fallos > 0) {
+                            Toast.makeText(
+                                this,
+                                "Alguna descarga no terminó. Revisa la conexión y vuelve a intentarlo.",
+                                Toast.LENGTH_LONG
+                            ).show()
+                        }
+                    }
+                }
+            )
+        }
+    }
+
+    private fun porcentaje(hecho: Long, total: Long): String =
+        if (total > 0) "%.0f %% (%d de %d MB)".format(
+            100.0 * hecho / total, hecho / 1048576, total / 1048576
+        ) else "%d MB".format(hecho / 1048576)
+
+    override fun onDestroy() {
+        super.onDestroy()
+        io.shutdown()
+    }
+}

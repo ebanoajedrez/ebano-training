@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <path id="arcTop" d="M 182 548 A 330 330 0 0 1 842 548" fill="none"/>
+    <path id="arcBottom" d="M 176 548 A 336 336 0 0 0 848 548" fill="none"/>
+    <g id="star5">
+      <path d="M 0 -54 L 12.7 -17.5 L 51.4 -16.7 L 20.6 6.7 L 31.8 43.7 L 0 22 L -31.8 43.7 L -20.6 6.7 L -51.4 -16.7 L -12.7 -17.5 Z"/>
+    </g>
+    <g id="spark4">
+      <path d="M 0 -17 C 1.4 -5.6 5.6 -1.4 17 0 C 5.6 1.4 1.4 5.6 0 17 C -1.4 5.6 -5.6 1.4 -17 0 C -5.6 -1.4 -1.4 -5.6 0 -17 Z"/>
+    </g>
+  </defs>
+
+  <g fill="#000000" stroke="none" font-family="DejaVu Sans" font-weight="bold">
+
+    <!-- dos estrellas, como el escudo del club -->
+    <use href="#star5" x="438" y="96"/>
+    <use href="#star5" x="586" y="96"/>
+
+    <!-- aros -->
+    <circle cx="512" cy="548" r="404" fill="none" stroke="#000000" stroke-width="15"/>
+    <circle cx="512" cy="548" r="386" fill="none" stroke="#000000" stroke-width="7"/>
+    <circle cx="512" cy="548" r="288" fill="none" stroke="#000000" stroke-width="7"/>
+
+    <!-- destellos laterales -->
+    <use href="#spark4" x="180" y="548"/>
+    <use href="#spark4" x="844" y="548"/>
+
+    <!-- nombre en arco superior -->
+    <text font-size="86" letter-spacing="7" text-anchor="middle">
+      <textPath href="#arcTop" startOffset="50%">ÉBANOTRAINING</textPath>
+    </text>
+
+    <!-- leyenda en arco inferior -->
+    <text font-size="39" letter-spacing="11" text-anchor="middle">
+      <textPath href="#arcBottom" startOffset="50%">CLUB AJEDREZ ÉBANO</textPath>
+    </text>
+
+    <!-- caballo y rey sobre la línea -->
+    <text x="330" y="700" font-size="268" text-anchor="start">♞</text>
+    <text x="500" y="700" font-size="300" text-anchor="start">♚</text>
+    <line x1="296" y1="702" x2="728" y2="702" stroke="#000000" stroke-width="9"/>
+  </g>
+</svg>

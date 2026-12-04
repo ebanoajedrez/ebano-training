@@ -1,0 +1,79 @@
+package es.ebano.training
+
+import com.github.bhlangonijr.chesslib.Side
+import com.github.bhlangonijr.chesslib.Square
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
+import org.junit.Test
+import java.io.File
+
+/**
+ * Análisis de punta a punta en la JVM contra el Stockfish del escritorio:
+ * evalúa, clasifica, calcula precisión y escribe el informe.
+ */
+class AnalisisTest {
+
+    private val motorEscritorio = File("/home/jfebles/Documentos/Planilla2PGN/engines/stockfish/stockfish")
+
+    @Test
+    fun `el informe de una partida corta tiene las secciones y números`() {
+        assumeTrue("falta stockfish", motorEscritorio.exists())
+        val p = Partida()
+        listOf(
+            Square.E2 to Square.E4, Square.E7 to Square.E5,
+            Square.G1 to Square.F3, Square.B8 to Square.C6,
+            Square.F1 to Square.B5, Square.G8 to Square.F6
+        ).forEach { (d, h) -> p.jugarDesdeHasta(d, h) }
+
+        MotorStockfish(motorEscritorio.absolutePath, 8).use { motor ->
+            val r = Analisis(p, motor).ejecutar()
+            assertEquals(6, r.jugadas.size)
+            assertTrue("precisión blanca ${r.precisionBlancas}", r.precisionBlancas in 40.0..100.0)
+            assertTrue("precisión negra ${r.precisionNegras}", r.precisionNegras in 40.0..100.0)
+            assertEquals(Side.WHITE, r.jugadas.first().color)
+
+            val texto = Informe.markdown(
+                r,
+                linkedMapOf("White" to "Blancas", "Black" to "Negras", "Result" to "*", "Event" to "Prueba")
+            )
+            assertTrue(texto.contains("## Los números"))
+            assertTrue(texto.contains("## Tu patrón de error"))
+            assertTrue(texto.contains("## Plan para la próxima semana"))
+        }
+    }
+
+    @Test
+    fun `la ganancia y la precision siguen la formula de lichess`() {
+        assertEquals(50.0, Analisis.ganancia(0), 0.01)
+        assertTrue(Analisis.ganancia(300) > 70.0)
+        assertTrue(Analisis.ganancia(-300) < 30.0)
+        assertTrue(Analisis.precision(0.0) > 99.0)
+        assertTrue(Analisis.precision(30.0) < 30.0)
+        assertEquals("error grave", Analisis.clasificar(25.0))
+        assertEquals("buena", Analisis.clasificar(1.0))
+    }
+
+    @Test
+    fun `los comentarios traen hechos comprobados`() {
+        assumeTrue("falta stockfish", motorEscritorio.exists())
+        val pgn = File("/home/jfebles/Documentos/Ajedrez-PGN/partida-socas-rodriguez-2026-01-31.pgn")
+        assumeTrue("falta la partida de prueba", pgn.exists())
+        val leido = Pgn.leer(pgn.readText())!!
+        val partida = Partida()
+        leido.cabeceras.forEach { (k, v) -> }
+        partida.cargar(leido.tokens)
+
+        MotorStockfish(motorEscritorio.absolutePath, 8).use { motor ->
+            val r = Analisis(partida, motor).ejecutar()
+            val conHechos = r.jugadas.filter { it.detalle.isNotEmpty() }
+            println("jugadas con comentario: ${conHechos.size} de ${r.jugadas.size}")
+            r.jugadas.filter { it.clasificacion != "buena" }.take(8).forEach {
+                println("  ${it.numero}${if (it.color == Side.WHITE) "." else "..."} ${it.san} ${it.marca} -> ${it.detalle}")
+            }
+            assertTrue("todos los errores deberían llevar comentario",
+                r.jugadas.filter { it.clasificacion == "error" || it.clasificacion == "error grave" }
+                    .all { it.detalle.isNotEmpty() })
+        }
+    }
+}

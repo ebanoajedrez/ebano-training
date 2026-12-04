@@ -1,0 +1,591 @@
+[Event "ATAQUES AL ENROQUE: * ATAQUES AL ENROQUE: Conceptos generales:"]
+[Date "2022.07.05"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "* ATAQUES AL ENROQUE: Conceptos generales:"]
+[ChapterURL "https://lichess.org/study/5slkkG08/4inv2rPn"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[FEN "2n1r1k1/1b3p2/4p1p1/1p1pP3/rb1P2P1/3BQN2/q2B1PK1/3R3R b - - 12 30"]
+[SetUp "1"]
+[UTCDate "2022.07.05"]
+[UTCTime "19:26:31"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ 1º Lo principal que debe poseer quien ataca es ventaja en espacio en el centro del tablero, lo que equivale a decir que debe dominar mayor número de casillas que el adversario.
+
+2º Poseer un peón en "e5" contra un peón en "e6" adversario es una de las posiciones típicas de ataque sobre el enroque.
+
+3º La importancia del principio anterior está en que el peón en "e5" elimina de la casilla "f6" al caballo adversario, pieza que defiende casi definitivamente todo ataque sobre el enroque.
+
+4º Hay que dominar alguna diagonal sobre el enroque y debe poseerse, en la generalidad de los casos, el propio caballo en "f3";
+
+5º La existencia del alfil rey, que es el alfil más agresivo, pues ataca el punto "h7" enemigo;
+
+6º Esto puede completarse y hasta reemplazarse con la posesión de las columnas abiertas sobre el enroque adversario;
+
+7º Cuando esto no es posible, se debe reemplazar con la colocación de las torres en la tercera línea. Esto para los ataques por medio de piezas, cuando los peones del que ataca permanecen inmóviles, que es el tipo de ataque rápido, del que vamos a ocuparnos;
+
+8º El dominio de las casillas "f6", "g6" y "h6" asegura el éxito de cualquier ataque;
+
+9º El dominio de la quinta horizontal, especialmente la colocación de un caballo en "f5", "g5" o "h5", y en ese mismo orden de importancia;
+
+10º Finalmente, ventaja material móvil en la zona donde se desarrolla el ataque. } 30... Kf8 31. Qg5 { [%csl Gf4,Ge7][%cal Ge3g5,Gg5e7,Gf8e7] } 31... Rd8 32. Rh8+ Kg7 33. Qf6# *
+
+
+[Event "Ataque al Enroque (configuración inicial de peones): Ejemplo Mieses/N.N. (1900), Apertura Vienesa"]
+[Site "https://lichess.org/study/5J5645tK/BKTrfbUc"]
+[Date "2022.06.11"]
+[White "Mieses"]
+[Black "Anónimo"]
+[Result "1-0"]
+[Annotator "https://lichess.org/@/BeaPresidenta"]
+[Variant "Standard"]
+[ECO "C27"]
+[Opening "Vienna Game: Stanley Variation, Monster Declined"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 1"]
+[ChapterURL "https://lichess.org/study/5slkkG08/NbQxuWBt"]
+[UTCDate "2022.06.11"]
+[UTCTime "10:11:00"]
+[Orientation "white"]
+
+1. e4 (1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3) 1... e5 2. Nc3 (2. Nf3 Nf6 3. Nxe5 (3. Nc3 Nc6 4. Bc4 (4. Bb5 Bb4 5. Bxc6 Bxc3 (5... dxc6 6. Nxe5 Qe7 7. Nf3 Nxe4 8. Nxe4 Qxe4+ 9. Qe2 Qxe2+ 10. Kxe2 Bg4) 6. Bxd7+) 4... Bc5 5. d3 d6 6. Bg5 Bg4) 3... Nxe4 (3... Nc6) (3... Qe7) 4. Qe2 Qe7) 2... Nf6 3. Bc4 { [%csl Ge4][%cal Gf6e4] } 3... Nxe4 { Antigua variante de las negras con la apertura vienesa, que tiene el defecto de sacar el caballo de su punto natural de "f6". Este es el primer hilo sutil de que se posesiona Mieses para ganar la partida. } { [%csl Ge4][%cal Gf6e4] } 4. Qh5 { Más agresivo que 4. Cxe4, por la réplica 4. .... d5, haciendo un tenedor. } { [%cal Gh5f7] } (4. Nxe4 d5 5. Bb3 (5. Ng3 dxc4) 5... dxe4) 4... Nd6 { Apoya el punto "f7", ataca el alfil y remedia la situación, pero tiene un defecto fundamental: aleja al caballo de la casilla "f6" y lo compromete para el caso de un eventual enroque. } { [%csl Gf7,Gc4][%cal Gd6f7,Gd6c4] } 5. Bb3 { [%cal Gc4b3] } 5... Be7 { [%cal Gb3f7,Gh5f7] } 6. d3 { [%cal Gc1h6] } 6... O-O? { Esta jugada equivale a un desafio, viola varios de los principios esbozaddos en el capítulo anterior. El caballo no está en f6 y la obstruccion del caballo impide el avance del d. } { [%csl Gh7,Gf6][%cal Gf6h5,Gf6h7] } 7. Nf3 { [%csl Gg5][%cal Gf3g5,Gh5h7] } 7... Nc6 { [%csl Gf6,Gg1][%cal Ge1g1,Gc6d4,Gc6b4] } 8. Ng5 { Las blancas preparan el procedimiento clásico para atacar. Ahora mediante la aplicación del principio noveno (dominio de la quinta horizontal), comienza el ataque, que luego derivará hacia otros típicos temas de ofensiva sobre el enroque. } { [%cal Gh5h7] } 8... h6 { Las negras se ven obligadas a acentuar su debilidad } (8... Bxg5 9. Bxg5 { [%csl Gf6][%cal Gf7f6,Gb3g8] } 9... Qe8 10. Qg4 { [%cal Gg5h6,Gh6f8,Gg4g8] }) (8... a6 9. Qxh7# { [%cal Gh7g8,Gg5h7] }) 9. h4! { Otro método típico. Ahora se apoya el caballo sacrificándolo, pero para conseguir abrir la columna "h" y permitir que, a cambio de un caballo perdido, entre a actuar la torre. } { [%csl Gh4][%cal Gh6g5] } (9. Qg6 { [%csl Gg5][%cal Gh6g5] } 9... a6 (9... Bxg5 10. Bxg5 Qxg5 11. Qxg5 hxg5) 10. Qh7#) (9. Nf3) (9. Nge4 { [%csl Ge4][%cal Gg5e4] }) 9... Ne8 { Las negras tratan de reparar la falla estratégica. Procuran situar el caballo en "f6" para rechazar la ofensiva y además facilitan el eventual avance del peón "d6", lo que permitirá que el alfil dama actúe. } { [%csl Gh5,Gf6][%cal Ge8f6,Gf6h5] } (9... hxg5 { [%cal Gh4g5,Gh1h8] } 10. hxg5 g6 (10... Bxg5 11. Qh7# (11. Qh8# { [%csl Gh8,Gh7][%cal Gh7h8] })) 11. Qh7#) (9... Bxg5 10. hxg5 { [%csl Gg5] } 10... hxg5 { [%cal Gh5h7] } (10... g6 11. Qxg6+ { [%csl Gg8][%cal Gg6g8] }) 11. Qh7#) 10. Nd5! { Planeando la combinación clásica } { [%cal Ge8f6,Gd5f6] } 10... Nf6 { Las negras han logrado llevar el caballo a "f6", pero ya es tarde. Ahora Mieses apela también a un recurso clásico en este tipo de posiciones, que basa su éxito en el principio octavo. Entregará la dama en la casilla "g6", para abrir la diagonal larga al alfil y preparar un mate magnífico } { [%csl Gf6] } 11. Qg6!! { La superioridad en espacio y la racional disposicion de las piezas en el ataque hacen posible esta jugada aparentemente sorprende, pero que no lo es para quien se compenetre en los principios esbozados. } { [%csl Gg6][%cal Gf7g6] } (11. Nxf6+ { [%csl Gf6,Gh5][%cal Gd5f6,Gf6h5] } 11... Bxf6) 11... fxg6 { Mate en 2 } { [%cal Gd5e7,Gg8h8,Gb3g8] } (11... a6 12. Nxf6+ { [%cal Gg7f6,Gg6g8] } 12... Bxf6 13. Qh7# { [%cal Gg6h7] }) (11... Kh8 { [%cal Gg5f6] } 12. Nxf7+ { [%cal Gf7d8,Gf7h8] } 12... Rxf7 13. Qxf7) (11... Nxd5 { [%cal Gf6d5] } 12. Qh7#) (11... b6 12. Nxf6+ { [%cal Gf6g8] } 12... Bxf6 13. Qh7# { [%csl Gh7][%cal Gg5h7] }) (11... hxg5 12. Nxf6+ Bxf6 13. hxg5 { [%csl Gh7][%cal Gg6h7,Gb3g8] }) (11... d6 { [%csl Gg6][%cal Gd5f6,Gg6h7] } 12. Nxf6+ Bxf6 13. Qh7#) 12. Nxe7+ { A la descubierta } { [%csl Gh8][%cal Gg8h8] } (12. Nxf6+ { [%csl Gh7][%cal Gg8h7,Gf6h7,Gg5h7] } 12... Kh8) 12... Kh8 13. Nxg6# { 1-0 White wins by checkmate. } { [%cal Gg6h8,Gg5h7,Gb3g8] } 1-0
+
+
+[Event "ATAQUES AL ENROQUE: (*) GUÍA PARA ATACAR EL ENROQUE EN 5 PASOS:"]
+[Date "2022.06.23"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "(*) GUÍA PARA ATACAR EL ENROQUE EN 5 PASOS:"]
+[ChapterURL "https://lichess.org/study/5slkkG08/GylNOBkK"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[UTCDate "2022.06.23"]
+[UTCTime "23:41:37"]
+[Orientation "white"]
+
+{ * Articulo recomendado: https://thezugzwangblog.com/guia-principiante-para-atacar-enroque/ } *
+
+
+[Event "Ajedrez lÃ³gico jugada a jugada"]
+[Site "Viena"]
+[Date "1899"]
+[Round "El ataque en el flanco de rey. Partida nÂ°6"]
+[White "Zeissi"]
+[Black "Walthoffen"]
+[Result "0-1"]
+[TimeControl "900+15"]
+[TimeControl "900+15"]
+[Annotator "https://lichess.org/@/Ugalde"]
+[Variant "Standard"]
+[ECO "C63"]
+[Opening "Ruy Lopez: Schliemann Defense, Schönemann Attack"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "1. Mejora Posicional de nuestras piezas contra el enroque rival . EJEMPLO"]
+[ChapterURL "https://lichess.org/study/5slkkG08/4JZ0xIdd"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ El ajedrez no se puede jugar nunca de forma automática. Incluso principios tan importantes como enrocarse deben ser evaluados siempre, tomando en consideración la posición específica que se juega.
+
+Por tanto es indispensable que se verifique el momento adecuado para enrocarse, porque a pesar de ser un movimiento típico en la apertura, no siempre es un buen momento para enrocar.
+
+Así ocurre en la sexta partida reseñada por Chernev, en que el enroque prematuro y el descuido del centro dan grandes oportunidades a las negras. } 1. e4 e5 2. Nf3 Nc6 3. Bb5 { [%csl Ge5][%cal Gc6e5] } 3... f5 { [%csl Gf5][%cal Ge4f5] } 4. d4 { [%csl Gd4][%cal Gd2d4] } (4. exf5 { [%cal Gc8f5] } 4... d6) 4... fxe4 5. Nxe5 Nxe5 6. dxe5 c6! 7. Bc4 Qa5+ 8. Nc3 { [%csl Gc3][%cal Gb1c3] } 8... Qxe5 9. O-O { [%csl Gh2,Gg2,Gf2][%cal Ge4f3] } 9... d5! { [%csl Gc4][%cal Gc6e4,Gd5c4] } 10. Bb3 Nf6 { [%csl Gf6][%cal Gf6g4,Gc8g4] } 11. Be3 { [%csl Gf8,Gd6][%cal Gf8d6] } 11... Bd6! { [%cal Gf8d6,Gd6h2] } (11... Be7) (11... Bb4) 12. g3 { [%csl Gg4][%cal Gc8g4] } (12. f4 exf3 { [%csl Ge3][%cal Ge5e3] } 13. Rxf3 { [%cal Ge5h2] } (13. Qxf3 Qxh2+ 14. Kf2) 13... Qxh2+ 14. Kf1 { [%cal Gh2h1] } (14. Kf2)) (12. Qh5+) 12... Bg4! { [%csl Gd1][%cal Ge8c8,Gg4d1,Gf6g4] } (12... Bh3 13. Re1) (12... O-O) (12... Bd7) (12... h5 { [%csl Gh4][%cal Gh5h4] }) (12... Ng4) 13. Qd2 { [%cal Gc8g4] } (13. Bf4 Bxd1) (13. f3 { [%cal Gf2f3] } 13... Bxf3 14. Rxf3 exf3 15. Qxf3) (13. Qxg4 { [%csl Gg4][%cal Gd1g4] } 13... Nxg4) (13. a3 Bf3) 13... Bf3 { [%cal Gf3h1] } (13... Bh3 { [%csl Gg2][%cal Gh3g2] } 14. Rfd1 (14. Rfe1 Qf5 15. f4 { [%csl Gf2][%cal Gf5f2] }) 14... Qf5 15. f4 { [%csl Gf2,Gg2][%cal Gd2g2] }) (13... Nh5 14. a3 Nxg3 15. hxg3 { [%csl Gg3][%cal Ge5g3] }) 14. Bf4 { [%csl Ge5] } 14... Qf5! { [%cal Gf5h3,Gh3g2] } (14... Qh5 15. h4 { [%cal Gh5g4,Gg4h3,Gh3g2] } (15. Bxd6 Qh3 16. Ne2 Qg2#) (15. Nd1 { [%cal Gd1e3] } 15... Qh3 { [%cal Gh3g2] } 16. Ne3 { [%cal Gf4d6] } 16... Bxf4 (16... Ng4 17. Nxg4 (17. Bxd6 Nxe3 (17... Qxh2# { [%csl Gh2][%cal Gg4h2] }) 18. fxe3 { [%cal Gd2g2] }) 17... Qg2#) 17. gxf4) 15... Qg4 { [%csl Gg4,Gh3][%cal Gg4h3] } (15... g5 16. Bxg5 { [%cal Gg5f6] } (16. hxg5 { [%cal Gh4g5,Gh5h3] } 16... Qh3)) (15... Bxf4 16. Qxf4) 16. Bxd6 (16. Kh2 { [%cal Gg4h3] }) 16... Qh3) (14... Qe6 { [%csl Gd6][%cal Gf4d6] } 15. Bxd6 Qxd6) 15. Nd1 (15. Bxd6 { [%cal Gf5h3,Gh3g2,Gf4d6] } 15... Qh3 16. Rfe1 Qg2# { [%csl Gf3,Ge4][%cal Ge4g2] }) (15. h4 { [%csl Gg2][%cal Gf5h3,Gh3g2] } 15... Qh3 { [%csl Gh3][%cal Gh3g2] } 16. Qe1 (16. Rfc1 { [%csl Gf1][%cal Gh3f1] } 16... Qg2#) 16... Qg2#) 15... Qh3 { [%csl Gg2][%cal Gh3g2] } (15... Bxf4 16. Qxf4 { [%cal Gf5f4] } (16. gxf4 Qg4# { [%cal Gg4g2] })) 16. Ne3 { [%csl Ge1][%cal Gf6g4,Gf1e1] } 16... Ng4 (16... Qg2+ 17. Nxg2) 17. Rfc1 (17. Nxg4 { [%cal Ge3g4] } 17... Qg2#) (17. Rfe1 { [%csl Gg4] } 17... Qxh2+ { [%cal Gg4h2] } 18. Kf1 Qh1#) (17. Rfd1 { [%csl Gf1][%cal Gg1f1] }) (17. Rab1 Qxh2# { [%cal Gh2g1,Gg4h2] }) (17. a3 Qxh2# { [%cal Gg4h2,Gh2g1,Gh2g2] } (17... Nxe3 18. fxe3)) 17... Qxh2+ { 0-1 White resigns. } { [%csl Gf1][%cal Gg1f1] } (17... Nxe3 18. fxe3 { [%csl Gg2][%cal Gh3g2] } (18. Qxe3 Qg2#)) 18. Kf1 Qh1# { [%csl Gf1,Gf3,Gh3,Gg4,Ge4] } 0-1
+
+
+[Event "Ajedrez lÃ³gico jugada a jugada"]
+[Site "BerlÃ­n"]
+[Date "1907"]
+[Round "El ataque en el flanco del rey. Partida nÂ°1"]
+[White "Von Scheve"]
+[Black "Teichmann"]
+[Result "0-1"]
+[TimeControl "900+15"]
+[Annotator "https://lichess.org/@/Ugalde"]
+[Variant "Standard"]
+[ECO "C53"]
+[Opening "Italian Game: Classical Variation, Closed Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "2. Sacrificio de piezas para destrucción del Enroque corto. EJEMPLO"]
+[ChapterURL "https://lichess.org/study/5slkkG08/b7WcqWB4"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Es fundamental es que nuestras primeras jugadas nos permitan sacar nuestras piezas a las mejores posiciones disponibles, es decir, hacia el centro del tablero donde tienen más movimientos, les quitan casillas a las piezas rivales y dificultan la coordinación ofensiva y defensiva del oponente.
+Del mismo modo, un error típico es comenzar el ataque sin las suficientes piezas. A veces solo llevamos uno o dos atacantes, cuando, lo deseable es que todas o, al menos, la mayor parte de las piezas se involucren y estén coordinadas para ¡atacar la posición enemiga!. } 1. e4 e5 2. Nf3! { [%csl Ge5][%cal Gf3e5] } 2... Nc6! { [%cal Gc6e5] } (2... d6 { [%csl Gd6] } 3. Bb5+ c6 { [%csl Gb5][%cal Gc6b5] } (3... Bd7 { [%csl Gd7][%cal Gb5d7] }) (3... Nc6)) (2... f6 3. Nxe5 fxe5 4. Qh5+ { [%cal Gh5e8] } 4... Ke7 (4... g6 5. Qxe5+ { [%csl Gh8][%cal Ge5e8,Ge5h8] } 5... Qe7 { [%cal Ge5e7] } (5... Be7 6. Qxh8) (5... Ne7 6. Qxh8) 6. Qxh8 Qxe4+ { [%csl Gd1][%cal Ge1d1] } 7. Kd1 { [%csl Gc3,Ge4][%cal Gb1c3,Gc3e4] } (7. Be2 { [%csl Gg2][%cal Ge4g2] })) 5. Qxe5+ Kf7 6. Bc4+ { [%cal Gc4f7] } 6... Kg6 7. Qf5+ Kh6 8. d3+ { [%csl Gh6][%cal Gc1h6] } 8... g5 9. h4 { [%cal Gh4g5] }) (2... Qe7 { [%cal Ge7e5] } 3. Bc4) (2... Qf6 { [%csl Gf6] }) 3. Bc4 (3. Bd3) (3. Be2 { [%cal Gf1e2] }) (3. Bb5 { [%cal Gf1c4,Gc4f7,Gc4b5,Gb5c6] } 3... a6 4. Ba4 (4. Bxc6 bxc6 5. Nxe5 { [%cal Gf3e5] }) 4... b5 5. Bb3) 3... Bc5 { [%cal Gc5f2,Ge1f2] } 4. c3 { [%csl Ge7][%cal Gd2d4,Gd8e7] } (4. Ng5 Qxg5) 4... Qe7 { [%csl Ge4][%cal Ge7e4] } 5. O-O (5. d4 { [%cal Ge7e1] } 5... exd4 { [%cal Gc3d4] } 6. cxd4 Qxe4+ { [%cal Ge4e1] } 7. Qe2 Qxe2+ 8. Kxe2 Nxd4+ { [%cal Gd4e2] }) 5... d6 { [%cal Gc8g4] } 6. d4 Bb6 (6... exd4 7. cxd4 Bb6 8. Nc3 { [%csl Ge4,Gd4,Gc4] }) 7. a4 { [%cal Ga4a5,Ga5b6] } 7... a6 { [%csl Ga7][%cal Gb6a7,Ga4a5] } (7... h6 8. a5 Nxa5 { [%csl Gc4][%cal Ga5c4] } 9. Rxa5 Bxa5) (7... Nf6 { [%csl Ga5][%cal Ga4a5] } 8. a5 Nxa5 { [%cal Ga1a5,Gb6a5] } (8... Bxa5 9. Rxa5 Nxa5 10. Qa4+ Nc6 11. d5 { [%csl Gc6][%cal Gd5c6,Ga4e8] }) 9. Rxa5 Bxa5 10. Qa4+ { [%csl Ga5][%cal Ga4e8,Ga4a5] } 10... Bd7 11. Qxa5) 8. a5 { [%cal Gc6a5,Gb6a5] } 8... Ba7 (8... Nxa5 9. Qa4+ (9. Rxa5 Bxa5 10. Qa4+ { [%cal Ga4e8,Ga4a5] } 10... Bd7 11. Qxa5) 9... Nc6 (9... Bd7) 10. d5 Bd7 11. dxc6 Bxc6 (11... bxc6) 12. Qb3) (8... Bxa5 9. Rxa5 Nxa5 10. Qa4+ Nc6 11. d5 { [%csl Gc6][%cal Gd5c6] }) 9. h3 Nf6 { [%csl Gf6,Ge4][%cal Gf6e4] } 10. dxe5 (10. Bg5 { [%cal Gg5e7] }) (10. Be3 { [%csl Gd4][%cal Ge3d4] }) (10. Re1 { [%cal Ge1e4,Gf6e4] }) 10... Nxe5 (10... dxe5) 11. Nxe5 { [%csl Gf3][%cal Gd6e5,Ge7e5] } (11. Qd3 { [%csl Gd3][%cal Ge5d3] }) (11. Nbd2 Nxc4 12. Nxc4 Nxe4 13. Re1 { [%csl Ge7][%cal Ge1e7] }) 11... Qxe5 { [%csl Ge5] } (11... dxe5 { [%csl Ge4][%cal Gf6e4] } 12. Re1 { [%cal Ge1e4] }) 12. Nd2 Bxh3! 13. gxh3 Qg3+! (13... Qg5+ 14. Kh2 { [%cal Gf1g1,Gg1g5] } (14. Kh1 Qh4 { [%csl Gh3][%cal Gh4h3] } 15. Qf3 { [%cal Gf3h3] }) 14... Qf4+ 15. Kg2) (13... O-O 14. Nf3 { [%csl Ge5][%cal Gf3e5] }) 14. Kh1 Qxh3+ { [%csl Gf2][%cal Gh3h1] } 15. Kg1 { [%csl Gg3][%cal Gh3g3] } 15... Ng4 { [%csl Gg4][%cal Gf6g4] } (15... Qg3+ 16. Kh1 Qh3+ 17. Kg1 { [%csl Gg4][%cal Gf6g4] } 17... Qg3+ (17... Ng4 18. Nf3 { [%csl Gh2][%cal Gf3h2] }) 18. Kh1) 16. Nf3 { [%csl Gg2,Gh2] } (16. Qxg4 Qxg4+) 16... Qg3+ (16... Bxf2+ 17. Rxf2 Nxf2 18. Kxf2 { [%csl Gh3] }) (16... Qh2+ 17. Nxh2) (16... Nxf2 17. Rxf2 Bxf2+ (17... Qg3+ { [%csl Gg2][%cal Gf2g2] } 18. Kf1 (18. Kh1 Qxf2 (18... Bxf2 19. Qg1 { [%csl Gg1][%cal Gf2g1] } (19. Be2 Qh3+ 20. Nh2))) 18... Qxf2#) 18. Kxf2 { [%csl Gh3,Gf2,Gc2,Gb1][%cal Gf2e3,Ge3d3,Gd3c2,Gc2b1] }) 17. Kh1 Bxf2 { 0-1 White resigns. } (17... Qh3+ { [%csl Gh3][%cal Gg3h3] } 18. Kg1 { [%csl Gh2][%cal Gh3h2,Gf3h2] } (18. Nh2 { [%cal Gf3h2] } 18... Qxh2#) 18... Qg3+ 19. Kh1 Qh3+ (19... Bxf2 { [%csl Gf2,Gg1][%cal Gf2g1] } 20. Rxf2 (20. Be2 Qh3+ { [%csl Gg1][%cal Gh1g1] } 21. Nh2 Qxh2#)) 20. Kg1) (17... Nxf2+ 18. Rxf2 Bxf2 { [%csl Gh1][%cal Gg3g1] } 19. Qf1 (19. Be2 Qh3+ 20. Nh2)) 18. Rxf2 (18. Rg1 Qh3+ { [%csl Gh3][%cal Gh3h1] } (18... Bxg1 19. Qxg1 (19. Nxg1 Qh2#) 19... Nf2+ (19... Qh3+ 20. Nh2) (19... Qxf3+) 20. Qxf2 Qxf2) 19. Nh2 Qxh2#) (18. Be2 Qh3+ 19. Nh2 Qxh2#) (18. Qe2 { [%csl Ge2] } 18... Qh3+ { [%cal Gh3h1] } 19. Nh2 Qxh2# { [%csl Gh2] }) (18. Bxf7+ { [%csl Gf7][%cal Gc4f7] } 18... Kxf7 (18... Kf8 { [%csl Gf8][%cal Ge8f8] } 19. Rxf2 (19. Qe2 Qh3+ 20. Nh2 Qxh2#)) 19. Qb3+ Ke7 20. Bg5+ { [%cal Gg5e7] } 20... Kd7 21. Qf7+ Kc8) 18... Nxf2# 0-1
+
+
+[Event "Rated Rapid game"]
+[Site "https://lichess.org/H1aF3Irm"]
+[Date "2022.06.02"]
+[White "fernanmenn"]
+[Black "elimparablej"]
+[Result "1-0"]
+[WhiteElo "2053"]
+[BlackElo "2000"]
+[TimeControl "600+5"]
+[Termination "Normal"]
+[Variant "Standard"]
+[ECO "D20"]
+[Opening "Queen's Gambit Accepted"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "5. Ventaja de espacio y uso de columna para atacar el enroque rival. EJEMPLO"]
+[ChapterURL "https://lichess.org/study/5slkkG08/drZbTSmG"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[Orientation "white"]
+
+1. d4 { [%clk 0:10:00] } 1... d5 { [%clk 0:10:00] } 2. c4 { [%clk 0:10:03] } 2... dxc4 { [%clk 0:09:57] } 3. Nc3 { [%clk 0:10:06] } 3... e6 { [%clk 0:09:51] } 4. e4 { [%clk 0:10:04] } 4... Nf6 { [%csl Gd4,Ge4][%cal Gc3e4] [%clk 0:09:05] } 5. Bxc4 { [%clk 0:09:56] } 5... h6 { [%clk 0:08:37] } 6. a3 { [%clk 0:09:43] } 6... Nc6 { [%clk 0:08:12] } 7. Nf3 { [%clk 0:09:46] } 7... a6 { [%clk 0:07:31] } 8. O-O { [%csl Gd4,Ge4,Gc4,Gc3,Gf3,Gf1,Gg1] [%clk 0:09:48] } 8... b5 { [%cal Gb5c4] [%clk 0:07:31] } 9. Be2 { [%clk 0:09:24] } 9... Be7 { [%csl Ge7] [%clk 0:07:20] } 10. b4 { [%clk 0:09:19] } 10... O-O { [%clk 0:07:10] } 11. Be3 { [%clk 0:09:00] } 11... Bb7 { [%clk 0:06:42] } 12. Qc2 { [%csl Ge4][%cal Gc2e4,Gc3e4] [%clk 0:08:43] } 12... Qe8 { [%csl Ge8][%cal Gd8e8] [%clk 0:05:30] } 13. h3 { [%clk 0:08:44] } 13... Na7 { [%clk 0:04:58] } 14. Rad1 { [%clk 0:08:24] } 14... c6 { [%clk 0:04:57] } 15. Bd3 { [%csl Gh7,Gd3,Ge3][%cal Gd3h7,Gc2h7,Ge3h6] [%clk 0:08:18] } 15... Nc8 { [%clk 0:04:48] } 16. Qc1 { [%csl Gh6][%cal Ge3h6] [%clk 0:08:12] } 16... h5 { [%csl Gh6][%cal Ge3h6] [%clk 0:03:50] } (16... Nb6 17. Bxh6 gxh6 18. Qxh6 Rd8 (18... Rc8 19. Ng5 { [%csl Gh7][%cal Gh6h7] }) 19. e5 { [%csl Ge5,Gh7][%cal Gh6h7,Gd3h7] } 19... Nfd7 { [%cal Gd3h7] } (19... Nfd5 20. Qh7#) 20. Ng5 (20. Qh7# { [%cal Gd3h7] })) (16... a5 17. Bxh6 gxh6 18. Qxh6 { [%csl Gg5][%cal Gf3g5] }) (16... Rb8 { [%csl Gh6] } 17. Bxh6 gxh6 18. Qxh6 { [%csl Ge5][%cal Ge4e5,Gf3g5] } 18... Ra8 19. Ng5 Rb8 20. e5 Nh7 21. Qxh7#) 17. Bb1 { [%csl Gc2][%cal Gc1c2,Gc2h7] [%clk 0:07:47] } (17. Bh6 Qd7 18. Bxg7 { [%csl Gd3] } 18... Kxg7 19. Qg5+ (19. e5 Ne8) 19... Kh8 20. e5 Ng8 21. Qxh5+ { [%csl Gh7][%cal Gh5h7] }) 17... a5 { [%clk 0:03:52] } 18. Qc2 { [%clk 0:07:37] } 18... g6 { [%clk 0:03:36] } (18... Nb6 19. e5 { [%csl Ge5][%cal Ge4e5] } 19... Nfd7 20. Qh7# { [%csl Gh7][%cal Gb1h7] }) (18... e5 { [%csl Ge5][%cal Gd4e5] }) (18... a4 19. e5 { [%csl Ge5][%cal Ge4e5] } 19... Nd7 20. Qh7#) (18... axb4 { [%csl Gb1,Gc2,Gh7][%cal Gb1h7] } 19. e5 { [%csl Gf6][%cal Ge5f6] } 19... Nd5 20. Qh7#) 19. Bc1 { [%csl Gc1] [%clk 0:07:02] } (19. e5 Nd7 (19... Nd5 { [%csl Gh7][%cal Gc2h7] }) 20. Qxg6+ fxg6) (19. Bh6 { [%cal Gh6f8] }) (19. Nh4 { [%csl Gg6][%cal Gh4g6,Ge8g6] }) 19... axb4 { [%clk 0:03:29] } 20. axb4 { [%clk 0:07:05] } 20... Bxb4 { [%clk 0:02:58] } 21. e5 { [%csl Gf6,Gh7][%cal Gf6h7] [%clk 0:06:44] } (21. Bh6 Nh7) 21... Nd5 { [%csl Gc3][%cal Gd5c3] [%clk 0:02:41] } 22. Nxd5 { [%clk 0:06:28] } (22. Ne4) 22... cxd5 { ¿Qué debería jugar el blanco para abrir la diagonal b1-h7 para atacar mejor al rey enrocado? } { [%clk 0:02:47] } 23. g4 { [%clk 0:06:32] } (23. Bh6) (23. Nh4 { [%csl Gg6][%cal Gh4g6] } 23... Ra7 24. Nxg6 fxg6 25. Qxg6+ Qxg6 26. Bd2 (26. Bxg6)) (23. Bg5 f5 (23... Ne7 24. Bf6 { [%csl Gc1,Gh6,Gh8][%cal Gc2c1,Gc1h6,Gh6h8] } 24... Nf5 25. Qc1 Rc8 26. Qf4 { [%csl Gf5][%cal Gb1f5] }) 24. exf6 { [%cal Gf8f6,Gg5f6] }) 23... hxg4 { [%clk 0:02:38] } (23... Ra7 24. gxh5 gxh5 25. Qh7#) (23... Kg7 24. gxh5 gxh5 25. Qh7# { [%csl Gf6][%cal Gg7f6,Ge5f6] }) (23... Nb6 24. gxh5 { [%csl Gh5][%cal Gg6h5] } 24... gxh5 25. Qh7#) 24. hxg4 { [%cal Gh1h8] [%clk 0:06:31] } 24... Qc6 { [%csl Gc2][%cal Gc6c2,Gb1g6] [%clk 0:02:42] } 25. Qe2 { [%csl Ge2][%cal Gc2e2] [%clk 0:06:30] } (25. Qxc6 Bxc6) 25... Qc4 { [%cal Gc4e2] [%clk 0:02:28] } 26. Bd3 { [%cal Gd3c4] [%clk 0:06:29] } 26... Qa2 { [%clk 0:02:28] } 27. Bd2 { [%csl Gd2][%cal Gd2b4,Ga2e2] [%clk 0:06:28] } 27... Ra4 { [%cal Ga4b4] [%clk 0:01:48] } (27... Bxd2 28. Rxd2 { [%cal Gd2a2] }) 28. Qe3 { [%csl Ge3,Gh6][%cal Ge3h6] [%clk 0:06:22] } 28... Rd8 { [%cal Gg8f8,Gf8e8] [%clk 0:00:48] } 29. Qh6 { [%csl Gh6,Gg5,Gf7][%cal Gf3g5,Gh6h7,Gh7f7] [%clk 0:06:22] } (29. Kg2 Re8 30. Rh1) (29. Qf4 Kf8) 29... Bf8 { [%cal Gf8h6] [%clk 0:00:50] } 30. Qg5 { [%csl Gg5,Gd8][%cal Gh6g5,Gg5d8] [%clk 0:06:15] } (30. Qh1) (30. Qh4 { [%csl Gh7][%cal Gf3g5,Gh4h7] }) 30... Ne7 { [%csl Gb1][%cal Gb5b1] [%clk 0:00:47] } 31. Bxb5 { [%clk 0:05:55] } 31... Raa8 { ¿Qué debería jugar ahora el bando blanco para proseguir con su ataque aprovechando la columna abierta en h? } { [%csl Gg5,Ga8][%cal Gg1g2,Ga4a8] [%clk 0:00:48] } 32. Kg2 { [%clk 0:05:38] } (32. Qh4) (32. Qf6 Bg7 (32... Qa3) 33. Qxe7) (32. Nh4) 32... Ba6 { [%csl Ga6][%cal Gb5a6] [%clk 0:00:41] } (32... f6 { [%cal Gf6e5] } 33. Qxf6) 33. Bxa6 { [%clk 0:05:36] } 33... Rxa6 { [%clk 0:00:25] } 34. Rh1 { [%csl Gh4][%cal Gg5h4,Gh4h7] [%clk 0:05:35] } (34. Qf6 Nc6 35. Rh1) 34... Qa3 { ¿Qué jugar con blancas ahora para proseguir con el ataque? } { [%csl Ga3,Ge7,Gg7][%cal Ga3e7,Gf8g7] [%clk 0:00:14] } 35. Qh4 { [%csl Gh7][%cal Gh4h7] [%clk 0:05:14] } (35. Qf6 Bg7 { [%csl Ge7][%cal Ga3e7] }) 35... Bg7 { [%cal Gd2g5] [%clk 0:00:14] } 36. Bg5 { [%clk 0:04:09] } (36. Qh7+ Kf8 37. Bh6 { [%cal Gh6g7] } 37... Bxh6 38. Rxh6 { [%cal Gh7h8] }) (36. Bh6 Bxh6 (36... Kf8 37. Bxg7+ Kxg7 38. Qh7+ Kf8 39. Qh8+ Ng8 40. Ng5 { [%cal Gg5f7] }) 37. Qxh6) (36. Ng5 Kf8 37. Nh7+ Ke8 { [%cal Gh7f6] }) (36. Qh8+ Bxh8) 36... Rd7 { [%clk 0:00:14] } (36... Ra7) (36... Nc6 { [%csl Gd8][%cal Gg5d8] }) 37. Qh7+ { [%csl Gh7][%cal Gh4h7,Gg8f8] [%clk 0:04:01] } (37. Bf6 Bxf6 (37... Kf8 38. Bxg7+ (38. Qh8+ Bxh8 39. Rxh8+ Ng8) 38... Kxg7 (38... Ke8 39. Qh8+) 39. Qh8#) 38. exf6 Nc8 39. Qh8#) 37... Kf8 { [%clk 0:00:18] } 38. Bf6 { [%csl Gf6][%cal Gf7f6] [%clk 0:03:36] } 38... Bxf6 { [%clk 0:00:10] } (38... Ke8 39. Qxg7) 39. exf6 { [%clk 0:03:37] } 39... Ke8 { [%csl Gc7][%cal Ge8d8,Gd8c7] [%clk 0:00:11] } (39... Nc8 40. Qh8# { [%cal Gh8d8] }) (39... Ng8 40. Qg7+ Ke8 41. Qxg8+ Qf8 42. Qxf8+ Kxf8 43. Rh8# { [%cal Gh8d8,Gf6e7,Gf6g7] }) (39... Nc6 40. Qh8# { [%csl Gg7,Ge7][%cal Gh8d8,Gf6e7,Gf6g7] }) (39... Nf5 40. Qh8# { [%csl Gg7][%cal Gh8f8,Gf6e7,Gf6g7] }) 40. Qh8+ { [%clk 0:03:39] } 40... Ng8 { [%clk 0:00:08] } 41. Qxg8+ { [%csl Gf6] [%clk 0:03:43] } 41... Qf8 { [%clk 0:00:12] } 42. Qxf8+ { [%clk 0:03:43] } 42... Kxf8 { [%csl Gf8] [%clk 0:00:17] } 43. Rh8# { 1-0 White wins by checkmate. } { [%csl Gf6][%cal Gh1h8] [%clk 0:03:42] } 1-0
+
+
+[Event "Import"]
+[Site "https://lichess.org/VPB3Phac"]
+[Date "2023.05.09"]
+[White "Condori Corimayhua, Daniel Arturo"]
+[Black "Arapa Rivideneira, Leandro Gustavo"]
+[Result "0-1"]
+[WhiteElo "1804"]
+[BlackElo "1467"]
+[TimeControl "-"]
+[Termination "Unknown"]
+[Variant "Standard"]
+[ECO "C01"]
+[Opening "French Defense: Exchange Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "3. Atención a los movimientos de peón del enroque rival. EJEMPLO"]
+[ChapterURL "https://lichess.org/study/5slkkG08/9X5l4cC5"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[Orientation "black"]
+
+{ A veces nuestro rival es descuidado al mover sus peones, pero cuando es cuidadoso, debemos ser nosotros los que nos apresuremos a incentivar esos movimientos que debiliten su posición.
+
+Así ocurre en la siguiente partida, en que el blanco provoca movimientos de los peones del enroque enemigo para debilitar la posición e imponer su ataque. } 1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Bd6 5. Bd3 Ne7 6. c4 dxc4 7. Bxc4 O-O 8. Bg5 Nbc6 9. h3 Bf5 10. a3 Qd7 11. O-O Ng6 12. Re1 h6 13. Be3 Rad8 14. Nc3 a6 15. Rc1 Nce7 16. Bf1 Rfe8 17. d5 Nf4 18. Nd4 Nexd5 19. Nxf5 Qxf5 20. Bxf4 Nxf4 21. Qb3 Bc5 22. Rxe8+ Rxe8 23. Qxb7 Nxh3+ 24. Kh2 (24. Kh1) (24. gxh3 Qxf2+ 25. Kh1 Qg1#) 24... Nxf2 25. Qf3 Qg5 26. Rc2 Qh4+ 27. Kg1 Qh1# { 0-1 Black wins. } 0-1
+
+
+[Event "Ajedrez lÃ³gico jugada a jugada"]
+[Site "Bilin"]
+[Date "1930"]
+[Round "El ataque en el flanco de rey. Partida nÂ°11"]
+[White "Flohr"]
+[Black "Pitschak"]
+[Result "0-1"]
+[TimeControl "900+15"]
+[TimeControl "900+15"]
+[Annotator "https://lichess.org/@/Ugalde"]
+[Variant "Standard"]
+[ECO "A46"]
+[Opening "Indian Defense: Knights Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "4. Eliminar o desviar la pieza defensora. EJEMPLO"]
+[ChapterURL "https://lichess.org/study/5slkkG08/qbtZLL13"]
+[Orientation "black"]
+
+{ Mientras una pieza, usualmente el caballo o el alfil, se encuentra protegiendo el enroque del rival, la posibilidad de llevar un ataque con exito se reducen de forma significativa, por eso, al preparar nuestro asalto, un paso importante es eliminar o desviar la defensa del monarca rival.
+
+Esto nos lo ejemplifica Chernev en la siguiente partida en que se logra alejar al caballo defensor para llevar adelante el ataque en el fuerte del rey blanco. } 1. d4 Nf6 2. Nf3 e6 3. Nbd2 c5 { [%cal Gc7c5] } 4. e3 b6 5. Bd3 Bb7 { [%cal Gb7f3] } 6. O-O Be7 { [%csl Ge7][%cal Ge7f6,Gb7f3] } 7. c4 O-O 8. b3 d5 9. Qc2 Nc6 10. a3 cxd4 11. cxd5 Qxd5 { [%csl Gd5][%cal Gd8d5] } (11... Nxd5) 12. exd4 Nxd4 { [%cal Gd4c2,Gd4f3] } 13. Qb1 (13. Nxd4 Qxg2#) 13... Rfd8 { [%csl Gf3,Gg2][%cal Gd5g2] } (13... Nxf3+ 14. Nxf3 { [%csl Gf3,Gg2][%cal Gd5g2] }) 14. Ne1 (14. a4 Nxf3+ 15. Nxf3 Qxd3 { [%csl Gd3][%cal Gd5d3] } (15... Qd4) 16. Qxd3 Rxd3) (14. Bc2) 14... Qh5! (14... Qd6) (14... Bd6 { [%csl Gg3][%cal Gh2h3,Gg2g3] }) (14... Qxg2+ 15. Nxg2 Bxg2 16. Kxg2) 15. Bb2 Bd6 { ¿Porqué el negro realizó este movimiento? ¿Amenaza algo concreto? } 16. g3 { ¿Que jugar para seguir con la amenaza hacia el debilitado enroque corto de las blancas? } { [%csl Gf6] } (16. Bxd4 { [%csl Gd4][%cal Gb2d4] } 16... Qxh2#) (16. f4) (16. Nef3 Nxf3+ 17. Nxf3 Bxf3 { [%cal Gg2f3] } 18. gxf3) (16. h3) (16. f3 Qxh2+ 17. Kf2 { [%csl Gf2][%cal Gg1f2] }) 16... Ng4 (16... Qd5 { [%cal Gd5h1,Gb7d5] } 17. f3) (16... Qh3 { [%cal Gh3g2,Ge1g2] }) 17. h4 { Es momento de sacrificar, ¿que hacer para destruir el enroque y ganar? } { [%csl Gh2][%cal Gg3h4,Gd6h2,Gg1h2] } (17. Nef3 Nxf3+ 18. Nxf3 Bxf3) (17. h3 Qxh3 { [%cal Gd4f3,Ge1f3] } 18. Nef3 Nxf3+ 19. Nxf3 Bxf3 { [%csl Gh2,Gg2][%cal Gh3g2,Gh3h2] }) 17... Qxh4! { 0-1 White resigns. } (17... Qd5 18. f3) (17... Bxg3 18. fxg3) (17... Nxf2 18. Rxf2 Bxg3 { [%cal Gg3f2] }) (17... Qg5) 18. gxh4 (18. f3 { [%csl Gg1] } 18... Qh2# { [%cal Gh2f2] }) (18. Bxd4 Qh2#) (18. Qc1) (18. Qd1 Qh2#) 18... Bh2# { [%csl Gh2] } 0-1
+
+
+[Event "Rated Bullet game"]
+[Site "https://lichess.org/yPwMt9zs"]
+[Date "2022.07.21"]
+[White "AshEmerson21"]
+[Black "elimparablej"]
+[Result "1-0"]
+[WhiteElo "1620"]
+[BlackElo "1629"]
+[TimeControl "120+1"]
+[Termination "Normal"]
+[Variant "Standard"]
+[ECO "D00"]
+[Opening "Queen's Pawn Game: Accelerated London System"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "(*) TIP IMPORTANTE: Calcula las respuestas defensivas del rival"]
+[ChapterURL "https://lichess.org/study/5slkkG08/SY5PMufB"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Nunca debemos jugar sin atender los planes ofensivos y defensivos del rival.
+
+Muchos de los errores más graves en ajedrez ocurren porque nos emocionamos tanto con nuestra posición y nuestros planes, que olvidamos por completo las posibles respuesta de nuestro contrincante. } 1. d4 { [%clk 0:02:00] } 1... d5 { [%clk 0:02:00] } 2. Bf4 { [%clk 0:02:00] } 2... Nf6 { [%clk 0:01:59] } 3. e3 { [%clk 0:02:00] } 3... e6 { [%clk 0:02:00] } 4. Bd3 { [%clk 0:02:00] } 4... Bd6 { [%clk 0:02:01] } 5. Bg3 { [%clk 0:01:59] } 5... O-O { [%clk 0:02:00] } 6. Nf3 { [%clk 0:01:59] } 6... c5 { [%clk 0:02:01] } 7. c3 { [%clk 0:01:58] } 7... Qc7 { [%clk 0:02:00] } 8. Nbd2 { [%clk 0:01:57] } 8... Nbd7 { [%clk 0:02:00] } 9. Qe2 { [%clk 0:01:57] } 9... e5 { [%clk 0:02:01] } 10. dxe5 { [%clk 0:01:57] } 10... Nxe5 { [%clk 0:02:00] } 11. Nxe5 { [%clk 0:01:57] } 11... Bxe5 { [%clk 0:02:01] } 12. O-O-O { [%clk 0:01:55] } 12... a6 { [%csl Gc1][%cal Gd1c1,Gb7b5] [%clk 0:01:57] } 13. Nf3 { [%clk 0:01:53] } 13... Bd6 { [%clk 0:01:55] } 14. Bc2 { [%clk 0:01:52] } 14... b5 { [%csl Gb4][%cal Gb5b4] [%clk 0:01:54] } 15. Bh4 { [%clk 0:01:42] } 15... Be7 { [%clk 0:01:51] } 16. Bg3 { [%clk 0:01:38] } 16... Qb6 { [%clk 0:01:50] } 17. Ne5 { [%clk 0:01:31] } 17... a5 { [%clk 0:01:37] } 18. Bh4 { [%clk 0:01:12] } 18... b4 { [%clk 0:01:32] } 19. Bxf6 { [%clk 0:01:12] } 19... Bxf6 { [%clk 0:01:32] } 20. Nf3 { [%clk 0:01:09] } 20... bxc3 { [%clk 0:01:31] } 21. bxc3 { [%clk 0:00:57] } 21... Bxc3 { [%clk 0:01:32] } 22. Bb1 { [%clk 0:00:56] } (22. Rhf1 Qb2#) 22... Rb8 { [%cal Gb6b1] [%clk 0:01:27] } 23. Qc2 { Las blancas evitan el mate en b1, pero también atacan al peón de h7 para dar una mate. } { [%cal Gc2c3,Gc2h7] [%clk 0:00:38] } (23. a3 Qxb1# { [%cal Gb1c2,Gc2d2] }) (23. Rhf1 Qxb1# { [%cal Gb1c2,Gc1d2,Gc1b2] }) 23... d4 { [%clk 0:00:54] } (23... Qxb1+ 24. Qxb1 Rxb1+ 25. Kxb1) (23... g6 { [%cal Gc2h7] } 24. Qxc3 { [%csl Gc8][%cal Gb6b1] } 24... Qxb1+ 25. Kd2) (23... Bb2+ 24. Kd2 g6) (23... Qb2+ 24. Qxb2 Bxb2+ (24... Rxb2 { [%cal Gb2f2] } 25. Rxd5 Rxf2 26. Rxc5 Bb2+ 27. Kd1 Rxg2 (27... Rd8+ 28. Nd4 Bxd4 29. exd4 Rxd4+ 30. Ke1)) 25. Kc2 Bf5+ 26. Kd2 { [%cal Gf5b1] } 26... Be6) (23... Bd2+ 24. Rxd2) (23... Be6 24. Qxc3 Qxb1+ 25. Kd2) (23... Bg4) (23... Bf6 { [%cal Gc3f6] } 24. Qxh7# { [%csl Gh7] }) 24. Qxh7# { 1-0 White wins by checkmate. } { [%clk 0:00:37] } (24. exd4 cxd4) 1-0
+
+
+[Event "ATAQUES AL ENROQUE: (*) PARTIDAS INSTRUCTIVAS:"]
+[Date "2022.06.16"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "(*) PARTIDAS INSTRUCTIVAS:"]
+[ChapterURL "https://lichess.org/study/5slkkG08/HlbGmV4s"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[UTCDate "2022.06.16"]
+[UTCTime "23:46:44"]
+[Orientation "white"]
+
+{ (*) Partidas Recomendadas: https://lichess.org/F3WZBUaP } *
+
+
+[Event "ATAQUES AL ENROQUE: Partida Instructiva 1"]
+[Date "2022.06.24"]
+[White "Garry Kasparov"]
+[Black "Aficionado"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "D35"]
+[Opening "Queen's Gambit Declined: Exchange Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 1"]
+[ChapterURL "https://lichess.org/study/5slkkG08/3Mii8gjL"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[UTCDate "2022.06.24"]
+[UTCTime "18:15:41"]
+[Orientation "white"]
+
+1. d4 d5 2. c4 { [%csl Gc4][%cal Gc2c4] } 2... e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 { [%csl Ge4][%cal Gf6e4] } 6. Nf3 h6 7. Bd3 Nc6 8. O-O Bd7 9. Re1 Bb4 { [%csl Gd3] } 10. a3 { [%csl Gb4] } 10... Ba5 11. Bc2 { [%csl Gf6][%cal Gd1d3,Gd3h7,Ge8g8] } 11... O-O 12. e5 Nd5 13. Nxd5 exd5 14. b4 { [%csl Ge1][%cal Ga5e1] } (14. Qd3) 14... Bb6 { [%csl Gd4][%cal Gb6d4] } 15. Qd3 { [%csl Gh7][%cal Gd3h7] } 15... g6 { [%csl Gh6][%cal Gc1h6] } (15... f5 16. exf6 gxf6) 16. Bxh6 { [%cal Gh6f8] } (16. e6 { [%csl Ge6] } 16... fxe6 (16... Bxe6 17. Rxe6 fxe6 18. Qxg6+ Kh8 19. Qh7#) (16... Be8 17. e7 { [%cal Gc6e7] } (17. exf7+ Bxf7 { [%csl Gg6][%cal Gf7g6] }) (17. b5 Ne7) 17... Nxe7) 17. Qxg6+ Kh8 18. Qh7#) 16... Re8 17. Bg5 Bf5 { [%csl Gd3][%cal Gd7f5,Gf5d3] } (17... f6 18. Bxf6) (17... Qc8 18. Bf6 { [%cal Gf6h8,Gf6d8] }) 18. Qd2 { [%cal Gd3d2,Gg5d8] } 18... Qd7 19. Bf6 { [%cal Gg8f8] } 19... Kh7 { [%csl Gh4][%cal Gg5h4,Gh4h8,Gd2g5] } (19... Rad8) (19... Rac8 20. Qh6 { [%csl Gg7][%cal Gh6g7] }) (19... Qe6 20. Qh6 { [%cal Gh6h8] } 20... Qxf6 21. exf6 { [%csl Gg7][%cal Gh6g7] }) 20. Qg5 { [%csl Gh4][%cal Gg5h4,Gh4h8] } (20. Ng5+ Kg8 21. Nf3 { [%csl Gh6][%cal Gd2h6] } 21... Kh7) (20. Bxf5 gxf5 (20... Qxf5 21. Ng5+ Kg8)) 20... Bg4 { [%cal Gc2g6,Gg4h5] } (20... Rab8 21. Qh4+ Kg8 22. Qh8# { [%cal Gh8f8,Gf6h8] }) 21. Qh4+ { [%cal Gg4h5] } (21. Bxg6+ fxg6 22. Qh4+ Bh5) 21... Bh5 22. Qxh5+ { [%cal Gc2h7] } (22. Ng5+ Kg8) (22. Qg5 { [%cal Gg5h6,Gh7h6] }) 22... Kg8 23. Qh8# { [%cal Gf6h8] } 1-0
+
+
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/4kIOHuQt"]
+[Date "2022.05.04"]
+[White "elimparablej"]
+[Black "jesusch123"]
+[Result "1-0"]
+[WhiteElo "1856"]
+[BlackElo "1727"]
+[TimeControl "300+3"]
+[Termination "Normal"]
+[Variant "Standard"]
+[ECO "A01"]
+[Opening "Nimzo-Larsen Attack: Modern Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 2"]
+[ChapterURL "https://lichess.org/study/5slkkG08/LlKN8uvq"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[Orientation "white"]
+
+1. b3 { [%clk 0:05:00] } 1... e5 { [%clk 0:05:00] } 2. Bb2 { [%clk 0:05:02] } 2... d6 { [%clk 0:05:02] } 3. e4 { [%clk 0:05:02] } 3... Nc6 { [%clk 0:05:03] } 4. Ne2 { [%clk 0:04:54] } 4... Nf6 { [%clk 0:05:04] } 5. d3 { [%clk 0:04:55] } 5... Be7 { [%clk 0:05:06] } 6. Nd2 { [%clk 0:04:56] } 6... d5 { [%clk 0:05:08] } 7. g3 { [%cal Gg2g3,Gf1g2] [%clk 0:04:44] } 7... d4 { [%clk 0:05:10] } 8. Bg2 { [%clk 0:04:39] } 8... Bb4 { [%clk 0:05:10] } 9. O-O { [%csl Gf4][%cal Gf2f4] [%clk 0:04:36] } 9... Be6 { [%clk 0:05:10] } 10. f4 { [%cal Gf1f8] [%clk 0:04:35] } 10... Bg4 { [%cal Gg4d1] [%clk 0:05:10] } 11. h3 { [%clk 0:04:12] } 11... Bxe2 { [%clk 0:05:07] } 12. Qxe2 { [%clk 0:04:15] } 12... O-O { [%clk 0:05:08] } 13. Nc4 { [%cal Gc4e5,Gf4e5,Gc6e5] [%clk 0:04:07] } 13... Re8 { [%cal Ge8e5,Gc6e5] [%clk 0:05:04] } 14. f5 { [%csl Gf5][%cal Gf4f5] [%clk 0:04:07] } (14. fxe5 Nxe5 15. Nxe5 Rxe5) 14... b5 { [%clk 0:05:06] } 15. Nd2 { [%clk 0:03:55] } 15... Qd6 { [%clk 0:05:07] } 16. g4 { [%clk 0:03:52] } 16... h6 { [%csl Gg5][%cal Gg4g5] [%clk 0:05:01] } 17. Nf3 { [%cal Gh3h4,Gg4g5,Gh4g5] [%clk 0:03:27] } 17... Ba3 { [%clk 0:04:57] } 18. Bxa3 { [%clk 0:03:24] } 18... Qxa3 { [%clk 0:04:59] } 19. Nh2 { [%clk 0:02:16] } 19... b4 { [%clk 0:05:01] } 20. h4 { [%cal Gg4g5,Gh6g5,Gh4g5] [%clk 0:02:12] } 20... Nh7 { [%clk 0:05:00] } 21. Nf3 { [%csl Gg5][%cal Gg4g5,Gf3g5] [%clk 0:02:08] } 21... Nf6 { [%clk 0:05:01] } 22. Nd2 { [%clk 0:02:00] } 22... Qa6 { [%clk 0:04:28] } 23. g5 { [%cal Gh4g5] [%clk 0:01:58] } 23... hxg5 { [%clk 0:04:29] } 24. hxg5 { [%csl Gf6][%cal Gg5f6] [%clk 0:02:01] } 24... Nh7 { [%cal Gg5g6] [%clk 0:04:31] } 25. Qh5 { [%csl Gh5,Gf7][%cal Gh5g5,Gh5h7,Gh5f7] [%clk 0:01:48] } 25... Ne7 { [%cal Gf5h5,Gh5h7,Gf5f7] [%clk 0:04:32] } 26. Nc4 { [%csl Ge5][%cal Gd2c4,Gc4e5] [%clk 0:01:39] } 26... Qb5 { [%clk 0:03:53] } 27. g6 { [%cal Gh7f6] [%clk 0:01:11] } 27... fxg6 { [%clk 0:03:48] } (27... Nf6 28. Qg5 (28. Kf2 Nxh5 { [%csl Gf2][%cal Gg1f2] }) (28. a4 Qc6 (28... Qc5)) (28. gxf7+ Kf8 29. fxe8=B (29. fxe8=Q+ Rxe8 { [%cal Gf6h5] } 30. Qh3 { [%csl Gh3,Gg2,Ge8] }) 29... Nxh5 30. Bxb5)) 28. fxg6 { [%csl Gg6] [%clk 0:01:11] } (28. Qxg6 Nxg6) 28... Nxg6 { [%clk 0:03:41] } (28... Nf6 29. Rxf6 (29. Qg5) 29... gxf6 30. Qh7+ Kf8 31. Qf7#) (28... Nf8 { [%cal Gf1f8] } 29. Rxf8+ Rxf8 (29... Kxf8 { [%cal Ga1f1] } 30. Rf1+ Kg8 (30... Nf5 31. Rxf5+ Ke7 32. Rf7+ Kd8 33. Qg5+ Kc8 34. Qf5+) 31. Qh7#) 30. Qh7#) 29. Qxg6 { [%clk 0:01:06] } 29... a5 { [%clk 0:03:42] } 30. Rf7 { 1-0 Black resigns. } { [%csl Gg7][%cal Gg6g7] [%clk 0:00:54] } 1-0
+
+
+[Event "Ataque al Enroque (configuración inicial de peones): Ejemplo Janovsky/Saemisch (1925), Ataque Torre"]
+[Site "https://lichess.org/study/5J5645tK/Ox2gW9Ge"]
+[Date "2022.06.11"]
+[White "Janovsky"]
+[Black "Saemisch"]
+[Result "1-0"]
+[Annotator "https://lichess.org/@/BeaPresidenta"]
+[Variant "Standard"]
+[ECO "A46"]
+[Opening "Torre Attack: Classical Defense"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 3"]
+[ChapterURL "https://lichess.org/study/5slkkG08/KESDyNac"]
+[UTCDate "2022.06.11"]
+[UTCTime "10:11:00"]
+[Orientation "white"]
+
+{ El maestro Janovsky se encarga de vulnerar el enroque y que cuando su adversario apela al recurso de avanzar el peón "h", realiza uno de los típicos sacrificios, que basa precisamente su bondad en la debilidad de ese avance de que tanto gustan los principiantes } 1. d4 Nf6 2. Nf3 e6 3. Bg5 { [%csl Gb4] } 3... c5 4. e3 { El apoyo permanente del punto avanzado central es el tema estratégico de los planteos, que nadie ha podido nunca debilitar. Podrá en este momento jugarse 4. e4 (el ataque Wagner), podrán algunos técnicos audaces sostener que en los planteos deben colocarse, con las blancas, por lo menos dos peones centrales en la cuarta línea, pero lo que no se ha podido demostrar es que el sostén del peón central por medio del otro peón central ofrezca debilidades de ninguna índole } 4... Nc6 5. Nbd2 { El blanco desea plantear una especie de sistema Colle, con el alfil dama fuera de la cadena de peones. Sólo eso justifica esta jugada, ya que en las posiciones corrientes de la apertura del peón dama es conveniente desarrollar este caballo por "c3", luego de haber efectuado "c4" } { [%csl Gg5][%cal Gb1c3,Gc2c4] } 5... b6 6. c3 Bb7 7. Bd3 { [%csl Gh7][%cal Gd3h7] } 7... cxd4 { Este cambio es un error. Conviene dilatar esa definición central, porque la posibilidad de este cambio impide el avance del peón "e", que en realidad lo que tarde o temprano intentarán hacer las blancas. Al cambiarse los peones se consolida la situación central de las blancas y se le asegura ventaja de espacio } 8. exd4 { [%cal Gd3a6,Gd3g6,Gd2c4,Gd2e4,Gc4e5] } 8... Be7 { [%cal Gf8e7,Ge7g5] } 9. Nc4 { Comienza el plan elemental a desarrollarse en esta apertura y en todas aquellas posiciones en las que haya una columna abierta: colocar un caballo en la casilla que está delante del peón adversario } 9... O-O (9... a6 10. Nce5 Nxe5 11. Nxe5 Bxg2) 10. Qe2 { [%cal Ge2d3] } (10. O-O) 10... Qc7 { [%csl Ge5][%cal Gc4e5] } 11. h4 { Un tipo característico de ataque. Mientras el blanco posee los dos alfiles, ambos caballos y la dama en excelente posición para atacar, el negro tiene reducidos sus efectivos de defensa a sólo dos piezas: el caballo de "f6" y el alfil de "e7"12 } 11... h6 { Este avance de peón facilita el ataque blanco: cada peón avanzado de un enroque es una posibilidad más que se le brinda al adversario por la mayor facilidad de atacarlo } { [%csl Gg5] } 12. Qd2 { Las blancas emplazan sus baterías sobre el peón avanzado. Este sacrificio de alfil es típico y clásico. Siempre que se posea la torre en "h1" y el alfil en "d3", es posible entregar el alfil apoyado por el peón "h" } { [%cal Gd2g5] } (12. Be3 { [%csl Ge3][%cal Gg5e3] }) 12... Ng4 { [%csl Gf2][%cal Gg4f2] } (12... hxg5 13. hxg5 { [%cal Gf6h7] } 13... Ng4 (13... Nh7 14. Bxh7+ Kh8 15. Bd3+ (15. Bc2+)) (13... Ne8 14. Bh7+ { [%cal Gh7g8] } 14... Kh8 15. Bg6+ (15. Be4+ Kg8 16. Bh7+ Kh8 17. Be4+) 15... Kg8 16. Bh7+) 14. Bh7+ Kh8 15. Bf5+ { [%csl Gg4][%cal Gf5g4] } 15... Kg8 16. Bxg4 { [%cal Gh1h8] }) 13. Bf4 { [%csl Gc7][%cal Gf4c7] } (13. O-O-O hxg5 14. hxg5) 13... d6 { [%csl Gh6,Gg4,Gd6][%cal Gf4h6,Gd7d6,Gf4c7] } 14. Ne3 { Esta jugada tiene por objeto eliminar al caballo de "g4", que es la unica pieza que impide el sacrificio de alfil en "h6". Esto es razonable porque cambia a la unica pieza menor blanca que no ataca directamente al enroque por otra que lo apoya. } { [%csl Gg4,Ge3][%cal Ge3g4] } (14. Bxh6 Nxh6) 14... Nxe3 15. Qxe3 { Y el enroque negro carece del caballo de "f6" } { [%cal Ge2e3,Ge3h6] } 15... h5 { [%csl Gg3][%cal Gh1h3,Gh3g3,Gg3g7] } (15... a6 16. Bxh6 gxh6 17. Qxh6 { [%csl Gh7][%cal Gh6h7,Gd3h7] }) 16. Rh3 { Nuevos refuerzos } (16. Bh6 Rfe8 (16... gxh6 17. Qxh6 { [%cal Gd3h7] }) 17. Qe4 { [%csl Gh7][%cal Ge4h7] } 17... f5 { [%csl Gf5,Ge6][%cal Ge4e6] }) 16... e5 { El negro se defiende de la mejor manera: cuando no se pueden llevar efectivos a la zona del conflicto, deben provocarse otros en otros puntos del tablero. } 17. dxe5 dxe5 18. Nxe5 { [%csl Ge5][%cal Gf4e5] } 18... Nxe5 19. Bxe5 { [%cal Ge5g7,Gd3h7] } 19... Bd6 { Aparentemente la posición de las negras se ha estabilizado, porque además de haber simplificado la situación han abierto brechas sobre el rey enemigo con Te8. Peeero.... } 20. Qh6 { Y las negras abandonan } { [%cal Gh6g7,Gh3g3,Gg3g7] } 20... gxh6 (20... g6 21. Qh8# { [%csl Gh8][%cal Gh8g8] } (21. Qxg6+ fxg6) (21. Qg7#)) (20... Bxe5 21. Qh7# { [%cal Gd3h7] }) 21. Rg3# { [%cal Ge8h8,Ge5h8] } 1-0
+
+
+[Event "Rated Rapid tournament https://lichess.org/tournament/U9hOECuX"]
+[Site "https://lichess.org/vow3Ytcd"]
+[Date "2022.04.16"]
+[White "elimparablej"]
+[Black "luanavv"]
+[Result "1-0"]
+[WhiteElo "1989"]
+[BlackElo "1594"]
+[TimeControl "600+2"]
+[Termination "Normal"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[Variant "Standard"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Giuoco Pianissimo"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 4"]
+[ChapterURL "https://lichess.org/study/5slkkG08/NFWy24IV"]
+[Orientation "white"]
+
+{ Es fundamental es que nuestras primeras jugadas nos permitan sacar nuestras piezas a las mejores posiciones disponibles, es decir, hacia el centro del tablero donde tienen más movimientos, les quitan casillas a las piezas rivales y dificultan la coordinación ofensiva y defensiva del oponente.
+
+Del mismo modo, un error típico es comenzar el ataque sin las suficientes piezas. A veces solo llevamos uno o dos atacantes, cuando, lo deseable es que todas o, al menos, la mayor parte de las piezas se involucren y estén coordinadas para ¡atacar la posición enemiga!. } 1. e4 { [%clk 0:10:00] } 1... e5 { [%clk 0:10:00] } 2. Nf3 { [%clk 0:10:00] } 2... Nc6 { [%clk 0:10:01] } 3. Bc4 { [%clk 0:10:01] } 3... Nf6 { [%clk 0:09:50] } 4. d3 { [%clk 0:10:01] } 4... Bc5 { [%clk 0:09:51] } 5. c3 { [%clk 0:10:01] } 5... d6 { [%clk 0:09:46] } 6. Bb3 { [%clk 0:10:01] } 6... Bg4 { [%clk 0:09:47] } 7. h3 { [%clk 0:10:01] } 7... Bh5 { [%clk 0:09:47] } 8. Nbd2 { [%clk 0:10:01] } 8... O-O { [%clk 0:09:40] } 9. Nf1 { [%clk 0:10:02] } 9... d5 { [%clk 0:09:35] } 10. Qe2 { [%clk 0:10:01] } 10... dxe4 { [%clk 0:09:28] } 11. dxe4 { [%clk 0:10:03] } 11... Qd7 { [%clk 0:09:22] } 12. Ng3 { [%clk 0:10:03] } 12... Bg6 { [%clk 0:09:11] } 13. O-O { [%clk 0:09:55] } 13... Rad8 { [%clk 0:09:11] } 14. Rd1 { [%clk 0:09:55] } 14... Qe7 { [%clk 0:09:01] } 15. Bg5 { [%clk 0:09:48] } 15... h6 { [%clk 0:08:52] } 16. Nh4 { [%clk 0:08:16] } 16... Bh7 { [%clk 0:08:35] } 17. Nhf5 { [%clk 0:08:13] } 17... Bxf5 { [%clk 0:08:32] } 18. Nxf5 { [%clk 0:08:15] } 18... Rxd1+ { [%clk 0:08:32] } 19. Rxd1 { [%clk 0:08:12] } 19... Qe8 { [%clk 0:08:14] } 20. Bxf6 { [%clk 0:08:08] } (20. Nxh6+ gxh6 21. Bxf6 { [%csl Gc8][%cal Ge8c8] } 21... Qc8 { [%csl Gf3][%cal Ge2f3,Gf3g3,Gg3g8] } 22. Qg4+ (22. Qf3 Re8 23. Qg3+ { [%cal Gg3g8] } 23... Kh7 (23... Kf8 24. Qg7#) 24. Qg7#) 22... Qxg4) (20. Bxh6) 20... gxf6 { [%clk 0:08:06] } 21. Qg4+ { [%cal Rg4g8] [%clk 0:08:07] } 21... Kh7 { [%clk 0:08:05] } 22. Qg7# { 1-0 White wins by checkmate. } { [%cal Rg7h7] [%clk 0:08:06] } 1-0
+
+
+[Event "Rated Rapid game"]
+[Site "https://lichess.org/TpkUYOzk"]
+[Date "2023.02.20"]
+[White "kiara-gonzales"]
+[Black "Luisalberto2626"]
+[Result "1-0"]
+[WhiteElo "1579"]
+[BlackElo "1909"]
+[TimeControl "600+0"]
+[Variant "Standard"]
+[Termination "Normal"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[ECO "B06"]
+[Opening "Modern Defense: Standard Line"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 5"]
+[ChapterURL "https://lichess.org/study/5slkkG08/3eI1Bj7d"]
+[Orientation "white"]
+
+1. e4 { [%clk 0:10:00] } 1... g6 { [%clk 0:10:00] } 2. Nc3 { [%clk 0:09:58] } 2... Bg7 { [%clk 0:09:58] } 3. d4 { [%clk 0:09:57] } 3... c6 { [%clk 0:09:57] } 4. Bc4 { [%clk 0:09:55] } 4... Nf6 { [%clk 0:09:55] } 5. e5 { [%clk 0:09:52] } 5... Nh5 { [%clk 0:09:24] } 6. Nh3 { [%clk 0:09:39] } 6... O-O { [%clk 0:09:16] } 7. Nf4 { [%clk 0:09:38] } 7... Nxf4 { [%clk 0:09:14] } 8. Bxf4 { [%clk 0:09:38] } 8... b5 { [%clk 0:09:06] } 9. Bd3 { [%clk 0:09:34] } 9... d6 { [%clk 0:08:55] } 10. O-O { [%clk 0:09:15] } 10... dxe5 { [%clk 0:08:49] } 11. dxe5 { [%clk 0:09:15] } 11... Nd7 { [%clk 0:08:34] } 12. Re1 { [%clk 0:09:10] } 12... e6 { [%clk 0:08:28] } 13. Qd2 { [%clk 0:08:53] } 13... Nc5 { [%clk 0:08:18] } 14. Bh6 { [%clk 0:08:47] } 14... Nxd3 { [%clk 0:08:09] } 15. cxd3 { [%clk 0:08:44] } 15... Qh4 { [%clk 0:07:36] } 16. Bxg7 { [%clk 0:08:37] } 16... Kxg7 { [%clk 0:07:34] } 17. Ne4 { [%clk 0:08:37] } 17... Ba6 { [%clk 0:06:59] } 18. Re3 { [%clk 0:08:33] } 18... Rad8 { [%clk 0:06:34] } 19. Rh3 { [%clk 0:08:31] } 19... Qe7 { [%clk 0:06:28] } 20. Qh6+ { 1-0 Black resigns. } { [%clk 0:08:28] } 1-0
+
+
+[Event "AUT-chT 0910"]
+[Site "Austria"]
+[Date "1996.04.30"]
+[Round "3.1"]
+[White "Kasparov, G."]
+[Black "Anand, A."]
+[Result "1-0"]
+[WhiteElo "2775"]
+[BlackElo "2725"]
+[Annotator "Gershon"]
+[Variant "Standard"]
+[ECO "B84"]
+[Opening "Sicilian Defense: Scheveningen Variation, Classical Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 6"]
+[ChapterURL "https://lichess.org/study/5slkkG08/Vgj844Mg"]
+[Orientation "white"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e6 7. f4 Be7 8. O-O O-O 9. Be3 Qc7 { El avance de peones en el flanco de rey es posible incluso en
+las posiciones semi.abiertas incluso si el jugador de ataque tiene control
+fiable sobre el centro. } 10. g4! Re8 11. g5 Nfd7 12. Bd3 Nc6 13. Qh5 { [%csl Gh5,Gh7][%cal Gd1h5,Gh5h7] } 13... g6 14. Qh4 Bf8 15. Rf3! { [%csl Gh3,Gh7][%cal Gf3h3,Gh4h7] } 15... Bg7 { [%csl Gd4][%cal Gg7d4,Gc6d4,Gd4e2,Gd4c6] } 16. Nde2 b5 { [%csl Gb5] } 17. Rh3 { [%cal Gh3h7] } 17... Nf8 { [%csl Gh7][%cal Gf8h7] } (17... h5 18. gxh6) 18. f5 { [%csl Gf5][%cal Gf4f5,Ge6f5] } 18... Ne5 19. f6 { [%csl Gg7][%cal Gh4h6,Gh6g7] } 19... Bh8 { este alfil yano juega } { [%csl Rh8] } 20. a3 $16 { [%cal Gb5b4,Ga3b4] } 20... Rb8 21. b4 Bb7 22. Rf1 { [%cal Gf1f6] } 22... Rbc8 23. Bd4 Nc6 24. Be3 Ne5 25. Rf4 Qd7 26. Qh6 Nxd3 27. cxd3 e5 { [%csl Gh4][%cal Gf4h4] } 28. Rf1 Rc7 29. Bb6 Rc6 30. Nd5 { [%csl Gd5][%cal Gc6c1] } 30... Bc8 31. Re3 Qb7 32. Bd8 { [%csl Ge7][%cal Gd8e7] } 32... Ne6 { [%cal Ge6d8] } (32... Rxd8 33. Ne7+ { [%cal Ge7c6,Ge7g8] } 33... Qxe7) 33. Ne7+ { [%cal Ge7g8,Gb7e7] } 33... Rxe7 { [%cal Gf6e7] } 34. fxe7 Qd7 { [%csl Gd8][%cal Ge7d8] } 35. Rh3 { 1-0 White wins. } { [%cal Ge7d8] } 1-0
+
+
+[Event "Luzern XXV ol FIDE"]
+[Site "Luzern SUI"]
+[Date "1982.??.??"]
+[White "Miles, Anthony J"]
+[Black "Browne, Walter S"]
+[Result "1-0"]
+[Annotator "González,JA"]
+[Variant "Standard"]
+[ECO "D32"]
+[Opening "Tarrasch Defense: Symmetrical Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 7"]
+[ChapterURL "https://lichess.org/study/5slkkG08/zcTM1D4r"]
+[Orientation "white"]
+
+{ [%mdl 8832] INFORCHESS - La Partida del Día (Número 551 - 16/10/2002) } 1. Nf3 c5 2. c4 Nf6 3. Nc3 e6 4. e3 Nc6 5. d4 d5 { Por transposición de movimientos ha
+quedado planteado el Gambito Dama rehusado, Defensa Semi-Tarrasch. } 6. dxc5 Bxc5 7. a3 a6 8. b4 Ba7 9. Bb2 O-O 10. Rc1 d4 11. exd4 Nxd4 12. c5 Nxf3+ 13. Qxf3 Bd7 14. Bd3 Bc6 15. Ne4 { Importante jugada, sobre la que debemos prestar
+nuestra atención para lo que vamos a observar luego. Se trata de eliminar el
+caballo defensor ubicado en f6. } 15... Nxe4 16. Bxe4 Qc7? { Quizás las negras
+evitan simplificar más para evitar llegar al final donde la mayoría de peones
+blancos en el ala dama, unico al poco juego de su Ba7, concedían chances
+claras al primer jugador. } (16... Bxe4) 17. O-O { Esta es la posición crítica de la partida. } 17... Rad8? { Tremendo error
+para un gran maestro de la categoría de Walter Browne. } (17... Bxe4 { Ahora, sin embargo,
+sobreviene el desastre... }) 18. Bxh7+! Kxh7 19. Qh5+ Kg8 20. Bxg7! Kxg7 21. Qg5+ Kh8 (21... Kh7 22. Rc3 $18 { [%cal Gc3h3] }) 22. Qf6+ Kg8 23. Rc4 $18 { 1-0 White wins. } { [%cal Gc4g4] } (23. Rc3 { [%csl Gf6][%cal Gf6f7] } 23... Bb8 24. Rg3+ Qxg3 (24... Kh7 25. Qg7#) 25. hxg3 { [%csl Gf6,Gf1] }) 23... Bb8 (23... Be4 24. Rxe4 { [%csl Gg4][%cal Ge4g4] } 24... Qf4 25. Rxf4 { [%csl Gg4][%cal Gf4g4] }) 24. Rg4+ { [%cal Gg4g8] } 24... Kh7 25. Qg7# 1-0
+
+
+[Event "Viena. KIJ p.103"]
+[Site "https://lichess.org/study/zjnmYyuN/CaOdqapU"]
+[Date "1927.??.??"]
+[White "Spielmann"]
+[Black "Honlinger"]
+[Result "1-0"]
+[Annotator "CALP"]
+[Variant "Standard"]
+[ECO "B15"]
+[Opening "Caro-Kann Defense: Main Line"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 8"]
+[ChapterURL "https://lichess.org/study/5slkkG08/dLIXiBAD"]
+[Orientation "white"]
+
+{ Ataques de piezas contra estructura débil de peones. Debilidad con ...g6 } 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 e6 6. Nf3 c5 7. Bd3 Nc6 8. dxc5 Bxc5 9. a3 { Esta jugada preserva al Ad3 de ser cambiado con ...Cb4, y también prepara b2-b4 y Ab2. } 9... O-O 10. O-O b6 11. b4 Be7 12. Bb2 { El blanco apunta sus piezas hacia el FR negro, mientras manteniendo control sobre la casilla e5. } 12... Qc7 13. b5 Na5 { En a5 el caballo estará fuera de juego por un largo tiempo. } { [%cal Gb2g7,Gd3h7] } (13... Nb8 { para regresar al caballo a la acción via d7. }) 14. Ne5 Bb7 15. Ng4 Qd8 { [%cal Gf4f6] } (15... Nxg4) 16. Ne3 (16. Nxf6+) 16... Nd5? { Esto permite a la dama blanca alcanzar el FR, con efecto decisivo. } 17. Qh5! g6 (17... f5 { El blanco gana con } 18. Ngxf5 (18. Nexf5 Rxf5 (18... exf5 19. Nxf5 Nf6) 19. Nxf5)) (17... h6 { permite } 18. Bxg7! Kxg7 19. Ngf5+ exf5 20. Nxf5+ { y 21...Dxh6 con mate rápido. }) 18. Ng4!! Bf6 { Demasiadas piezas estan apuntadas contra el rey negro como para que exista una defensa exitosa. } (18... f6 19. Bxg6 hxg6 20. Qxg6+ Kh8 21. Nh5) (18... Nf6 19. Qe5! Kg7 20. Nxf6 Bxf6 21. Nh5+ gxh5 22. Qg5+) (18... gxh5 19. Nh6#) 19. Nxf6+ { Tras cambiar el alfil negro de casillas negras, la presión blanca sobre la gran diagonal pronto se vuelve abrumadora. } 19... Nxf6 20. Qh6 Rc8 21. Rad1 Qe7 22. Rfe1 Ne8 23. Nf5! { [%csl Gf5] } 23... Qc5 (23... gxf5 24. Bxf5 f6 25. Bxe6+ Kh8 26. Rd7) 24. Re5 Bd5 { Ahora el blanco mate en cuatro jugadas. } 25. Ne7+ Qxe7 26. Qxh7+ Kxh7 27. Rh5+ Kg8 28. Rh8# { 1-0 White wins. } { [%csl Gh8][%cal Gb2h8] } 1-0
+
+
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/hrg71LmE"]
+[Date "2022.05.05"]
+[White "jesusch123"]
+[Black "elimparablej"]
+[Result "0-1"]
+[WhiteElo "1719"]
+[BlackElo "1857"]
+[TimeControl "300+0"]
+[Variant "Standard"]
+[Termination "Normal"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[ECO "E61"]
+[Opening "King's Indian Defense: Semi-Classical Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 9"]
+[ChapterURL "https://lichess.org/study/5slkkG08/1cbAdLZg"]
+[Orientation "black"]
+
+1. d4 { [%clk 0:05:00] } 1... g6 { [%clk 0:05:00] } 2. e3 { [%clk 0:04:59] } 2... Bg7 { [%clk 0:04:59] } 3. Nf3 { [%clk 0:04:59] } 3... Nf6 { [%clk 0:04:57] } 4. c4 { [%clk 0:04:58] } 4... d6 { [%clk 0:04:55] } 5. Nc3 { [%clk 0:04:58] } 5... O-O { [%clk 0:04:53] } 6. Be2 { [%clk 0:04:57] } 6... e5 { [%clk 0:04:47] } 7. d5 { [%clk 0:04:55] } (7. dxe5 dxe5 8. Nxe5 Qxd1+ 9. Kxd1 Ne8 { [%csl Ge5][%cal Gg7e5] } 10. Nf3) 7... Nbd7 { [%clk 0:04:41] } 8. e4 { [%clk 0:04:54] } 8... Ne8 { [%csl Gf5][%cal Gf6e8,Gf7f5] [%clk 0:04:27] } 9. O-O { [%clk 0:04:52] } 9... Nc5 { [%csl Gc5,Ge4][%cal Gd7c5,Gc5e4] [%clk 0:04:20] } 10. b4 { [%clk 0:04:51] } 10... Nd7 { [%csl Gb4] [%clk 0:04:09] } 11. Be3 { [%clk 0:04:49] } 11... f5 { [%cal Gf8f5] [%clk 0:04:06] } 12. a4 { [%clk 0:04:42] } 12... f4 { [%csl Ge3][%cal Gf4e3] [%clk 0:04:03] } 13. Bd2 { [%cal Gc7h2] [%clk 0:04:41] } 13... g5 { [%csl Gg5,Gg4][%cal Gg5g4] [%clk 0:03:56] } 14. g3 { [%csl Gg4][%cal Gg5g4] [%clk 0:04:34] } 14... g4 { [%clk 0:03:40] } (14... fxg3 15. fxg3 { [%cal Gf2g3,Gf1f8,Gg1f2,Gf1f6] }) 15. Nh4 { [%cal Gf3h4] [%clk 0:04:30] } 15... f3 { [%cal Gf3e2,Gf3g2] [%clk 0:03:38] } 16. Bd3 { [%clk 0:04:26] } 16... Ndf6 { [%cal Gc8f5] [%clk 0:03:23] } 17. Re1 { [%csl Gf1,Ge2][%cal Gg1f1,Gf1e2,Gf1g2] [%clk 0:04:23] } (17. Nf5 { [%csl Gf5][%cal Gc8f5,Ge4f5] }) 17... Kh8 { [%cal Gc8f5] [%clk 0:02:16] } 18. Bg5 { [%cal Gg5d8] [%clk 0:04:15] } 18... h6 { [%csl Gg6][%cal Gh4g6] [%clk 0:02:03] } 19. Ng6+ { [%clk 0:04:11] } 19... Kg8 { [%clk 0:01:55] } 20. Nxf8 { [%cal Gh6g5] [%clk 0:04:07] } 20... hxg5 { [%clk 0:01:33] } (20... Kxf8 { [%csl Gf6][%cal Gg5f6] } 21. Bd2) 21. Ng6 { [%clk 0:03:21] } 21... Kf7 { [%csl Ge5][%cal Gg6f4,Gg6h4,Gg6e5] [%clk 0:01:13] } 22. h4 { [%csl Gg5] [%clk 0:03:20] } 22... Kxg6 { [%clk 0:00:58] } 23. hxg5 { [%clk 0:03:18] } 23... Kxg5 { [%clk 0:00:42] } 24. Qd2+ { [%clk 0:03:17] } 24... Kg6 { [%clk 0:00:41] } 25. Nd1 { [%clk 0:03:12] } 25... Bh6 { [%csl Gd2][%cal Gh6d2] [%clk 0:00:37] } 26. Ne3 { [%cal Ge3f5,Gh6c1] [%clk 0:03:10] } 26... Bxe3 { [%csl Ge3][%cal Gh6e3] [%clk 0:00:36] } (26... Ng7 { [%csl Gf5][%cal Ge3f5,Gd2g5] }) 27. Qxe3 { [%clk 0:03:09] } (27. fxe3 { [%cal Gh5g3] }) 27... Qe7 { [%csl Gg2,Gh7,Gh3][%cal Ge7h7,Gh7h3,Gh3g2] [%clk 0:00:33] } 28. Kh2 { [%clk 0:03:04] } 28... Qh7+ { [%clk 0:00:32] } 29. Kg1 { [%clk 0:03:03] } 29... Qh3 { [%cal Gh3f1] [%clk 0:00:31] } 30. Bf1 { [%csl Gh3] [%clk 0:03:01] } 30... Qh5 { [%cal Ge8g7] [%clk 0:00:28] } 31. c5 { [%cal Gc5d6] [%clk 0:02:47] } 31... Bd7 { [%csl Gd7,Gg7,Gh8][%cal Ge8g7,Ga8h8] [%clk 0:00:25] } (31... Ng7 32. cxd6 cxd6) 32. cxd6 { [%csl Gd6][%cal Ge8d6] [%clk 0:02:46] } 32... cxd6 { [%clk 0:00:24] } (32... Nxd6) 33. Rac1 { [%cal Gc1c7] [%clk 0:02:33] } 33... Ng7 { [%csl Gg7][%cal Ge8g7,Ga8h8] [%clk 0:00:18] } 34. Rc7 { [%csl Gf3][%cal Gc7d7] [%clk 0:02:31] } 34... Rh8 { [%cal Gh8h1] [%clk 0:00:16] } 35. Bg2 { [%clk 0:02:27] } 35... Qh2+ { [%clk 0:00:13] } 36. Kf1 { [%clk 0:02:26] } 36... Qxg2# { 0-1 Black wins by checkmate. } { [%cal Gf7f4] [%clk 0:00:12] } 0-1
+
+
+[Event "Florianopolis 3rd"]
+[Site "Florianopolis"]
+[Date "2016.01.24"]
+[Round "3"]
+[White "Delgado Ramirez, Neuris"]
+[Black "Gauche, Charles"]
+[Result "1-0"]
+[WhiteElo "2609"]
+[BlackElo "2250"]
+[Annotator "https://lichess.org/@/ClubAjedrezLaPlata"]
+[Variant "Standard"]
+[ECO "B30"]
+[Opening "Sicilian Defense: Nyezhmetdinov-Rossolimo Attack"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "Partida Instructiva 10"]
+[ChapterURL "https://lichess.org/study/5slkkG08/pFRuQ0tt"]
+[Orientation "white"]
+
+{ Veamos un ataque al enroque excelentemente conducido por el gran maestro Neuris Delgado. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 e6 4. O-O d6 5. Bxc6+ bxc6 6. e5 d5 (6... dxe5 { [%csl Yc5,Yc6] }) 7. d3 Ne7 8. Nc3 Ba6 9. b3 Nc8 (9... c4 10. bxc4 dxc4 11. d4) 10. Ne2 { [%cal Gc2c4] } 10... Nb6 11. c4 Be7 { [%csl Gc4,Gc5,Gc6][%cal Gc2c4] } 12. Be3 O-O 13. Rc1 Nd7 14. Re1 Qb8 15. Bf4 Rc8 { La posición está madura para emprender un ataque contra el enroque. El flanco de rey de las negra se encuentra desprotegido. El peón de f6 ha desalojado al caballo, hay pocas piezas defensoras en la zona donde se desarrollará la ofensiva y el blanco tiene varias piezas preparadas para trasladarse con rapidez a ese sector del tablero. } { [%csl Gf3,Gf4,Ge2,Ge1,Ge5,Gf6,Gd7][%cal Ge5f6,Gf6d7] } 16. h4! { Típica y fuerte maniobra para generar debilidades en la conformación del enroque negro. Muchas veces el avance del peón h es una maniobra óptima para ese fin. } 16... Bd8 17. Ng3 { [%csl Gf3,Gg3][%cal Gg3h5,Gf3g5] } 17... Nf8 { Las negras intentan reemplazar la ausencia del caballo de f6 situando uno en f8, para defender casillas como h7. Pero no parece suficiente. } 18. Re2 (18. Qd2) 18... Ng6 19. Bg5 { [%csl Gg5][%cal Gd8g5] } (19. Qd2) 19... Ba5? { Era necesario eliminar algunas piezas con Axg5 } 20. Bd2?! (20. h5 Nf8 21. h6 g6 { Otorgaba una importante ventaja. } { [%csl Gf6,Gg7,Gh8] }) 20... Bb4? { Deja el camino libre para la maniobra de las blancas } 21. h5 Ne7 (21... Nf8) 22. h6! { El peón h oficia de ariete y ahora se genera una posición típica de la cuña en h6, que genera constantes amenazas de mate. } 22... g6 { [%csl Gf6,Gg7,Gg5][%cal Gf6g7] } (22... gxh6 { [%csl Gh7][%cal Gg4g8] }) 23. a3 { [%cal Ga2a3] } (23. Bg5 { también era posible }) 23... Bxd2 (23... Bxa3 24. Ra1 { [%cal Ga1a6] } 24... Bb4 25. Rxa6) 24. Qxd2 { Eliminado el defensor de las casillas negras, el blanco se prepara para atacarlas con fuerza. } 24... Qb6 25. Qg5 Qd8 { La dama se encontraba alejada de la defensa y el negro procura acercarla, pero son escasos los recursos defensivos. } { [%csl Gf8,Gg7][%cal Gd8f8] } 26. Qf6 { [%csl Gg7][%cal Gf6g7] } 26... Qf8 { [%cal Gg3h5] } 27. Ng5 (27. Nh5 { [%csl Gh5][%cal Gg6h5] } 27... gxh5 28. Qg5+ Ng6) 27... Rc7 { [%csl Gf7][%cal Gf6f7,Gg5f7] } (27... Qxh6 28. Qxf7+ { [%csl Ge7][%cal Gf7e7] } 28... Kh8 { [%cal Gh6c1] } 29. Qxe7 { [%cal Ge7g5] } (29. Nxe6)) 28. Re3 { Llevando todas las piezas al ataque. } 28... Re8 29. Rf3 Nc8 (29... Nf5 { [%csl Gf5,Gg4][%cal Gg3f5,Ge6f5,Gg2g4] }) 30. cxd5! { El blanco quiere incorporar a la ofensiva a la última pieza que le faltaba, la Tc1. Y lo hace con una bonita maniobra que se basada en la debilidad del rey de las negras. } 30... cxd5 31. Rxc5! { La torre no se puede capturar. } 31... Rce7 (31... Rxc5 32. Nxf7 { Y es inevitable la derrota por la amenaza Dh8. } { [%csl Gh8][%cal Gf6h8] } (32. Qxf7+ Qxf7 33. Rxf7) 32... Rc1+ (32... Qxf7 33. Qxf7+ Kh8 34. Qg7#) 33. Kh2 Bb7 34. Qh8#) (31... Qxc5 32. Qg7#) 32. Nh5 { [%csl Gh5] } 32... Nb6 (32... gxh5 { [%cal Gg3g8] } 33. Rg3 Bxd3 (33... Nb6 34. Nxe6+ Qg7 35. Qxg7#) 34. Rxd3 { [%csl Gg5][%cal Gd3g3,Gg3g8] }) 33. Qf4! { El blanco maniobra y deja paso al caballo hacia la casilla f6. } { [%cal Gh5f6] } (33. Rc6 { [%cal Gc6b6] }) (33. Ng7 { [%cal Gg7e8] } 33... Rd8) 33... Nd7 { [%csl Gf6][%cal Gg5e4,Ge4f6] } (33... Qxh6 34. Nf6+ Kg7 (34... Kh8 35. Nxe8 Rxe8 36. Nxf7+) 35. Nxe8+ Rxe8 36. Qxf7+ Kh8 37. Qxe8+ Kg7 38. Rf7#) (33... gxh5 34. Rg3 { [%csl Gg8][%cal Gg3g8] } 34... Qxh6 35. Ne4+ Qg6 36. Nf6+ Kg7) 34. Nf6+ Nxf6 { [%cal Gf4f6] } 35. Qxf6 (35. exf6 Rd7 { [%csl Gg7][%cal Gf6g7,Gh6g7] }) 35... Qxh6 { El negro finalmente capturó al molesto peón de h6, pero a cambio de abrir la columna h. El fin se acerca. } { [%cal Gf8h6] } (35... Rd7 36. Ra5 Bb7 { [%csl Gf4][%cal Ga5a4,Ga4f4] }) 36. Rh3 { [%csl Gh6] } 36... Qg7 37. Rxh7 { [%csl Gh7] } (37. Qf4 f5) 37... Qxf6 38. exf6 Rd7 { [%cal Gh7g7] } 39. Rg7+ Kf8 (39... Kh8 40. Nxf7+ Rxf7 41. Rxf7) 40. Nh7# { 1-0 White wins by checkmate. } 1-0
+
+
+[Event "ATAQUES AL ENROQUE: (*) EJERCICIOS:"]
+[Date "2025.04.10"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "(*) EJERCICIOS:"]
+[ChapterURL "https://lichess.org/study/5slkkG08/BmqZzh3k"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[UTCDate "2025.04.10"]
+[UTCTime "06:01:54"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+ *
+
+
+[Event "ATAQUES AL ENROQUE: EJERCICIO 1"]
+[Date "2023.12.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "EJERCICIO 1"]
+[ChapterURL "https://lichess.org/study/5slkkG08/MnNzA1PF"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[FEN "r2q1rk1/pppb1pp1/1bn4p/3pP3/1P1P4/P4N2/2B2PPP/R1BQR1K1 w - - 1 15"]
+[SetUp "1"]
+[UTCDate "2023.12.21"]
+[UTCTime "03:32:34"]
+[Orientation "white"]
+
+{ JUEGAN BLANCAS Y REALIZAN UNA COMBINACIÓN DE ATAQUE AL ENROQUE GANADORA. } 15. Bxh6 gxh6 16. Qd3 f5 17. exf6 Rxf6 18. Qh7+ Kf8 19. Qh8+ Kf7 20. Qh7+ Kf8 21. Bg6 Rxg6 22. Qxg6 *
+
+
+[Event "IRT Sub 1800 Lima Chess"]
+[Site "https://lichess.org/study/LBGupEba/tKTsWUBK"]
+[Date "2025.03.30"]
+[Round "2"]
+[White "Felix Paiva"]
+[Black "Jhonatan Raime"]
+[Result "1-0"]
+[Variant "Standard"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[ECO "C00"]
+[Opening "French Defense: King's Indian Attack"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "EJERCICIO 2"]
+[ChapterURL "https://lichess.org/study/5slkkG08/DCooX1I1"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. e4 e6 2. d3 c5 3. Nf3 d5 4. Nbd2 Nf6 5. e5 Nfd7 6. Nb3 Be7 7. h4 Nc6 8. Bf4 b6 { Jugada muy paciente, pero que planea seguir el esquema contra el Ataque Indio de Rey. } (8... O-O) (8... b5) (8... a5 { Jugada interesante para atacar al caballo blanco mal ubicado, } 9. a3 (9. a4 { Con esa jugada el blanco está debilitando sus casillas negras. })) 9. c3 Bb7 (9... Ba6 { Esta jugada me pareció interesante luego de no haberlo hecho, pensé que debí hacerla en su momento. Con esa variante ganó, peonflorazo. El módulo también esta de acuerdo en esta jugada. }) (9... d4 10. cxd4) (9... Qc7 10. d4 cxd4 11. cxd4 Nb4) 10. d4 h6?! { Me parece que esta jugada es innecesaria y mi rival también me lo dijo. Era mejor el jugar Dc7 o Tc8. A pesar de todo para el módulo es válida y posible, igual la veo inncesaria ahora. } (10... O-O 11. g3) (10... Qc7) 11. a3 Rc8 12. g3 cxd4 { Segín el módulo, este es mi error, porque talvez abro la columna muy rápido y rompo la tensión central. } (12... O-O 13. Bg2 (13. Qd2) (13. Nh2 Qe8 14. Ng4 f6 (14... a6 15. Nxh6+) 15. exf6 (15. Nxh6+ gxh6 16. Bxh6) (15. Bxh6 gxh6 16. Nxh6+ Kg7 17. exf6+ Bxf6 18. Qg4+) 15... Bxf6) 13... Ba6 14. Nc1 Qc7 15. Ne2 Na5) 13. cxd4 Rc7 (13... Ncb8) (13... Na5 14. Nxa5 bxa5) 14. Bd3 Qc8 15. Qe2 Ncb8 (15... Ndb8 16. O-O Ba6) 16. O-O Ba6 17. Rac1 Bxd3 18. Qxd3 Nc6! { Mejorando nuevamente el caballo y controlando el centro. Tome mucho tiempo en tomar esta decisión, pero es completamente viable por el principio de desarrollo y coordinación. } (18... O-O 19. Nh2) 19. Nbd2 Na5 (19... f6) (19... Qd8) (19... O-O 20. Nh2 h5 21. Qe2 g6 22. g4) (19... Nxd4 { Esta idea simplificadora la sugiere el módulo, es interesante porque si me latía proseguir asi, el problema es que temía perder el control de la columna } 20. Rxc7 Nxf3+ 21. Nxf3 Qxc7 22. Rc1 Qb7 { Luchando por el control de la columna, pero con menos piezas molestas en el tablero. } { [%cal Gc7b7] } 23. Qc3 (23. Qe3) (23. b4) (23. Kg2 O-O 24. Nh2) 23... O-O 24. Qc7 Rb8 25. b4 a5 { Buscando contrajuego y abrir lineas para liberarnos. } (25... Bd8) 26. Kg2 (26. bxa5 bxa5 27. Qxa5 Bd8 { A pesar de todo, tenemos un peón pasado también pero más libertad para nuestras piezas. }) 26... axb4) 20. Rxc7 Qxc7 21. b4 { [%cal Ra6f1] } 21... Nc6 $17 (21... Nc4 { Siempre debes pensar en avanzar en vez de retroceder porque el rival ya tiene piezas en tu campo, no entiendo porque no hice esta jugada tan viable. Creo que porque me apure. } 22. Rc1 (22. Nxc4 dxc4 (22... Qxc4 23. Qxc4 (23. Qe3) 23... dxc4 { Estos cambios, donde simplificamos la dama son mejores para mi, porque el rival tiene menos posibilidad de frenar a mi peón porque su dama ya no está. } 24. d5 exd5) 23. Qe4) 22... b5 23. Nb3 O-O 24. Na5 (24. Nc5 Nxc5)) 22. Qc2 b5 { 1-0 White wins. } (22... a6) 23. Rc1 Ndb8 24. Nb3 O-O $16 { El problema es que me he quedado sin el control de columna y las piezas del flanco de dama de las blancas, pueden maniobrar con facilidad sobre mi enroque. Solo me queda enrocar, pero igual quedo con desventaja posicional. } (24... Kd7 25. Na5 Qb6 (25... Rc8)) 25. Nh2 { [%csl Gg4][%cal Gc2h7,Gf4h6,Gh2g4] } (25. g4) 25... Rc8 { [%csl Gg4][%cal Gh2g4] } (25... h5 26. Qe2 g6 27. g4 Kh7 (27... hxg4 28. Nxg4) 28. gxh5 gxh5) (25... g5 26. hxg5 hxg5 27. Be3) (25... Qb6 26. Ng4 (26. Nc5)) 26. Ng4 { Otro momento donde tuve que pensar bien mi jugada, } 26... Bf8 { JUEGAN BLANCAS Y REALIZAN UNA COMBINACIÓN DE ATAQUE AL ENROQUE GANADORA. } (26... Qd8 27. Nxh6+ (27. Bxh6 gxh6 28. Nxh6+ Kg7 29. Qd2 Qh8 30. Ng4 Qh5)) (26... h5 { Jugada importante de hacer para atacar el caballo y evitar su salto hacia algún punto crítico, lo mejor porque el dúo dama y caballo son letales a diferencia del dúo dama y alfil. } 27. Nh6+ (27. Bh6) (27. Nh2 { Igual mi rival tiene la ventaja. } 27... Qb7 28. Qd1 (28. Nf3 Qa6 29. Bd2 Qa4 30. Kg2) (28. g4 hxg4 29. h5)) 27... Kh8 (27... gxh6 28. Bxh6)) (26... Qb6) 27. Bxh6 { [%csl Gg6][%cal Gg7g6] } (27. Nd2 Nxd4 { [%cal Gd4c6] }) 27... gxh6 (27... Qb6) (27... g6 28. Nf6+ Kh8 29. Bxf8 Rxf8 { [%cal Gc2d2,Gd2h6] }) (27... a6 { [%cal Gc2d2] } 28. Qd2 (28. Bg5 { [%cal Gh6g5] }) 28... gxh6 { [%cal Gg4h6] } 29. Nf6+ Kh8 { [%csl Gd3][%cal Gd2d3,Gd3h7] } (29... Kg7 { [%cal Gd2d3] } 30. Qd3 { [%csl Gh7][%cal Gd3h7] })) 28. Nf6+ Kh8 (28... Kg7 29. Qh7#) 29. Qh7# { 1-0 White wins. } 1-0
+
+
+[Event "MIS PARTIDAS IRT CLÁSICAS 3: Michael Da Cruz vs Jhonatan Raime"]
+[Site "https://lichess.org/study/LBGupEba/7zX02OlT"]
+[Date "2025.04.10"]
+[White "Michael Da Cruz"]
+[Black "Jhonatan Raime"]
+[Result "1-0"]
+[Variant "Standard"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[ECO "D01"]
+[Opening "Rapport-Jobava System"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "EJERCICIO 3"]
+[ChapterURL "https://lichess.org/study/5slkkG08/o7GWRSoG"]
+[UTCDate "2025.04.10"]
+[UTCTime "06:00:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Nc3 d5 2. d4 Nf6 3. Bf4 e6 4. e3 Bd6 5. Nf3 Bb4 6. Bd3 Bxc3+ 7. bxc3 c5 8. dxc5 Qa5 9. O-O Qxc5 10. Be5 Nbd7 11. Bd4 Qc7 12. Bb5 Qd8 13. Ne5 O-O 14. Bd3 Nxe5 15. Bxe5 Bd7 16. Rb1 Bc6 17. Rb4 { [%cal Gb4h4,Gh4h8] } 17... Ne4 { [%cal Gf6e4,Gd5e4] } 18. Qg4 Nf6 { JUEGAN BLANCAS Y REALIZAN UNA COMBINACIÓN DE ATAQUE AL ENROQUE GANADORA. } (18... f6 { [%csl Ge6][%cal Gg4e6] } 19. Bxe4 (19. Qxe6+ Kh8 20. Bf4 { [%csl Gf4] }) 19... fxe5) 19. Bxh7+ { [%csl Gh7] } 19... Kxh7 { [%cal Gg4h3] } (19... Nxh7 { [%cal Gg4g7] } 20. Qxg7#) (19... Kh8 { [%csl Gh3][%cal Gg4h3] } 20. Qh4 { [%csl Gh7][%cal Gf6h7] } (20. Qh3 Nxh7 21. Rh4 { [%cal Gh4h7] } 21... Qg5 { [%csl Ge5][%cal Gh4h7] } 22. Rxh7+ Kg8 23. Rh8#) 20... g6 { [%cal Gh7g6,Gh8g8] } (20... Nxh7 21. Qxd8 Raxd8 { [%csl Gc3][%cal Gc2c3] }) 21. Bxg6+ Kg8 22. Bxf6 Qc7 23. Qh8#) 20. Qh3+ { [%cal Gg4h3,Gb4h4] } (20. Qh4+ { [%cal Gb4h4] } 20... Kg8 21. Qg5 { [%csl Gg4][%cal Gb4g4] } 21... Ne8 { [%cal Gg5h6,Gg7h6,Gb4g4,Gd8g5] } 22. Qh5 (22. Qh6 gxh6 23. Rg4+ Kh7 24. Rg7+ Nxg7)) 20... Kg8 21. Rh4 { [%csl Gh8,Gh4] } 21... Nh5 { [%cal Gh4h5] } (21... g6 22. Rh8+ Kg7 { [%csl Gh7][%cal Gh3h7,Gf6h7] } 23. Qh7# { [%cal Gg7h7] } (23. Qh6# { [%cal Gh6f8] })) (21... Nh7 22. Rxh7 { [%csl Gg7][%cal Gh7g7] }) 22. Rxh5 f5 { [%cal Gh5h7] } (22... f6) 23. Rh7 { [%csl Gg7][%cal Gh7g7] } (23. Rh8+ Kf7 24. Qh6 Ke7 { [%csl Ge7][%cal Gh6g7] } 25. Qxg7+ Rf7) 23... Kf7 { [%cal Gg8f7] } (23... Rf7 24. Rh8#) (23... Rf6 { [%cal Gh7h8,Gg8f7,Gh8d8,Ga8d8,Ge5f6] } 24. Rh8+ Kf7 25. Rxd8 Rxd8 26. Bxf6 Kxf6 27. Qh4+ g5) 24. Rxg7+ Ke8 25. Qh5+ Rf7 26. Qxf7# { 1-0 White wins. } { [%csl Gf7] } 1-0
+
+
+[Event "EU-ch rapid"]
+[Site "Warsaw"]
+[Date "2010.12.19"]
+[Round "10"]
+[White "Korobov, Anton"]
+[Black "Macieja, Bartlomiej"]
+[Result "1-0"]
+[WhiteElo "2684"]
+[BlackElo "2636"]
+[Annotator "https://lichess.org/@/ClubAjedrezLaPlata"]
+[Variant "Standard"]
+[ECO "E53"]
+[Opening "Nimzo-Indian Defense: Normal Variation, Gligoric System"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "EJERCICIO 4"]
+[ChapterURL "https://lichess.org/study/5slkkG08/pJNcz7dt"]
+[Orientation "white"]
+
+1. d4 { En esta partida el ucraniano Korobov pasó por encima al fuerte gran maestro Macieja con un ataque devastador contra el enroque. } 1... Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 c5 { [%csl Ga1] } 6. Nf3 d5 7. O-O cxd4 8. exd4 dxc4 9. Bxc4 Nbd7 10. Bd3 b6 11. a3 Bxc3 12. bxc3 Bb7 13. Re1 Re8 14. Bg5 Qc7 15. c4 { [%cal Gd3h7,Gg5h6] } 15... Rac8 16. Ne5 { [%csl Gc4,Gd4] } 16... Nxe5 17. dxe5 Nd7? { Otra vez un peón en e5 desaloja al caballo de f6 y eso habilita oportunidades tácticas en torno al enroque. Las blancas tienen más piezas en la zona de la ofensiva, dominio de diagonales y aprovechan el alejamiento de la dama rival de la defensa. } (17... Qc6! { Una intermedia importante que mantenía el equilibrio, ya que no es fácil defender g2 sin demorar el ataque. } 18. Bf1 (18. f3)) 18. Qh5! { El blanco pasa al ataque de inmediato. La torre también está lista para pasar por la tercera fila. } 18... Nf8 { [%csl Gf8,Gh7][%cal Gf8h7,Gd3h7,Gh5h7] } (18... g6 19. Qh6 { Y las casillas negras quedan muy débiles. } (19. Bf6 Nxf6) (19. Bxg6 fxg6) 19... Nxe5 20. Bf6) (18... h6? 19. Bxh6! { Típico sacrificio para desmantelar las defensas del monarca. } 19... gxh6 20. Qxh6 { [%csl Gh7][%cal Gd3h7] } 20... Nf8 21. Re3 { [%csl Gg3][%cal Ge3g3] } 21... Ng6 22. h4! { con fuerte ataque }) 19. Re3! { La torre se incorpora a la agresión al debilitado flanco rey negro. } { [%cal Ge1e3,Ge3h3,Gh3h7] } 19... Qc6 20. Rg3 { Defiende y ataca. } 20... Rc7?? { Un desacierto que lleva al mate con más velocidad. Era necesario } (20... Ng6 21. Re1 { pero las blancas mantendrían el control } { [%csl Ge4,Gh4][%cal Ge1e4,Ge4g4,Gh2h4,Gh4h5] }) 21. Bxh7+! { Estaban dadas las condiciones para este golpe mortal. } 21... Nxh7 22. Bf6! { Los puntos g7 y h7, extremadamente débiles, sucumben. } 22... Qxc4 { [%cal Gc4f4] } (22... g6 23. Qxh7+ (23. Rxg6+ fxg6 24. Qxg6+ Kf8) 23... Kxh7 24. Rh3+ Kg8 25. Rh8#) (22... Nxf6 23. exf6 g6 24. Qh6 { [%csl Gg7][%cal Gh6g7,Gf6g7] }) 23. Rxg7+ Kf8 24. Qh6 { [%csl Gg7][%cal Gg7h7] } 24... Rec8 25. Rg8+ { [%csl Gf8,Gg7][%cal Gh6g7] } 25... Kxg8 26. Qg7# { 1-0 White wins by checkmate. } 1-0
+
+
+[Event "IRT Clásicas Round Robin Sub 1800 - LC"]
+[Site "https://lichess.org/study/LBGupEba/epMHRDEF"]
+[Date "2024.09.07"]
+[Round "2"]
+[White "Bastian Ángeles"]
+[Black "Jhonatan Raime"]
+[Result "1-0"]
+[Variant "Standard"]
+[Annotator "https://lichess.org/@/elimparablej"]
+[ECO "C00"]
+[Opening "French Defense: King's Indian Attack"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "EJERCICIO 5"]
+[ChapterURL "https://lichess.org/study/5slkkG08/WhBSgwZP"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. e4 e6 2. d3 d5 3. Nd2 Nf6 4. g3 { [%cal Gc8b7,Gb7d5] } 4... Be7 5. Bg2 c5 6. Ngf3 Nc6 7. O-O b6 8. c3 Bb7 9. h4 Qc7 10. Re1 Rd8 11. Qc2 { [%cal Gd5e4] } (11. e5 Nd7 { [%csl Ge5][%cal Gd7e5,Gc6e5] }) 11... dxe4 (11... O-O 12. e5 Nd7) 12. Nxe4 { [%csl Gd3] } (12. dxe4) 12... Nxe4 13. dxe4 { [%csl Ge5][%cal Ge4e5] } 13... e5 { [%cal Ge4e5] } (13... O-O 14. e5 (14. Bf4 Bd6 { [%cal Gd6f4] } 15. e5) 14... Na5) 14. Be3 O-O 15. Rad1 { [%csl Gd1][%cal Ga1d1] } 15... Na5 (15... Rxd1 16. Rxd1 Nd8 { [%csl Ge6,Gf4,Gd8][%cal Gf2f4,Gc6d8] } 17. Qd2 Ne6) 16. b3 Nc6 17. Nh2 Na5 18. f4 f6 (18... Bd6 { [%cal Gd6e5] } 19. f5) (18... Bf6) (18... f5 19. exf5 Bxg2 20. Qxg2 (20. Kxg2)) 19. f5 Rxd1 20. Rxd1 Rd8 21. Kf2 Rxd1 22. Qxd1 Qd6 23. Qc2 (23. Qxd6 Bxd6) 23... Nc6 24. Bf1 Na5 25. g4 h6 26. Be2 Kf8 27. Nf1 a6 28. Ng3 b5 29. Qc1 { [%cal Gc2c1] } 29... Qd7 { [%cal Gc1h6] } (29... Ke8 { [%cal Ge8d7] } 30. Qd2) (29... Kf7 { [%csl Gf7] } 30. Bxh6 gxh6 31. Qxh6 Bf8 { [%cal Gf8g7] } 32. Qh7+) 30. Nh5 { [%csl Ge4][%cal Gb7e4] } 30... Bxe4 { JUEGAN BLANCAS Y REALIZAN UNA COMBINACIÓN DE ATAQUE AL ENROQUE GANADORA. } (30... Kf7) (30... Bd6 31. Bxh6 gxh6 32. Qxh6+ Ke8) 31. Bxh6 { Tipicamente en ese tipo de posiciones de Ataque Indio de Rey, las blancas sacrifican el alfil en el peón h, para atacar al rey con dama y caballo. } (31. Nxg7 Kf7 (31... Kxg7 32. Bxh6+ Kh7)) 31... Kf7 (31... gxh6 32. Qxh6+ Ke8 { [%cal Gh6h8,Ge8f7,Gh8g7,Gf7e8,Gg7g8,Ge7f8] } (32... Kg8 33. Qg7#) 33. Ng7+ (33. Qh8+ Bf8 (33... Kf7 { [%csl Gg7][%cal Gh8g7] } 34. Qg7+ Ke8 { [%csl Gf6][%cal Gg7g8,Ge7f8,Gh5f6] } 35. Qg8+ Bf8 36. Nxf6+ Kd8 37. Nxd7 Kxd7 38. Qxf8)) 33... Kd8 34. Ne6+ { [%csl Gd8,Gh8,Ge8][%cal Ge6c7,Gh6h8,Gh8e8] }) 32. Nxg7 { [%csl Ge6][%cal Gg7e6] } (32. Bxg7 { [%csl Gh6][%cal Gc1h6] }) 32... Bf8 { [%csl Gg7][%cal Gf8g7] } 33. Ne6 { [%csl Ge6,Gc1][%cal Ge6f8,Gh6f8] } 33... Be7 34. Qe3 { [%csl Ge4,Gc5][%cal Ge3e4,Ge3c5] } 34... Nb7 { [%csl Ge3][%cal Ge3e4] } 35. Qxe4 Nd6 36. Qd5 { [%cal Gd5f7] } 36... Ke8 37. Nxc5 Qa7 { [%cal Ga7f2] } 38. Qg8+ Bf8 39. Qxf8# { 1-0 White wins. } 1-0
+
+
+[Event "Dresden zt 1.2"]
+[Site "Dresden"]
+[Date "1998.04.28"]
+[Round "1"]
+[White "Sutovsky, Emil"]
+[Black "Jacimovic, Dragoljub"]
+[Result "1-0"]
+[WhiteElo "2595"]
+[BlackElo "2480"]
+[Annotator "https://lichess.org/@/ClubAjedrezLaPlata"]
+[Variant "Standard"]
+[ECO "C10"]
+[Opening "French Defense: Hecht-Reefschläger Variation"]
+[StudyName "ATAQUES AL ENROQUE"]
+[ChapterName "EJERCICIO 6"]
+[ChapterURL "https://lichess.org/study/5slkkG08/kmSTGACq"]
+[Orientation "white"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nc6 4. Nf3 Nf6 5. Bg5 Be7 6. Bxf6 Bxf6 7. Bb5 O-O 8. Qd2 Na5 9. O-O a6 10. Bd3 b6 11. Rfe1 Bb7 12. e5 Be7 13. Ne2 Nc4 14. Qc1 Rc8 15. Nf4 c5 16. Nh5 cxd4 17. b3 Na5 18. Qf4 Rc7 19. Nf6+ gxf6 (19... Kh8 20. Nxh7 (20. Qh4 g6 (20... Bxf6)) 20... Kg8) (19... Bxf6 20. exf6 Qxf6 (20... g6 21. h4)) 20. Qg4+ Kh8 21. exf6 Rg8 22. Qh4 { 1-0 Black resigns. } 22... Bxf6 23. Qxh7# 1-0
+
+

@@ -1,0 +1,1222 @@
+[Event "Motivos y temas tácticos - 1ra parte: Introducción"]
+[Date "2023.02.10"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Introducción"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/IbdXt46O"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[UTCDate "2023.02.10"]
+[UTCTime "19:02:05"]
+[Orientation "white"]
+
+{ El presente estudio es una transcripción del apartado Entrenamiento - Motivos tácticos - Motivos no de mate de Chess Tempo.
+
+El enlace a la página en cuestión puede encontrarse aquí:
+https://es.chesstempo.com/tactical-motifs } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Amenaza de Mate"]
+[Date "2023.02.14"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Amenaza de Mate"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/mJXggLQC"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "8/5kp1/p1q4p/Pp1npp2/3p4/1N1P2P1/1P1QPP1P/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.14"]
+[UTCTime "17:31:58"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Amenaza de Mate
+https://es.chesstempo.com/tactical-motifs#Amenaza%20de%20Mate
+
+El rival pierde material debido a que tiene que proteger a su rey del mate. No debería aplicarse a problemas en los que de hecho se da mate al rey , y no debería aplicarse a problemas de debilidad en la octava, que son un caso especial de este motivo. } 1. f4 { El negro puede ahora mover el caballo, planteando una amenaza de mate en la casilla g2. } 1... Ne3 { La única forma que tiene el blanco de evitar el mate amenazado es entregar la dama. } 2. Qxe3 dxe3 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple"]
+[Date "2023.02.14"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/izG3zmD2"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[UTCDate "2023.02.14"]
+[UTCTime "17:40:20"]
+[Orientation "white"]
+
+{ Ataque múltiple
+https://es.chesstempo.com/tactical-motifs#Ataque%20m%C3%BAltiple
+
+Un ataque múltiple sucede cuando un jugador ataca simultáneamente múltiples piezas del rival o casillas importantes. El rival no puede parar todas las amenazas, así que pierde material. Esta etiqueta no debe usarse en situaciones de ataque a la descubierta puro donde una pieza se mueve para atacar a otra pieza, mientras que al mismo tiempo crea un ataque a la descubierta a partir de una segunda pieza. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple doble"]
+[Date "2023.02.14"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple doble"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/HMdzQmsT"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2r3k1/3n1pp1/3Qrn2/8/5B1q/2pP4/P1R1PPB1/5RK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.14"]
+[UTCTime "17:42:00"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Ataque doble
+https://es.chesstempo.com/tactical-motifs#Ataque%20doble
+
+Un ataque doble sucede cuando dos o más piezas atacan simultáneamente múltiples piezas del rival (o casillas importantes). El rival no puede parar todas las amenazas, así que pierde material. Esta etiqueta no debe usarse en situaciones de ataque a la descubierta puro donde una pieza se mueve para atacar a otra pieza, mientras que al mismo tiempo crea un ataque a la descubierta a partir de una segunda pieza. Sin embargo, un ataque doble puede ser consecuencia de otros motivos, como clavad, interferencia, captura del defensor, amenaza de mat, etc., y es válido usar las dos etiquetas en esas situaciones. } 1. Bg3 Qa4 { El negro ha creado un ataque doble, y ahora está atacando la torre blanca en c2 mediante la dama, y la dama blanca en d6, que ya estaba atacada por la torre negra de e6. } 2. Qf4 { El negro no puede contrarrestar ambas amenazas, así que salva la dama y pierde la torre } (2. Qxe6 { o cambiar la dama por una torre. } 2... fxe6) 2... Qxc2 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple en equipo 1"]
+[Date "2023.02.14"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple en equipo 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/we4M7HRc"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "7R/2p3p1/1pQ2pkp/4r3/1P6/2P3qP/1P4P1/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.14"]
+[UTCTime "17:44:38"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Ataque múltiple en equipo
+https://es.chesstempo.com/tactical-motifs#Equipo%20de%20etiqueta
+
+Un ataque en equipo ocurre cuando dos o más piezas atacan simultáneamente solo una pieza o casilla importante del adversario, lo que lleva al oponente a perder material o sufrir otra pérdida. En general, esta etiqueta no debe usarse en situaciones de ataque a la descubierta, puro donde una pieza se mueve para atacar a otra pieza, mientras que al mismo tiempo se crea un ataque a la descubierta de una segunda pieza. Una excepción en la que se aplicarían tanto el ataque en equipo como a la descubierta es cuando tanto la pieza que se mueve como la pieza en descubierta están atacando a la misma pieza (es decir, un ataque en equipo). Advierta que muchos, pero no todos los ataques en equipo se solaparán con la etiqueta batería, y está bien aplicar las dos etiquetas en esas situaciones. Los ataques en equipo también pueden contener otras formas de ataques múltiples, como horquillas, y está bien poner ambas etiquetas. } 1. Re8 Qe1+ { El negro usa el jaque para ganar el tiempo necesario para crear un ataque en equipo con ambas piezas, que ahora atacan la torre blanca de e8. } { [%cal Re1e8] } 2. Kh2 { el rey debe mover } 2... Rxe8 { y el negro gana la torre. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple en equipo 2"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple en equipo 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/xGAfA6wE"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2bR1rk1/4R1p1/p4Q1p/1p3p2/2p4P/6P1/P4P2/6K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:23:29"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Ataque múltiple en equipo
+https://es.chesstempo.com/tactical-motifs#Equipo%20de%20etiqueta } 1... gxf6 2. Ree8 { ¡Un doble ataque en equipo! Ahora el alfil y la torre negros están bajo un ataque en equipo. } { [%cal Rd8f8,Re8c8] } 2... Rxe8 3. Rxe8+ { El ataque en equipo ha desembocado ahora en un horquilla estándar de la torre blanca sobre el rey negro y el alfil. } { [%cal Re8g8,Re8c8] } 3... Kf7 4. Rxc8 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple - Horquilla"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple - Horquilla"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/kiKk5GdC"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6k1/8/8/3R1p1N/8/3r3P/5KP1/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:26:19"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Ataque múltiple - Horquilla
+https://es.chesstempo.com/tactical-motifs#Horquilla
+
+Una horquilla ocurre cuando una sola pieza ataca múltiples piezas del rival o casillas importantes. } 1... Rxd5 2. Nf6+ { El caballo ataca ahora tanto a la torre como al rey. } { [%cal Rf6g8,Rf6d5] } 2... Kf7 { El rey debe mover } 3. Nxd5 { y la torre es capturada. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple - Horquilla a la familia"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple - Horquilla a la familia"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/7OO4pr30"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "4rrk1/pp1b1pbp/3qp1p1/3p1nN1/3P1P1P/2PB4/PP1BQ1P1/4RR1K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:27:48"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Ataque múltiple - Horquilla a la familia
+https://es.chesstempo.com/tactical-motifs#Horquilla%20a%20la%20familia
+
+Un tipo específico de horquilla de caballo donde el caballo ataca al rey enemigo, a la dama y a una o ambas torres. } 1. g4 Ng3+ { El caballo ataca ahora al rey, a la dama y a una torre. } { [%cal Rg3h1,Rg3f1,Rg3e2] } 2. Kg2 { El rey debe mover } 2... Nxe2 { y el caballo toma la dama. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque múltiple - Horquilla Real"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque múltiple - Horquilla Real"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/St0CS7Sj"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2kr3r/1b1qn2p/ppn3pP/1BppPp2/2N2B2/2P1P2R/PPQ2P2/2KR4 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:29:04"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Ataque múltiple - Horquilla Real
+https://es.chesstempo.com/tactical-motifs#Horquilla%20Real
+
+Un tipo específico de horquilla de caballo donde el caballo da un doble al rey y a la dama, ganando esta. } 1... axb5 2. Nxb6+ { El caballo ataca ahora tanto a la dama como al rey. } { [%cal Rb6c8,Rb6d7] } 2... Kc7 { El rey debe mover } 3. Nxd7 { y el caballo toma la dama. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Atracción"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Atracción"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/ZrFghMyt"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2k3rr/pp3p2/2p1pb2/5P2/2PP1q2/1N1Q4/PP3KP1/4RR2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:30:30"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Atracción
+https://es.chesstempo.com/tactical-motifs#Atracci%C3%B3n
+
+La atracción ocurre cuando un jugador atrae una pieza hacia una casilla (a menudo usando un activo —no un pasivo— sacrificio) donde luego será atacada. A veces esto también podría llamarse un Encaminamiento, aunque algunos usuarios aplican este término al caso en que una pieza se APARTA de una casilla, en vez de atraerla. Una forma de ver la diferencia entre coerción y atracción es que la coerción empuja una pieza a una casilla (normalmente mediante un ataque directo), mientras que la atracción tira de una pieza hacia una casilla, normalmente para capturar una pieza atacante activamente sacrificada. Advierta que si una pieza es atraída hacia una casilla para apartarla de sus tareas defensivas en otro sitio, entonces es más probable apostar por la etiqueta 'Señuelo para el defensor', mejor que la etiqueta 'Atracción'. } 1. Qf3 Rxg2+ { El negro sacrifica la torre para llevar el rey a la casilla insegura g2. } 2. Kxg2 { Las blancas no tiene otra opción que recapturar. } 2... Qh2# { Con el rey blanco atraído a la peligrosa casilla g2, el negro puede dar mate ahora. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Bloqueo"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Bloqueo"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/7wCeDwNf"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r5k1/pp3rBp/8/1P1Q2pq/2P1Ppn1/6P1/P1N1PPb1/R4RK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:32:40"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Bloqueo
+https://es.chesstempo.com/tactical-motifs#Bloqueo
+
+El bloqueo ocurre cuando un jugador fuerza el movimiento de una pieza adversaria a una casilla para detener el escape, antes disponible, de otra pieza adversaria hacia esa casilla. El bloqueo se logra con frecuencia por medio de un sacrificio, atrayendo una pieza a la casilla donde se hará el bloqueo. La diferencia entre el bloqueo y la interferencia es que la interferencia bloquea el contacto defensivo de dos piezas enemigas y las tácticas de bloqueo bloquean la ruta de escape previamente disponible de una pieza. El bloqueo tampoco debe confundirse con la interposición defensiva. El bloqueo se trata de bloquear las rutas de escape, NO bloquear un ataque a tus propias piezas, y este último debe etiquetarse como interposición defensiva. } 1. Kxg2 { Las negras desearían dar mate en h2, pero el blanco puede escapar a f3. } 1... f3+ { Las negras sacrifican un peón en f3 } 2. exf3 { las blancas deben recapturar y la vía de escape por f3 está ahora bloqueada } 2... Qh2# { y el negro puede ahora dar mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/ndZY0DM8"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:34:10"]
+[Orientation "white"]
+
+{ Clavada
+https://es.chesstempo.com/tactical-motifs#Clavada
+
+Una clavada sucede cuando una pieza atacada no puede moverse sin exponer al ataque a una pieza de más valor que está tras ella. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada absoluta 1"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada absoluta 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/yzeUt8OI"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "1r4k1/7p/4pQp1/2B5/2q1PK2/8/5PPP/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:36:02"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Clavada absoluta
+https://es.chesstempo.com/tactical-motifs#Clavada%20absoluta
+
+Una clavada absoluta sucede cuando una pieza está en la misma línea de ataque que el rey de la pieza clavada y delante de este. Por ello, la pieza clavada no puede mover legalmente fuera de la línea de ataque. } 1. Bd4 Rf8 { Una clavada absoluta de la dama blanca contra su rey. } { [%cal Rf8f4] } 2. Qxf8+ { El blanco no tiene otra opción que cambiar la dama por su torre, y el negro ganará. } 2... Kxf8 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada absoluta 2"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada absoluta 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/ZDOlw88v"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6rk/ppp2qpp/8/4B1Q1/1PP2P1P/P2P4/7K/6R1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:37:51"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Clavada absoluta
+https://es.chesstempo.com/tactical-motifs#Clavada%20absoluta } 1... h5 2. Qh6# { La dama blanca no puede ser capturada por el peón, porque está en una clavada absoluta por el alfil de e5. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada absoluta 3"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada absoluta 3"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/flO3Wowr"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6k1/1p3pp1/7p/4rq2/p7/P1Q3P1/1PKR3P/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:38:56"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Clavada absoluta
+https://es.chesstempo.com/tactical-motifs#Clavada%20absoluta } 1. Kc1 Rc5 { La dama blanca está clavada, así que no puede ir a un lugar seguro. Advierta que esto NO es un pincho, porque para serlo la pieza de mayor valor (el rey) debería estar delante de la dama, no detrás. } 2. Qxc5 { El blanco consigue cierta compensación } 2... Qxc5+ { pero al final pierde la dama. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada en cruz 1"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada en cruz 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/Gt0LjZeN"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6k1/4pp1p/3p2p1/2nP4/2P2P2/4QBP1/r2R3P/q5K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:39:57"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Clavada en cruz
+https://es.chesstempo.com/tactical-motifs#Clavada%20en%20cruz
+
+Una clavada cruzada ocurre cuando una pieza está clavada en múltiples direcciones. } 1. Kg2 Qc1 { El negro ahora tiene sometida a la torre blanca a una clavada cruzada, contra la dama blanca por la dama negra, y contra el rey blanco por la torre negra. } { [%cal Rc1e3,Ra2g2] } 2. Rxa2 { El blanco opta por tomar la torre en compensación por la dama. } 2... Qxe3 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada en cruz 2"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada en cruz 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/jWwo5KPi"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "4r1k1/5bp1/2q4p/p1Bp4/P7/1P1B1nPP/5QK1/5R2 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:40:57"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Clavada en cruz
+https://es.chesstempo.com/tactical-motifs#Clavada%20en%20cruz } 1... d4 2. Qxf3 { El blanco ha ganado el caballo; sin embargo, el negro parece tener una réplica: } 2... Bd5 { Aparentemente clavando la dama contra su propia rey. Pero el blanco tiene otro as en la manga } 3. Bc4 { clavando al alfil negro en una clavada en cruz. El alfil está ahora clavado por el alfil blanco contra el rey negro, y por la dama blanca contra la dama negra, neutralizando completamente la clavada contra su propia dama. } { [%cal Rf3c6,Rc4g8] } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada relativa"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada relativa"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/fTLoZcAb"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r4rk1/pR5p/1nP1p1p1/4qp2/2B5/Q7/5PPP/2R3K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:43:06"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Clavada relativa
+https://es.chesstempo.com/tactical-motifs#Clavada%20relativa
+
+Una clavada relativa ocurre cuando una pieza atacada está delante de, y en la misma línea de ataque de una pieza o casilla de mayor valor. En una clavada relativa, la pieza que está tras la pieza clavada no es el rey, por ello, la pieza clavada legalmente puede mover, pero al hacerlo deja expuesta a captura a una pieza antes protegida. } 1... Rf7 2. Rxb6 { El blanco ha ganado el caballo capturado porque el negro no puede retomar con el peón de a7 debido a que está clavado relativamente por la dama blanca, que comería la torre de a8. } { [%cal Ra3a8] } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada de mate 1"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada de mate 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/1c4K6ghs"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6rk/6b1/2p3q1/ppPpp3/3P3p/1P2P1p1/P4QPP/1N3R1K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:44:35"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Clavada de mate
+https://es.chesstempo.com/tactical-motifs#Clavada%20de%20mate
+
+Un clavada de mate ocurre cuando una pieza atacada está delante (o en la misma línea de ataque) de una casilla que si el atacante la ocupa, ello llevaría a un mate forzado en favor del atacante. La pieza clavada es vulnerable, pues apartarse de la línea de ataque llevará al mate; a menudo, capturar la pieza atacante es la mejor opción del defensor. Advierta que, en ocasiones, estas posiciones pueden parecer pinchos, si hay una pieza rival en la casilla del posible mate que es de menor valor que la pieza atacada; sin embargo, la clave es la clavada, no el pincho, y clavada sería la etiqueta apropiada. La clavada de mate se solapa con la etiqueta de amenaza de mate, y es correcto etiquetar con ambas. } 1. Qf5 Rf8 { La torre negra ahora está clavando a la dama blanca a causa de la casilla f1, pues si la dama se aparta (tomando la dama blanca, por ejemplo), la torre dará mate con 2... Txf1#. } { [%cal Rf8f1] } 2. Qxf8+ { Cambiando la dama por la torre. } 2... Bxf8 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Clavada de mate 2"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Clavada de mate 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/ytqLuKR1"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r5k1/5p1p/1r1p4/3RbN2/8/6P1/5P1P/3R2K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:45:33"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Clavada de mate
+https://es.chesstempo.com/tactical-motifs#Clavada%20de%20mate } 1... Ra2 2. Rxe5 { El peón negro no puede retomar la torre porque está atado en una clavada de mate, debido a la amenaza de mate 3.Txd8#. } { [%cal Rd1d8] } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Coerción"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Coerción"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/6Xa4QGDf"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "8/pp6/4N1pk/5n2/8/1P6/P1r4P/5R1K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:46:38"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Coerción
+https://es.chesstempo.com/tactical-motifs#Coerci%C3%B3n
+
+La coerción ocurre cuando un jugador obliga a una pieza a ir a una casilla donde más tarde será atacada. Esta etiqueta se ha concebido para diferenciar dos situaciones a las que en el pasado se les aplicaba la etiqueta de atracción. La etiqueta Atracción debe usarse ahora cuando una pieza es atraída a una casilla mediante un sacrificio activo. La etiqueta Coerción debe usarse cuando la pieza es arrastrada a una casilla sin un sacrificio activo, o cuando la pieza ha sido obligada a aceptar un sacrificio pasivo. Una forma de ver la diferencia entre coerción y atracción es que la coerción empuja una pieza a una casilla (normalmente mediante un ataque directo), mientras que la atracción tira de una pieza hacia una casilla, normalmente para capturar una pieza atacante activamente sacrificada. } 1. Rf3 Rc1+ { El negro está forzando (coerción) al rey blanco a ir a una casilla donde puede recibir una horquilla } 2. Kg2 { y ahora el rey y la torre pueden recibir una horquilla. } 2... Nh4+ 3. Kg3 Nxf3 4. Kxf3 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Contrajaque 1"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Contrajaque 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/h2eCoT1S"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r3k2r/1p3ppp/p7/5Q2/4p1nq/2P5/PP1N1PPb/R1B2R1K w kq - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:47:39"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Contrajaque
+https://es.chesstempo.com/tactical-motifs#Contrajaque
+
+Un contrajaque (a veces llamado jaque en cruz) sucede cuando una jugada hace una interposición defensiva, tapando un jaque contra el rey propio, y al mismo tiempo a su vez da jaque contra el rey rival. El jaque contra el rey rival es a menudo una descubierta, pero la pieza que se interpone puede ser también la que da el jaque. Es aceptable etiquetar los contrajaques en descubierta a la vez como contrajaque Y jaque en descubierta; y el contrajaque con interposición defensiva a la vez como contrajaque e interposición defensiva. } 1. Qxe4+ Be5+ { Un bello contrajaque que lleva al mate. El alfil ha descubierto un jaque de la dama, y simultáneamente se interpone en el jaque de la dama blanca contra el rey propio. } { [%cal Ge4e7,Rh4h1] } 2. Kg1 Qh2# { dando mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Contrajaque 2"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Contrajaque 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/KV9TxHeb"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "3r2k1/3P2p1/1q3b2/3Rp3/2Q5/2p5/P1P2PPP/6K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:48:44"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Contrajaque
+https://es.chesstempo.com/tactical-motifs#Contrajaque } 1... Qb1+ 2. Rd1+ { En una sola jugada el blanco se ha interpuesto en el jaque contra su propio rey y ha descubierto un ataque contra el rey enemigo. } { [%cal Yb1g1,Rc4g8] } 2... Kf8 { el negro debe mover el rey } 3. Rxb1 { y el blanco gana la dama. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Contrajaque 3"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Contrajaque 3"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/G6NhB8Mx"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "8/2Q5/8/6pp/2p4k/7P/6PK/2q5 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:49:28"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Contrajaque
+https://es.chesstempo.com/tactical-motifs#Contrajaque } 1... Qf4+ { El rey negro está ya en serios problemas, y el negro ha ofrecido el cambio de damas con jaque. } 2. g3+ { Sin embargo, el blanco no está obligado a cambiar damas, debido a este contrajaque con interposición defensiva. } 2... Qxg3+ 3. Qxg3# { 1-0 White wins by checkmate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Control de la casilla de escape 1"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Control de la casilla de escape 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/ujTJEUcd"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2r5/1p6/p6p/3np1p1/5k2/1P1rpP2/P3R1PP/4BRK1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:50:44"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Control de la casilla de escape
+https://es.chesstempo.com/tactical-motifs#Control%20de%20la%20casilla%20de%20escape
+
+Una jugada que controla la(s) casilla(s) de escape de una pieza enemiga, haciéndola vulnerable a un ataque. La idea es más común en secuencias de mate, pero puede aparecer también en otras situaciones, como las de pieza atrapada. Aunque la jugada que controla la casilla de escape puede ser una jugada tranquila que conduce a un ataque, también es posible que la jugada que evita el escape y la que desencadena el ataque sean la misma. } 1... b5 2. g4 { El rey negro tiene su movilidad limitada, y la jugada de peón controla la última casilla de escape disponible, } 2... Rdc3 3. Bg3# { permitiendo al alfil dar mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Control de la casilla de escape 2"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Control de la casilla de escape 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/wLT6FsRd"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "q2rrb2/1b1n1k2/pp2pnQp/8/2PP1P2/P5NP/1B4P1/1BR1R1K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:51:41"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Control de la casilla de escape
+https://es.chesstempo.com/tactical-motifs#Control%20de%20la%20casilla%20de%20escape } 1... Ke7 2. Nf5# { Aquí, el caballo no solo está dando mate, sino también controlando la casilla de escape d6. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Control de la casilla de escape 3"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Control de la casilla de escape 3"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/vDJg9i36"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6k1/pr5p/r5pQ/1bp4P/3pR3/4p1N1/KP4P1/4R3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:52:46"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Control de la casilla de escape
+https://es.chesstempo.com/tactical-motifs#Control%20de%20la%20casilla%20de%20escape } 1. Kb3 Bd3# { El alfil permite un jaque a la descubierta de la torre de b7, a la vez que también controla las casillas de escape del rey blanco c2 y c4. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Control de la casilla de escape 4"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Control de la casilla de escape 4"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/3xznbCvM"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "8/6bk/3p3p/3bp1pP/8/4N3/r3KB2/6R1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:53:37"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Control de la casilla de escape
+https://es.chesstempo.com/tactical-motifs#Control%20de%20la%20casilla%20de%20escape } 1. Kd3 e4# { Otro ejemplo de control de una casilla de escape con una descubierta, pero esta vez es la pieza descubierta, no la pieza que permite la descubierta, la que está controlando las casillas de escape (las casillas d4 y c3 en este ejemplo). } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Debilidad en la última fila"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Debilidad en la última fila"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/DGRXecVF"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "4q2k/pQp3pp/2n5/4pr2/8/2P2N2/P1P2PPP/1R4K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:54:45"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Debilidad en la última fila
+https://es.chesstempo.com/tactical-motifs#Debilidad%20%C3%BAltima%20fila
+
+En ciertas situaciones, el mate del pasillo puede no ser posible, pero su mera amenaza puede ser suficiente para que un jugador gane material. } 1... Rf7 2. Qxc6 { El blanco puede tomar el caballo sin miedo a 2...Dxc6, debido a la amenaza del mate del pasillo que se produciría rápidamente tras Tb8+. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Desclavada"]
+[Date "2023.02.23"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Desclavada"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/YFKSg334"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r1b1k2r/1p3ppp/p2qp3/2p1n3/2B5/5Q2/PPPP1PPP/R1B1K2R w KQkq - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.23"]
+[UTCTime "19:55:48"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Desclavada
+https://es.chesstempo.com/tactical-motifs#Desclavada
+
+Quitar una clavada de una pieza, de forma que pueda usarse para obtener una ventaja táctica. } 1. Qg3 { Aquí parece que el caballo está clavado a causa de la dama. Sin embargo, el caballo se desclava tomando en c4, una casilla que también permite al caballo proteger a la dama. } 1... Nxc4 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Descubierta"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Descubierta"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/39RJUDtH"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:07:02"]
+[Orientation "white"]
+
+{ Descubierta
+https://es.chesstempo.com/tactical-motifs#Descubierta
+
+Una jugada que abre una línea de ataque o defensa de o para otra pieza amiga o casilla. La variedad más común es un ataque a la descubierta, donde el movimiento de una pieza lanza un ataque de otra pieza que antes estaba bloqueado por la pieza que se ha movido; sin embargo, las descubiertas pueden llevar a cabo tareas atacantes Y defensivas. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ataque a la descubierta"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ataque a la descubierta"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/B4tjBntY"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "3n4/3k1p1p/B2P2p1/8/2P2P2/P5PP/2P1r3/1R4K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:08:10"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Ataque a la descubierta
+https://es.chesstempo.com/tactical-motifs#Ataque%20a%20la%20descubierta
+
+Un ataque a la descubierta sucede cuando un jugador mueve una pieza que libera un ataque que estaba previamente bloqueado por la pieza que se ha movido. Este ataque debe producirse contra otra pieza o una casilla importante. } 1... Kxd6 2. c5+ { Esta jugada de peón descubre un ataque del alfil blanco contra la torre negra; también ataca al rey negro. } 2... Kxc5 { El negro debe ocuparse del jaque } 3. Bxe2 { y mientras tanto el blanco toma la torre. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Jaque a la descubierta"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Jaque a la descubierta"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/yG8A8JZv"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "8/1P1b2kp/4ppp1/4Q3/4P3/1R4PK/4q1BP/r7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:09:58"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Jaque a la descubierta
+https://es.chesstempo.com/tactical-motifs#Jaque%20a%20la%20descubierta
+
+Un ataque a la descubierta donde la pieza recién descubierta jaquea al rey rival. } 1. Qc5 e5+ { El avance del peón descubre un ataque del alfil de d7 contra el rey blanco } { [%cal Rd7h3] } 2. g4 Qxg4# { y el negro da mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Descubierta - Jaque doble"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Descubierta - Jaque doble"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/3kT9kv8j"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "6Qk/p6p/1p1BR3/2pB4/1nPb4/7P/PP5K/1q6 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:12:04"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Descubierta - Jaque doble
+https://es.chesstempo.com/tactical-motifs#Jaque%20doble
+
+Una jugada que da jaque al rey rival con dos piezas a la vez. } 1... Kxg8 2. Rg6+ { Esta jugada de torre es un jaque doble, puesto que al rey le dan jaque tanto la torre como el alfil de d5, en un ataque a la descubierta } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Jaques a la descubierta"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Jaques a la descubierta"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/jSM0zkPS"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r5k1/q2bQ1pp/2p5/r3p3/3ppP2/P5P1/4PNKP/RR6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:13:31"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Jaques a la descubierta
+https://es.chesstempo.com/tactical-motifs#Jaques%20a%20la%20descubierta
+
+Un ataque a la descubierta donde la pieza que se mueve (la descubridora) da jaque al rey rival. Si tanto la pieza descubierta como la descubridora están jaqueando, use la etiqueta jaque doble en vez de esta. } 1. fxe5 Bh3+ { El alfil (el descubridor) jaquea mientras descubre un ataque de la dama negra sobre la dama blanca. } { [%cal Ra7e7] } 2. Kxh3 { Debido al jaque del descubridor, no hay nada que el blanco pueda hacer para evitar perder la dama. } 2... Qxe7 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Defensa a la descubierta"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Defensa a la descubierta"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/SxxOX0Ad"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "5q2/p1k5/6p1/2pP2P1/2PnRp2/Pr5B/5P2/K2Q4 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:14:36"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Defensa a la descubierta
+https://es.chesstempo.com/tactical-motifs#Defensa%20a%20la%20descubierta
+
+Una jugada que abre una línea de defensa sobre una pieza amiga o una casilla antes infradefendida, línea de defensa que antes estaba bloqueada por la pieza que se ha movido. } 1. Rxd4 { En esta posición, al negro le gustaría tanto salvar su propia torre como capturar la torre blanca con el peón. Esto puede conseguirse con la ayuda de una defensa a la descubierta. } 1... Rxa3+ { El negro ha apartado ahora la torre del ataque de la dama blanca, y lo que es más importante, la torre está alineada ahora en la misma diagonal que la propia dama negra. } { [%cal Gf8a3] } 2. Kb2 { El blanco se defiende del jaque, y pone bajo ataque a la torre negra de nuevo. } 2... cxd4 { Sin embargo, el negro puede ahora tomar la torre blanca con una jugada que realiza una defensa a la descubierta de la torre negra por la dama negra, consiguiendo el objetivo de ganar la torre blanca manteniendo a salvo la propia torre. } { [%cal Gf8a3] } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Despeje"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Despeje"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/iMocO7oG"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r4k2/pp2p1bQ/5r2/6NB/3p4/8/PP2q2P/6RK b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:16:57"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Despeje
+https://es.chesstempo.com/tactical-motifs#Despeje
+
+El despeje aparece en dos formas; la primera se da cuando un jugador mueve una de sus piezas para dejar libre una casilla para otra de sus piezas. El segundo tipo de despeje ocurre cuando un jugador obliga a una pieza a dejar una diagonal, columna o fila (a menudo usando un sacrificio) para dejar sitio para que otra pieza utilice o ataque el camino despejado. Advierta que a veces se llama también despeje a aquellos casos en los que un jugador quita una pieza para dar paso a otra pieza que está tras ella, de forma que ataque a otra casilla o pieza; sin embargo, en Chess Tempo deben considerarse ataques a la descubierta. } 1... Qe5 2. Qh8+ { El alfil impide que la torre tome el control de la columna g; ofrecer la dama en sacrificio apartará al alfil de la columna } 2... Bxh8 { y el alfil se ha despejado } 3. Nh7# { y ahora, con la torre cubriendo las casillas de escape, el blanco da mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Despeje de casilla"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Despeje de casilla"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/pVDjsKIg"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r2qrbk1/3n2pp/2p2p2/ppn1p2b/4P3/4NPPB/PPP3QP/3RNRBK b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:18:50"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Despeje de casilla
+https://es.chesstempo.com/tactical-motifs#Despeje%20de%20casilla
+
+Un jugador mueve una de sus piezas para despejar una casilla para que la use otra de sus piezas. } 1... Qc7 { El alfil blanco de h3 toma el caballo negro de d7 } 2. Bxd7 { **despejando** la casilla h3 } { [%csl Yh3] } 2... Nxd7 { El blanco puede ahora usar la casilla despejada para dar una **horquilla de dama** contra el caballo negro de d6 y el alfil de h5. } 3. Qh3 { Incapaz de defender sus dos piezas, el negro prefiere defender el caballo de d7 } { [%cal Rh3d7,Rh3h5] } 3... Rad8 { permitiendo la captura del alfil } 4. Qxh5 { y el blanco gana una pieza y la partida. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Despeje de columna"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Despeje de columna"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/slPNRq51"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r3k2r/1ppq1ppp/1p2p3/n2PPb2/1bP2Q2/2N2N1P/PP4P1/2KR1B1R w kq - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:20:06"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Despeje de columna
+https://es.chesstempo.com/tactical-motifs#Despeje%20de%20columna
+
+Un jugador aparta una pieza de una columna (a menudo usando un sacrificio) para permitir que otra pieza use o ataque la columna despejada. Advierta que los despejes donde un jugador despeja una pieza para permitir que una pieza que está tras ella ataque otra casilla o pieza a veces se designan también como despejes; sin embargo, en ChessTempo estos deben considerarse ataques a la descubierta. } 1. dxe6 { Al negro le gustaría usar todo el largo de la columna a para permitir que la torre blanca de a8 amenace al rey blanco. Sin embargo, tanto su caballo como el peón blanco de a están en su camino. } { [%cal Ra8a1] } 1... Nb3+ { En jaque, el rey no puede mover, así que retomar con el peón es la única opción del blanco. } 2. axb3 { Y ahora tiene la vía libre por la columna a. } { [%cal Ra8a1] } 2... Ra1+ { La torre se mueve en busca de su presa por la despejada columna } 3. Nb1 Rxb1# { y da mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Despeje diagonal"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Despeje diagonal"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/XxyLIugv"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r1b4k/5prp/pq1p4/4p2N/1p2P2Q/1P2N3/1PP3PP/5R1K b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:21:29"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Despeje diagonal
+https://es.chesstempo.com/tactical-motifs#Despeje%20de%20diagonal
+
+Un jugador aparta una pieza de la diagonal (a menudo usando un sacrificio) para dejar sitio para que otra pieza use o ataque la diagonal despejada. Advierta que los despejes donde un jugador despeja una pieza para permitir que una pieza que está tras ella ataque otra casilla o pieza a veces se designan también como despejes; sin embargo, en ChessTempo estos deben considerarse ataques a la descubierta. } 1... Qxe3 { Al blanco le gustaría dar mate en g8, pero el negro tiene algunos recursos defensivos que requieren algunas tretas para alcanzar las condiciones adecuadas que permitan el mate. } { [%csl Rg7] } 2. Qd8+ (2. Qf6 Qg5) 2... Rg8 { El blanco ahora ha obligado al negro a apartar la torre de la diagonal f6-h8 } 3. Qf6+ { Una vez despejada, mover la torre a f6 ahora gana un tiempo, porque, debido al despeje, la jugada es ahora un jaque, así que la dama negra ya no tiene tiempo para defender } 3... Rg7 4. Qxg7# { y ahora el blanco da mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Despeje de fila"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Despeje de fila"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/aVz5GU25"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "3Q4/6pk/2p4p/8/P2p1nP1/1P3q2/5B1P/5K2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:23:15"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Despeje de fila
+https://es.chesstempo.com/tactical-motifs#Despeje%20de%20fila
+
+Un jugador aparta una pieza de la fila (a menudo usando un sacrificio) para dejar sitio para que otra pieza use o ataque la fila despejada. Advierta que los despejes donde un jugador despeja una pieza para permitir que una pieza que está tras ella ataque otra casilla o pieza a veces se designan también como despejes; sin embargo, en ChessTempo estos deben considerarse ataques a la descubierta. } 1. Qxd4 Qh1+ 2. Bg1 { El jaque de la dama negra ha forzado al alfil a despejar la segunda fila, permitiendo las operaciones del negro a lo largo de esta fila. } { [%cal Rg2a2] } 2... Qg2+ { Empujando al rey a una posición donde puede recibir jaque. } 3. Ke1 Qe2# { Usando la antes bloqueada, pero ahora despejada fila para mover a la casilla de mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/XLLNWzeQ"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:29:16"]
+[Orientation "white"]
+
+{ Eliminación de la defensa
+https://es.chesstempo.com/tactical-motifs#Eliminaci%C3%B3n%20de%20la%20defensa
+
+Un tema táctico en la que una pieza que protege a una de sus propias piezas (o casillas importantes) no puede continuar con la protección, lo que hace que la pieza protegida se vuelva vulnerable. Hay 4 subvariedades principales de este motivo: señuelo para el defensor, ataque al defensor, captura del defensor e interferencia. Señuelo y ataque al defensor se consideran subtipos de distracción. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa - Captura del defensor 1"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa - Captura del defensor 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/RwqGZBGq"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2r5/p6p/1p1n1k2/4r1p1/2PKp1P1/4B2P/P1R2P2/2R5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:31:43"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Captura del defensor
+https://es.chesstempo.com/tactical-motifs#Captura%20del%20defensor
+
+El jugador captura una pieza rival que previamente estaba defendiendo una pieza o casilla, lo que conduce a que una pieza o casilla antes defendida quede atacada. A esto se le llama a menudo eliminación de la defensa, pero para evitar que se confunda con el desvío (en el que el defensor es eliminado desviándolo, en vez de capturándolo), usamos en su lugar la expresión más concreta "Captura del defensor". } 1. h4 { El rey blanco está en apuros, pero ¿cómo aprovechar esto? Cb5 parece tentador, pero b5 está protegida por el peón de c4. } 1... Rxc4+ { El negro sacrifica la torre para eliminar el peón defensor. } 2. Rxc4 { El negro retoma } 2... Nb5# { y con el defensor desaparecido, el negro ahora da mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa - Captura del defensor 2"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa - Captura del defensor 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/xHMmtl7l"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2b2r2/Q4pkp/2R1p1p1/2p1p1B1/4P2N/2Pqn1P1/1r4BP/5RK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:32:55"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Captura del defensor
+https://es.chesstempo.com/tactical-motifs#Captura%20del%20defensor } 1. Qxc5 { El negro ataca la casilla f1 dos veces, y le gustaría dar mate ahí, pero actualmente el blanco tiene dos defensores de la torre en f1. } { [%cal Rd3f1,Gg1f1,Gg2f1,Re3f1] } 1... Rxg2+ { Capturar uno de los defensores es un ejemplo clásico de eliminación de la defensa. } 2. Kh1 { o } (2. Nxg2 Qxf1#) 2... Qxf1# { Mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Elimninación de la defensa - Distracción"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Elimninación de la defensa - Distracción"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/3llQC6Uw"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "5r1k/p2B2pp/4R3/8/2Q5/P4q2/7P/b6K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:33:59"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Distracción
+https://es.chesstempo.com/tactical-motifs#Distracci%C3%B3n
+
+La distracción (a veces llamada desvío) supone forzar al rival a mover una pieza que previamente defendía importantes casillas o piezas. Este motivo aparece en dos variedades: ataque al defensor y señuelo para el defensor. } 1. Kg1 Bd4+ { A las negras le gustaría dar mate en f1, pero la dama blanca está protegiendo esa casilla; dando jaque con el alfil, el negro obliga a la dama a abandonar la protección de f1. } 2. Qxd4 { La dama debe capturar, apartada ahora de la protección de la casilla f1. } 2... Qf1# { Sin la protección, el negro ha dado mate en f1. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa - Distracción - Ataque al defensor"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa - Distracción - Ataque al defensor"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/lJtoXt9E"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r4k2/ppp1Rp1p/1b1n1p2/8/6P1/Pr5P/6B1/2B1R2K b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:35:25"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Distracción - Ataque al defensor
+https://es.chesstempo.com/tactical-motifs#Ataque%20al%20defensor
+
+Un tema táctico donde una unidad defensiva es distraída de su labor defensiva sometiéndola a un ataque directo. La pieza debe mover y la pieza (o casilla) antes defendida se vuelve vulnerable. Advierta que la pieza atacada no es capturada de hecho en este motivo; si lo fuera, debería usarse en su lugar la etiqueta 'captura del defensor'. También no se está moviendo para llevar a cabo otra labor, como en el subtipo de distracción 'atracción', sino que se mueve simplemente para rehuir el ataque. } 1... Re8 { El blanco tiene superioridad de material y amenazas de mate, pero la torre negra de e8 está actualmente protegida por el rey negro y el caballo. } { [%cal Gd6e8,Gf8e8,Re1e8] } 2. Bh6+ { Atacando al rey con jaque. } 2... Kg8 { El rey atacado, que estaba ayudando a proteger la torre de e8, está ahora en jaque y ha sido apartado de su posición defensora. } 3. Rxe8+ { Sin los dos defensores de e8 (y la casilla de escape g7 bloqueada), el blanco puede ahora dar mate, primero tomando la torre. } 3... Nxe8 { El rey retoma, pero con solo un protector, esto no es suficiente } 4. Rxe8# { y el blanco ahora da mate en la antes defendida casilla e8, pues el rey ha tenido que abandonar la defensa tras ser atacado, y huir a g8. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa - Distracción - Señuelo al defensor"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa - Distracción - Señuelo al defensor"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/5L9i1lDI"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "2Q3nk/1r2q1rp/2p3p1/2P1p1P1/1PBpP3/3K1P2/7R/7R b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:36:32"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Distracción - Señuelo al defensor
+https://es.chesstempo.com/tactical-motifs#Se%C3%B1uelo%20para%20el%20defensor
+
+El señuelo para el defensor es un tema táctico que sucede cuando usted distrae a una unidad defensiva de su labor atrayéndola a otra casilla, (por ejemplo, creando una amenaza a la que la pieza debe responder moviéndose). Advierta que aunque la distracción mediante señuelo difiere de la distracción por ataque, la pieza atraída puede de hecho estar atacada. La idea clave en el señuelo es que el movimiento del defensor a otra casilla ocurre para llevar a cabo otra labor en esa casilla, como recapturar una pieza que ha sido capturada por el rival o bloquear un ataque, en vez de apartarse para simplemente huir de un ataque. De hecho, la pieza atraída puede seguir atacada en su nueva casilla. } 1... Qc7 { El blanco está atacando el caballo de g8 dos veces, y le gustaría dar mate en esa casilla. Sin embargo, el negro actualmente está defendiendo el caballo con el rey y la torre. } { [%cal Gh8g8,Gg7g8,Rc8g8,Rc4g8] } 2. Rxh7+ { Dando jaque al rey, el negro no tiene ahora otra opción sino tomar la pieza que da jaque con la torre que estaba ayudando a proteger el caballo de g8. Advierta que aunque la torre está de hecho atacada, esto se considera una atracción de la torre, pues esta abandona la defensa del caballo para proteger a su rey, en vez de rehuir un ataque, así que se trata del subtipo 'atracción', no de un 'ataque', dentro de los subtipos de distracción. } 2... Rxh7 { Atraída para bloquear el jaque } 3. Qxg8# { y ahora, cuando la torre ya no protege g8, el blanco puede dar mate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa - Interferencia 1"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa - Interferencia 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/WGUWUKxr"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "4b1k1/p4p2/8/1pK5/1B3qP1/P2R4/1P1R4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:37:50"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Interferencia
+https://es.chesstempo.com/tactical-motifs#Interferencia
+
+La interferencia ocurre cuando un jugador corta el contacto defensivo entre dos piezas enemigas, quitando la defensa de una o ambas, creando así posibles objetivos de ataque. El jugador corta la línea entre un alfil, torre o dama rival y una pieza o casilla importante que están defendiendo, colocando una de sus propias piezas en medio de la línea defensiva o forzando al rival a hacerlo con una de sus piezas. La interferencia se puede realizar simultáneamente con una horquilla, cuando la pieza del medio ataca a ambas piezas adversarias. La diferencia entre interferencia y bloqueo es que la interferencia bloquea la defensa de una pieza enemiga sobre otra pieza enemiga (o casilla importante) y el bloqueo evita que una pieza enemiga se mueva a una casilla de escape forzando la colocación de otra pieza enemiga en la potencial casilla de escape. La interferencia no debe confundirse con la interposición defensiva. Si un jugador defiende un jaque o un ataque de una pieza enemiga interponiendo una pieza en la línea del atacante, esto no es una interferencia porque esa línea obviamente no es un contacto defensivo de dos piezas enemigas. } 1. Rd8 Qc7+ { La dama negra ha dado jaque; la única posición segura está en la columna d, lo que bloquea la protección mutua que se daba antes entre las torres. } 2. Kd4 { El rey mueve, bloqueando la columna d } 2... Qxd8+ { y el negro toma la torre, ahora desprotegida. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Eliminación de la defensa - Interferencia 2"]
+[Date "2023.02.24"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Eliminación de la defensa - Interferencia 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/auYoDL6K"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r2q1rk1/pp5p/2p3p1/3p1b2/8/2N1RQ1P/PPP2PP1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.24"]
+[UTCTime "20:39:11"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Eliminación de la defensa - Interferencia
+https://es.chesstempo.com/tactical-motifs#Interferencia } 1. Re7 Be4 { El negro estorba la protección mutua de las torres interponiendo el alfil, y amenazando al mismo tiempo la dama. } 2. Qe3 { El blanco debe salvar la dama } 2... Qxe7 { y el negro puede tomar la torre, ahora desprotegida. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Escalera de bomberos 1"]
+[Date "2023.02.28"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Escalera de bomberos 1"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/dXqsmqKt"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "1rr3k1/2q2ppp/p7/4p3/P1B5/2Q2P2/2P3PP/R2R3K b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.28"]
+[UTCTime "19:01:44"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Escalera de bomberos
+https://es.chesstempo.com/tactical-motifs#Escalera%20de%20bomberos
+
+El truco de la escalera de bomberos comienza con una posición en la que su dama está atacando a la dama enemiga, defendida por una torre en la última fila del rival, y usted puede sacrificar una torre dando un jaque que ataca a la torre enemiga e implementa el tema del señuelo para el defensor. A continuación , se pueden dar tres posibilidades básicas, según la configuración de la posición inicial. Primero, si la última fila es débil, cualquiera que sea la posición relativa de las dos damas, el oponente se ve obligado a aceptar la torre sacrificada, perdiendo su dama. Segundo, si las dos damas y la torre defensora están alineadas en una columna, sin la última fila débil y solo una torre en la defensa, el rival podría mover su rey, no aceptando el sacrificio para evitar perder su dama, pero esto le permitirá tomar la torre defensora y la torre de usted quedará defendida mediante rayos X por su dama. Tercero, si no hay una última fila débil sino dos torres defensoras en la última fila, el sacrificio de torre creará un clavada de una de las torres defensoras contra la otra, y si el rival no acepta el sacrificio (porque perdería su dama) el cambio de damas forzará el despeje de la última fila, lo que le permitirá capturar la otra torre gratis. } 1... Qxc4 { La última fila débil del negro lo hace vulnerable a una combinación de la escalera de bomberos del tipo atracción del defensor. } 2. Rd8+ { Dando jaque al rey } 2... Rxd8 { forzando que la torre que estaba defendiendo a la dama negra sea apartada de la defensa de la dama para responder al jaque. } 3. Qxc4 { Con el defensor desaparecido, el blanco puede ahora tomar la dama negra. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Escalera de bomberos 2"]
+[Date "2023.02.28"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Escalera de bomberos 2"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/cQIk6N35"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "4r1k1/pp1q1p2/5pp1/3p4/6P1/1Q5P/PP3P2/3R2K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.28"]
+[UTCTime "19:02:50"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Escalera de bomberos
+https://es.chesstempo.com/tactical-motifs#Escalera%20de%20bomberos } 1. Qxd5 { Aquí, la última fila del blanco no es débil, puesto que están disponibles las casillas de escape h2 y g2, lo que significa que un jaque en octava no obliga a la recaptura. Sin embargo, con solo una torre en la defensa, el blanco sigue siendo vulnerable a una combinación de la escalera de bomberos. } 1... Re1+ { Atacando a la torre y al rey. El blanco tiene dos opciones: mover el rey o tomar con la torre. } 2. Rxe1 { Tomar con la torre deja a la dama indefensa. } (2. Kg2 { Mover el rey permite al negro tomar la torre, a pesar de que está protegida por la dama blanca, ya que la captura del negro establece una defensa rayos X mutua de su torre y su dama, atravesando la dama blanca. } 2... Rxd1 3. Qxd7 Rxd7 { Dejando a las negras con torre de más. }) 2... Qxd5 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Escalera de bomberos 3"]
+[Date "2023.02.28"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Escalera de bomberos 3"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/GRv7PD3T"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "r2r2k1/2p3p1/4R2p/p1q5/2PN4/2Qp4/1P3PPP/R5K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.28"]
+[UTCTime "19:03:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Escalera de bomberos
+https://es.chesstempo.com/tactical-motifs#Escalera%20de%20bomberos } 1... Qxd4 { Este es el tercer tipo de configuración de la escalera de bomberos. El rival tiene dos torres en octava, y el rey tiene una casilla de escape; sin embargo, el coche de bomberos sigue funcionando porque una de las torres del rival está clavada en defensa de la otra. } 2. Re8+ { Tras el jaque, el negro puede tanto retomar (con lo que el blanco ganaría la dama por una torre) o bien puede mover el rey. } 2... Rxe8 { El caso de la captura, que lleva a la ganancia de la dama a cambio de torre. } (2... Kh7 { Si el rey mueve, el blanco tomará la dama negra } 3. Qxd4 { y ahora la torre negra de d8 está clavada en defensa de la otra torre negra, y el negro puede elegir entre recapturar la dama blanca o cambiar torres. } { [%cal Re8a8] } 3... Rxe8 { La opción del cambio, y el blanco está ahora con dama de más por la torre. } (3... Rxd4 { La opción de recaptura de dama } 4. Rxa8 { y el negro esta ahora con torre de más limpia. })) 3. Qxd4 { Con el blanco con dama de más a cambio de torre. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Evitar ahogado"]
+[Date "2023.02.28"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Evitar ahogado"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/wPnPCnuw"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "8/8/8/8/8/3Nkpp1/7p/5K2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.28"]
+[UTCTime "19:04:48"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Evitar ahogado
+https://es.chesstempo.com/tactical-motifs#Evitar%20Ahogado
+
+Una línea táctica en la que con un correcto orden de las jugadas se evita ahogar al rey del rival. } 1. Nf2 { Capturar el caballo aquí llevaría a un inmediato rey ahogado, así que el negro debe evitar esa tentación, y puede dar mate rápidamente con } 1... g2+ 2. Ke1 g1=Q# { 0-1 Black wins by checkmate. } *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Evitar perpetuo"]
+[Date "2023.02.28"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Evitar perpetuo"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/zZ1A35hr"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "3qr1k1/p5bp/3p2p1/1P3p2/2P2Pn1/1N1QP2P/3B4/5RK1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.28"]
+[UTCTime "19:06:44"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Evitar perpetuo
+https://es.chesstempo.com/tactical-motifs#Evitar%20Perpetuo
+
+Una línea táctia en la que el correcto orden de las jugadas impide al rival dar jaque perpetuo. } 1... Qh4 { El negro ha hecho esta jugada esperando que el blanco caiga en un perpetuo, si juega 2.hxg4 en vez de 2.Dd5+  : } 2. Qd5+ (2. hxg4 Qg3+ 3. Kh1 Qh3+ 4. Kg1 Qg3+ { etcétera }) 2... Kh8 3. hxg4 Qg3+ { es contestada con } 4. Qg2 *
+
+
+[Event "Motivos y temas tácticos - 1ra parte: Ganancia de calidad"]
+[Date "2023.02.28"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Motivos y temas tácticos - 1ra parte"]
+[ChapterName "Ganancia de calidad"]
+[ChapterURL "https://lichess.org/study/us0oX4bZ/T5K45Yi5"]
+[Annotator "https://lichess.org/@/nrg5382"]
+[FEN "5rk1/2R5/3pP2p/6b1/2Pp3r/3B2p1/6P1/R5K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.02.28"]
+[UTCTime "19:07:58"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Ganancia de calidad
+https://es.chesstempo.com/tactical-motifs#Ganancia%20de%20calidad
+
+Para ganar una torre a cambio de un caballo o alfil. Esto usualmente implicará otro motivo (a no ser que la torre estuviera colgando), y es aceptable usar ambas etiquetas, esta y la del otro motivo que hace posible ganar la calidad. } 1. Re1 Be3+ { El jaque de alfil amenaza mate } 2. Rxe3 { Tomar el alfil con la torre es la única jugada legar ahora } 2... dxe3 { y el negro ha cambiado su alfil por la torre, ganando calidad. } *
+
+

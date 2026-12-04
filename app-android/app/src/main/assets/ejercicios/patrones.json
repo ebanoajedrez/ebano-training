@@ -1,0 +1,4924 @@
+{
+ "ejercicios": [
+  {
+   "id": "00O9Z",
+   "rating": 1616,
+   "temas": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "fork",
+    "master",
+    "mate",
+    "mateIn4",
+    "pin",
+    "sacrifice",
+    "veryLong"
+   ],
+   "url": "https://lichess.org/game/DKnGKRmQ#63",
+   "fen": "5Q1R/5p1p/1b3qp1/p6k/P2P4/8/1P2rPPP/5RK1 b - - 8 32",
+   "fen_antes": "5QR1/5p1p/1b3qp1/p6k/P2P4/8/1P2rPPP/5RK1 w - - 7 32",
+   "previa": "g8h8",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Rxf2",
+     "Re1+",
+     "Rf1",
+     "Bxd4+",
+     "Kh1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "00XGg",
+   "rating": 1804,
+   "temas": [
+    "attraction",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "operaMate",
+    "pin",
+    "sacrifice",
+    "veryLong"
+   ],
+   "url": "https://lichess.org/game/HyzlukP8#39",
+   "fen": "2k4r/ppp2ppr/2n5/3b1N2/3p1bP1/5NP1/PPP1QPK1/R3R3 b - - 2 20",
+   "fen_antes": "2k4r/ppp2ppr/2n5/3b1N2/3p1bP1/5NP1/PPP1QP2/R3R1K1 w - - 1 20",
+   "previa": "g1g2",
+   "soluciones": [
+    [
+     "Rh2+",
+     "Kf1",
+     "Rh1+",
+     "Ng1",
+     "Rxg1+",
+     "Kxg1",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "00rTX",
+   "rating": 910,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "hangingPiece",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/MCnmXb6q#47",
+   "fen": "3r2k1/pp3ppp/4p3/2N5/7q/1Q3P2/PP1R2PP/4R2K b - - 0 24",
+   "fen_antes": "3r2k1/pp3ppp/4p3/2N5/7q/1Q3P2/PP1r2PP/3RR2K w - - 3 24",
+   "previa": "d1d2",
+   "soluciones": [
+    [
+     "Qxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "00uQY",
+   "rating": 940,
+   "temas": [
+    "master",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/Nu5xv7qV#71",
+   "fen": "1r5r/3b4/pk2P3/1p2Q1Np/4BP2/1P5n/P5PP/6RK b - - 0 36",
+   "fen_antes": "1r5r/3b4/pk2P3/1p2Q1Np/4BP2/1P5n/P5PP/R5qK w - - 5 36",
+   "previa": "a1g1",
+   "soluciones": [
+    [
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "00vl5",
+   "rating": 1002,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/FkJvHJjC#47",
+   "fen": "5r2/p1k2qpp/2n5/2N1p3/2b5/1PP1B3/P2Q2PP/4R1K1 b - - 0 24",
+   "fen_antes": "5r2/p1k2qpp/2n5/2N1p3/2b5/2P1B3/PP1Q2PP/4R1K1 w - - 5 24",
+   "previa": "b2b3",
+   "soluciones": [
+    [
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "00wL8",
+   "rating": 853,
+   "temas": [
+    "advancedPawn",
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "promotion",
+    "queenRookEndgame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/JRlzUS96/black#66",
+   "fen": "r5k1/2PR1ppp/8/8/7P/8/P3pqPK/8 w - - 0 34",
+   "fen_antes": "R4rk1/2PR1ppp/8/8/7P/8/P3pqPK/8 b - - 0 33",
+   "previa": "f8a8",
+   "soluciones": [
+    [
+     "Rd8+",
+     "Rxd8",
+     "cxd8=Q#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "00wPZ",
+   "rating": 1391,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "opening",
+    "sacrifice",
+    "short",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/XAwlqpwf#23",
+   "fen": "r1b2rk1/ppp2ppp/8/1B1p4/3bn3/5N2/PPP2qPP/RNBQR2K b - - 1 12",
+   "fen_antes": "r1b2rk1/ppp2ppp/8/1B1pN3/3bn3/8/PPP2qPP/RNBQR2K w - - 0 12",
+   "previa": "e5f3",
+   "soluciones": [
+    [
+     "Qg1+",
+     "Nxg1",
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "00xDa",
+   "rating": 1275,
+   "temas": [
+    "endgame",
+    "master",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/trNxydY0#55",
+   "fen": "R7/3kbpp1/4p3/1p1pP3/2pPb1P1/1PP1B3/1Q3P1r/6K1 b - - 0 28",
+   "fen_antes": "q7/3kbpp1/4p3/1p1pP3/2pPb1P1/1PP1B3/1Q3P1r/R5K1 w - - 0 28",
+   "previa": "a1a8",
+   "soluciones": [
+    [
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "00y2j",
+   "rating": 1565,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "morphysMate",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/5qeC9Wl2#67",
+   "fen": "3B4/1p4kp/2b1Pp2/1pN2RpK/1P6/7P/6r1/8 b - - 0 34",
+   "fen_antes": "3r4/1pB3kp/2b1Pp2/1pN2RpK/1P6/7P/6r1/8 w - - 0 34",
+   "previa": "c7d8",
+   "soluciones": [
+    [
+     "Be8#"
+    ]
+   ],
+   "tipo": "mate de Morphy",
+   "distancia": 0
+  },
+  {
+   "id": "00yzf",
+   "rating": 1861,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short",
+    "vukovicMate"
+   ],
+   "url": "https://lichess.org/game/OIVHVypq/black#58",
+   "fen": "3rk3/3N2R1/4P1pr/3pP3/2p5/8/PP4p1/2K5 w - - 0 30",
+   "fen_antes": "3rk3/3N2R1/4P1pr/3pP3/2p5/6p1/PP6/2K5 b - - 3 29",
+   "previa": "g3g2",
+   "soluciones": [
+    [
+     "Nf6+",
+     "Kf8",
+     "Rf7#"
+    ]
+   ],
+   "tipo": "mate de Vukovic",
+   "distancia": 0
+  },
+  {
+   "id": "00zQz",
+   "rating": 1282,
+   "temas": [
+    "deflection",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/omHw8uCB#41",
+   "fen": "4rrk1/pB4pp/2N2p2/2p5/6b1/1PN3P1/P1P2P1P/4RK2 b - - 0 21",
+   "fen_antes": "4rrk1/pB4pp/2N2p2/2p5/6b1/1PN3P1/P1P2P1P/R3nK2 w - - 0 21",
+   "previa": "a1e1",
+   "soluciones": [
+    [
+     "Bh3+",
+     "Kg1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "00zVd",
+   "rating": 676,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/i2LOkagE#21",
+   "fen": "3rkbnr/1pp3pp/p4p2/4N3/4R3/8/PPP2PPP/RNB3K1 b k - 0 11",
+   "fen_antes": "3rkbnr/1pp3pp/p4p2/4N3/4b3/8/PPP2PPP/RNB1R1K1 w k - 0 11",
+   "previa": "e1e4",
+   "soluciones": [
+    [
+     "Rd1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "0104L",
+   "rating": 1010,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/3aGTwTFn#49",
+   "fen": "6k1/pQ3pp1/7p/8/3P4/6Pb/PPR2r1P/6K1 b - - 0 25",
+   "fen_antes": "6k1/pQ3pp1/7p/8/3P4/6Pb/PPr2r1P/2R3K1 w - - 0 25",
+   "previa": "c1c2",
+   "soluciones": [
+    [
+     "Rf1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "0123H",
+   "rating": 1316,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/6hjQTc1v/black#50",
+   "fen": "3r1r1k/5Qpp/2p3n1/p3p1N1/P2q4/3P4/B1P2P2/R4K2 w - - 0 26",
+   "fen_antes": "3r1r1k/5Qpp/1qp3n1/p3p1N1/P2B4/3P4/B1P2P2/R4K2 b - - 2 25",
+   "previa": "b6d4",
+   "soluciones": [
+    [
+     "Qg8+",
+     "Rxg8",
+     "Nf7#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "012tD",
+   "rating": 750,
+   "temas": [
+    "advancedPawn",
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "promotion",
+    "queenRookEndgame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/j9DjK4AK#71",
+   "fen": "8/5ppk/7p/2pr4/4p3/4P3/1Qp2PPP/R5K1 b - - 2 36",
+   "fen_antes": "1Q6/5ppk/7p/2pr4/4p3/4P3/2p2PPP/R5K1 w - - 1 36",
+   "previa": "b8b2",
+   "soluciones": [
+    [
+     "Rd1+",
+     "Rxd1",
+     "cxd1=Q#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "012uA",
+   "rating": 1139,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "triangleMate"
+   ],
+   "url": "https://lichess.org/game/giEyOLMZ/black#70",
+   "fen": "r4r2/p1p4R/6k1/3n1pB1/1q1Pb3/8/1P2Q1PP/6K1 w - - 0 36",
+   "fen_antes": "r4r2/p1p2k1R/6R1/3n1pB1/1q1Pb3/8/1P2Q1PP/6K1 b - - 2 35",
+   "previa": "f7g6",
+   "soluciones": [
+    [
+     "Qh5#"
+    ]
+   ],
+   "tipo": "mate del triángulo",
+   "distancia": 0
+  },
+  {
+   "id": "013gO",
+   "rating": 855,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/tTkDD3Pb#57",
+   "fen": "2r5/p3b1k1/8/4pp1K/2Pp2p1/6P1/P1P2R1P/R2Q4 b - - 0 29",
+   "fen_antes": "2r5/p3b1k1/8/4pp1K/2Pp2p1/6P1/P1P1Rq1P/R2Q4 w - - 4 29",
+   "previa": "e2f2",
+   "soluciones": [
+    [
+     "Rh8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "017Lc",
+   "rating": 1059,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/VaAPfIHH#43",
+   "fen": "r1b2rk1/pp3ppp/2p1pn2/8/2P5/n5Q1/PP1BN1PP/KR3B1R b - - 0 22",
+   "fen_antes": "r1b2rk1/pp3ppp/2p1pn2/8/2P5/n5Q1/PP1BN1PP/Kq1R1B1R w - - 10 22",
+   "previa": "d1b1",
+   "soluciones": [
+    [
+     "Nc2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "0192c",
+   "rating": 1041,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/VGL6kiN0/black#48",
+   "fen": "2r3k1/1Q3ppp/2pB4/2Pp1b1n/3p3K/P4P2/6qP/R3R3 w - - 0 25",
+   "fen_antes": "2r3k1/1Q3ppp/2pB4/2Pp1b1n/3p3K/P4P2/4q1PP/R3R3 b - - 3 24",
+   "previa": "e2g2",
+   "soluciones": [
+    [
+     "Qxc8+",
+     "Bxc8",
+     "Re8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01BjV",
+   "rating": 702,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/0vctqXhL#93",
+   "fen": "1r6/8/3bk3/2p5/P2pN3/3P3P/R4PP1/6K1 b - - 0 47",
+   "fen_antes": "1r6/8/3bkN2/2p5/P2pp3/3P3P/R4PP1/6K1 w - - 2 47",
+   "previa": "f6e4",
+   "soluciones": [
+    [
+     "Rb1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01Dog",
+   "rating": 1150,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/sgeXQGIg#35",
+   "fen": "r2N1r2/ppQ4p/2n4k/2b1P1p1/3p2b1/2NP4/PPP3PP/R1B4K b - - 0 18",
+   "fen_antes": "r2N1r2/ppp2Q1p/2n4k/2b1P1p1/3p2b1/2NP4/PPP3PP/R1B4K w - - 1 18",
+   "previa": "f7c7",
+   "soluciones": [
+    [
+     "Rf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01Dsa",
+   "rating": 1023,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/bgWBphZU#91",
+   "fen": "8/7Q/2kp4/4p2P/5r2/3P2K1/6P1/6b1 b - - 0 46",
+   "fen_antes": "8/7Q/2kp4/4p3/5r1P/3P2K1/6P1/6b1 w - - 5 46",
+   "previa": "h4h5",
+   "soluciones": [
+    [
+     "Bf2+",
+     "Kh3",
+     "Rh4#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01EMd",
+   "rating": 1347,
+   "temas": [
+    "attraction",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/cQMrswkE/black#62",
+   "fen": "r6k/3nq1pp/3pBp2/2p1nP2/1p2R2Q/1P5P/r5P1/2B1R1K1 w - - 7 32",
+   "fen_antes": "r6k/4q1pp/1n1pBp2/2p1nP2/1p2R2Q/1P5P/r5P1/2B1R1K1 b - - 6 31",
+   "previa": "b6d7",
+   "soluciones": [
+    [
+     "Qxh7+",
+     "Kxh7",
+     "Rh4#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01GBu",
+   "rating": 1233,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short",
+    "xRayAttack"
+   ],
+   "url": "https://lichess.org/game/t1gBJrWV#45",
+   "fen": "5r1k/3p2bp/p4pp1/qp1Pr3/8/1Q4B1/PP2RPPP/4R1K1 b - - 0 23",
+   "fen_antes": "5r1k/3p2bp/p4pp1/qp1br3/4P3/1Q4B1/PP2RPPP/4R1K1 w - - 0 23",
+   "previa": "e4d5",
+   "soluciones": [
+    [
+     "Qxe1+",
+     "Rxe1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01H4V",
+   "rating": 799,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/ekvxZJSu#67",
+   "fen": "r5k1/6p1/2N3pp/3p4/P2P4/1P5n/6PP/6RK b - - 0 34",
+   "fen_antes": "r5k1/6p1/2N3pp/3p4/P2P4/1P5n/6PP/5RqK w - - 7 34",
+   "previa": "f1g1",
+   "soluciones": [
+    [
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01Hgu",
+   "rating": 1016,
+   "temas": [
+    "endgame",
+    "fork",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/9laF2Tml#61",
+   "fen": "2k5/p1p5/r6B/3b4/8/3P4/PPP2P1P/R4RK1 b - - 0 31",
+   "fen_antes": "2k5/p1p5/r6q/3b4/8/3P4/PPP2P1P/R1B2RK1 w - - 0 31",
+   "previa": "c1h6",
+   "soluciones": [
+    [
+     "Rg6+",
+     "Bg5",
+     "Rxg5#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01IvQ",
+   "rating": 1099,
+   "temas": [
+    "arabianMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/nxBcd0PT/black#88",
+   "fen": "8/2rN1p1k/2P4p/pB6/1b4RP/5K2/8/4r3 w - - 5 45",
+   "fen_antes": "8/2rN1pk1/2P4p/pB6/1b4RP/5K2/8/4r3 b - - 4 44",
+   "previa": "g7h7",
+   "soluciones": [
+    [
+     "Nf6+",
+     "Kh8",
+     "Rg8#"
+    ]
+   ],
+   "tipo": "mate árabe",
+   "distancia": 0
+  },
+  {
+   "id": "01J5O",
+   "rating": 616,
+   "temas": [
+    "anastasiaMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/2DUSUcNf/black#44",
+   "fen": "r4r2/1pp1Nppk/3p4/p3n3/4P3/1PPP2P1/1P1K2P1/3R4 w - - 0 23",
+   "fen_antes": "r4r1k/1pp1NppR/3p4/p3n3/4P3/1PPP2P1/1P1K2P1/3R4 b - - 0 22",
+   "previa": "h8h7",
+   "soluciones": [
+    [
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "01Jrn",
+   "rating": 690,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/eRVQUz9d#67",
+   "fen": "5rk1/3Q1r1p/1p1b2p1/8/1P4R1/7P/3N2P1/5R1K b - - 0 34",
+   "fen_antes": "5rk1/3q1r1p/1p1bQ1p1/8/1P4R1/7P/3N2P1/5R1K w - - 5 34",
+   "previa": "e6d7",
+   "soluciones": [
+    [
+     "Rxf1+",
+     "Nxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01Kb6",
+   "rating": 842,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/SqZYoiw7/black#16",
+   "fen": "r2qkb1r/1b1pnpp1/p1n1p2p/1pp1P3/4NP2/3PBN2/PPP3PP/R2QKB1R w KQkq - 2 9",
+   "fen_antes": "r2qkbnr/1b1p1pp1/p1n1p2p/1pp1P3/4NP2/3PBN2/PPP3PP/R2QKB1R b KQkq - 1 8",
+   "previa": "g8e7",
+   "soluciones": [
+    [
+     "Nd6#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01Md6",
+   "rating": 936,
+   "temas": [
+    "endgame",
+    "master",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/KSMUL81f/black#58",
+   "fen": "6k1/p4pp1/7p/4r3/P2pB3/4n2P/1r4P1/2R1R2K w - - 0 30",
+   "fen_antes": "4r1k1/p4pp1/7p/4P3/P2pB3/4n2P/1r4P1/2R1R2K b - - 0 29",
+   "previa": "e8e5",
+   "soluciones": [
+    [
+     "Rc8+",
+     "Re8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01Mwq",
+   "rating": 793,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/pGz2Uq5K/black#54",
+   "fen": "2r2b2/1p3R2/3kp1p1/1B1p1b2/P2P4/8/1PP1N2r/2K1R3 w - - 2 28",
+   "fen_antes": "r4b2/1p3R2/3kp1p1/1B1p1b2/P2P4/8/1PP1N2r/2K1R3 b - - 1 27",
+   "previa": "a8c8",
+   "soluciones": [
+    [
+     "Rd7#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01N6S",
+   "rating": 1096,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/EjR44IWZ/black#52",
+   "fen": "r2n3k/1pp3pp/p2q4/3P4/P1P1Q3/2P3P1/7P/5RK1 w - - 0 27",
+   "fen_antes": "r2n3k/1pp3pp/p2B1q2/3P4/P1P1Q3/2P3P1/7P/5RK1 b - - 0 26",
+   "previa": "f6d6",
+   "soluciones": [
+    [
+     "Qe8+",
+     "Qf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01PQv",
+   "rating": 1051,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/whjjRDxH#63",
+   "fen": "3k3r/2R2p2/p7/1p4P1/3PpB2/5bP1/P5r1/2R2K2 b - - 14 32",
+   "fen_antes": "3k3r/2R2p2/p7/1p4P1/3PpB2/5bP1/P5r1/4RK2 w - - 13 32",
+   "previa": "e1c1",
+   "soluciones": [
+    [
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01Qdr",
+   "rating": 1635,
+   "temas": [
+    "attraction",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/HyDaLl1q#59",
+   "fen": "6k1/pp4p1/7p/1PPp4/P2b2rq/5QN1/6PP/4R2K b - - 0 30",
+   "fen_antes": "6k1/pp4p1/7p/1PPp4/P2b2rq/5rN1/6PP/3QR2K w - - 0 30",
+   "previa": "d1f3",
+   "soluciones": [
+    [
+     "Qxh2+",
+     "Kxh2",
+     "Rh4#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01QgQ",
+   "rating": 1712,
+   "temas": [
+    "dovetailMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/xBcvuwZY/black#82",
+   "fen": "r1qk4/pp4Q1/4p3/2p1Pp1B/7P/6P1/P5K1/8 w - - 0 42",
+   "fen_antes": "r1qk4/pp4Q1/2p1p3/4Pp1B/7P/6P1/P5K1/8 b - - 4 41",
+   "previa": "c6c5",
+   "soluciones": [
+    [
+     "Qf8+",
+     "Kc7",
+     "Qd6#"
+    ]
+   ],
+   "tipo": "mate de Damiano",
+   "distancia": 0
+  },
+  {
+   "id": "01RPd",
+   "rating": 1005,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/ibPP9sZo#75",
+   "fen": "1R2Q3/6k1/6p1/6P1/2p1b3/2Pn2pP/r7/6K1 b - - 0 38",
+   "fen_antes": "1R6/4P1k1/6p1/6P1/2p1b3/2Pn2pP/r7/6K1 w - - 0 38",
+   "previa": "e7e8q",
+   "soluciones": [
+    [
+     "Ra1+",
+     "Rb1",
+     "Rxb1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01Tea",
+   "rating": 835,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/ueweliE1#51",
+   "fen": "r6r/N2k1pQ1/4p2p/1Nbp4/P3n3/8/2P3PP/R5RK b - - 0 26",
+   "fen_antes": "r6r/N2k1pQ1/4p2p/1Nbp4/P3n3/8/2P3PP/R3R1qK w - - 2 26",
+   "previa": "e1g1",
+   "soluciones": [
+    [
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01WPJ",
+   "rating": 1401,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/FUPqqxNX#113",
+   "fen": "8/R6R/4p2p/3p4/4b1Pk/2r4P/5P1K/8 b - - 6 57",
+   "fen_antes": "8/R5R1/4p2p/3p4/4b1Pk/2r4P/5P1K/8 w - - 5 57",
+   "previa": "g7h7",
+   "soluciones": [
+    [
+     "Rxh3+",
+     "Kg1",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01WoU",
+   "rating": 1133,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/zFo0Fhpa#51",
+   "fen": "6k1/1p4pp/p3N3/2b1r3/8/2P5/PP2n1PP/2B1RR1K b - - 0 26",
+   "fen_antes": "6k1/1p4pp/p3r3/2b1r3/5N2/2P5/PP2n1PP/2B1RR1K w - - 4 26",
+   "previa": "f4e6",
+   "soluciones": [
+    [
+     "Ng3+",
+     "hxg3",
+     "Rh5#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01Wqv",
+   "rating": 1295,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/HvS3Pp9C/black#64",
+   "fen": "7k/1pp2rpp/p6r/4pP2/2Q1Pq2/8/PP4PP/3R3K w - - 0 33",
+   "fen_antes": "5r1k/1pp2Npp/p6r/4pP2/2Q1Pq2/8/PP4PP/3R3K b - - 5 32",
+   "previa": "f8f7",
+   "soluciones": [
+    [
+     "Rd8+",
+     "Rf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01Y2x",
+   "rating": 1603,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/N4lE2j7Y/black#36",
+   "fen": "rn2r1k1/ppq3pp/2p1p3/2B4N/4P3/P2P4/2P2QPP/b4RK1 w - - 0 19",
+   "fen_antes": "rn2r1k1/ppq2ppp/2p1B3/2B4N/4P3/P2P4/2P2QPP/b4RK1 b - - 0 18",
+   "previa": "f7e6",
+   "soluciones": [
+    [
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01Y67",
+   "rating": 1695,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/byEY64hO/black#66",
+   "fen": "3rr3/3q2pk/5b1p/pppB1b1Q/2P5/KP1n4/P4P2/2B3RR w - - 0 34",
+   "fen_antes": "3rr3/1p1q2pk/5b1p/p1pB1b1Q/2P5/KP1n4/P4P2/2B3RR b - - 9 33",
+   "previa": "b7b5",
+   "soluciones": [
+    [
+     "Qxh6+",
+     "gxh6",
+     "Rxh6#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01YDB",
+   "rating": 601,
+   "temas": [
+    "anastasiaMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/tqDuguWq#119",
+   "fen": "8/6p1/4k1N1/5R1P/4n1PK/5P2/8/r7 b - - 0 60",
+   "fen_antes": "8/6p1/4k1N1/5R1P/4n1PK/8/5P2/r7 w - - 11 60",
+   "previa": "f2f3",
+   "soluciones": [
+    [
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "01YyJ",
+   "rating": 814,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/DQs8jnYM/black#46",
+   "fen": "2r3k1/p4ppp/1p3q2/3bR3/7N/P5P1/1P3P1P/4R1K1 w - - 0 24",
+   "fen_antes": "2Q2rk1/p4ppp/1p3q2/3bR3/7N/P5P1/1P3P1P/4R1K1 b - - 0 23",
+   "previa": "f8c8",
+   "soluciones": [
+    [
+     "Re8+",
+     "Rxe8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01ZWA",
+   "rating": 981,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/C4VTQ2sS#51",
+   "fen": "4r1k1/p2Q2bp/4p1p1/1p2r1B1/8/1P5n/P5PP/4R1RK b - - 0 26",
+   "fen_antes": "4r1k1/p2Q2bp/4p1p1/1p2r1B1/8/1P5n/P5PP/4RRqK w - - 4 26",
+   "previa": "f1g1",
+   "soluciones": [
+    [
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01Zuf",
+   "rating": 1606,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/qeg6dwl8/black#52",
+   "fen": "6k1/pn4pp/8/qB1p4/3Pn1Q1/5N1P/5PPK/2r5 w - - 0 27",
+   "fen_antes": "3n2k1/pR4pp/8/qB1p4/3Pn1Q1/5N1P/5PPK/2r5 b - - 12 26",
+   "previa": "d8b7",
+   "soluciones": [
+    [
+     "Qe6+",
+     "Kh8",
+     "Qe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01bxA",
+   "rating": 1731,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "sacrifice",
+    "smotheredMate",
+    "veryLong"
+   ],
+   "url": "https://lichess.org/game/wWcUqm1E/black#60",
+   "fen": "5r1k/p5pp/8/6N1/2Q5/8/Pq3P1P/1b3RK1 w - - 4 31",
+   "fen_antes": "5rk1/p5pp/8/6N1/2Q5/8/Pq3P1P/1b3RK1 b - - 3 30",
+   "previa": "g8h8",
+   "soluciones": [
+    [
+     "Nf7+",
+     "Kg8",
+     "Nh6+",
+     "Kh8",
+     "Qg8+",
+     "Rxg8",
+     "Nf7#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01czg",
+   "rating": 791,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/AXepbRZI#57",
+   "fen": "4kr2/p3n3/2p4Q/2PpP1N1/2pB1p2/q1P5/1R3PPP/6K1 b - - 0 29",
+   "fen_antes": "4kr2/p3n3/2p4Q/2PpP1N1/2pB1p2/q1P5/1r3PPP/1R4K1 w - - 0 29",
+   "previa": "b1b2",
+   "soluciones": [
+    [
+     "Qa1+",
+     "Rb1",
+     "Qxb1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01e0H",
+   "rating": 600,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/dGF4iXPN/black#46",
+   "fen": "6k1/5ppp/1r2p3/3p4/rN2n3/P3P3/1p3PPP/2RR2K1 w - - 0 24",
+   "fen_antes": "6k1/5ppp/1r2p3/3p4/rN2n3/P1p1P3/1P3PPP/2RR2K1 b - - 1 23",
+   "previa": "c3b2",
+   "soluciones": [
+    [
+     "Rc8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01eLb",
+   "rating": 1169,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "master",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/KMLOI5ia/black#114",
+   "fen": "8/7R/4kp2/2K2Npp/4P3/5P2/8/3r2n1 w - - 4 58",
+   "fen_antes": "8/5k1R/5p2/2K2Npp/4P3/5P2/8/3r2n1 b - - 3 57",
+   "previa": "f7e6",
+   "soluciones": [
+    [
+     "Re7#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "01faz",
+   "rating": 1829,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/VaOgGVYf/black#44",
+   "fen": "3nrr1k/1ppR2p1/p6p/6NQ/2B2p1P/1P6/P1PK1PP1/7q w - - 0 23",
+   "fen_antes": "3nrr1k/1ppR2p1/p6p/6NQ/2B2p1P/1P6/P1PK1PP1/q6R b - - 2 22",
+   "previa": "a1h1",
+   "soluciones": [
+    [
+     "Qxh6+",
+     "gxh6",
+     "Rh7#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "01fz7",
+   "rating": 1279,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pin",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/2TXXoWS4/black#26",
+   "fen": "r2qkb1r/pp1bpppp/8/1Np5/Q1P5/8/PP1P1PPP/R1B1R1K1 w kq - 0 14",
+   "fen_antes": "r2qkb1r/pp1Npppp/4b3/1Np5/Q1P5/8/PP1P1PPP/R1B1R1K1 b kq - 0 13",
+   "previa": "e6d7",
+   "soluciones": [
+    [
+     "Nd6#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01gBD",
+   "rating": 1369,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/Oojuy157/black#46",
+   "fen": "2r4k/pb4pp/1p6/3pP3/3Pn3/2Pq2NQ/PP5P/5R1K w - - 0 24",
+   "fen_antes": "2r4k/pb4pp/1p6/3pP3/3Pn3/2PBq1NQ/PP5P/5R1K b - - 4 23",
+   "previa": "e3d3",
+   "soluciones": [
+    [
+     "Qxc8+",
+     "Bxc8",
+     "Rf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01hEk",
+   "rating": 1516,
+   "temas": [
+    "clearance",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/snjYKorv#59",
+   "fen": "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/5RK1 b - - 11 30",
+   "fen_antes": "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/R5K1 w - - 10 30",
+   "previa": "a1f1",
+   "soluciones": [
+    [
+     "Qxg3+",
+     "hxg3",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01m0O",
+   "rating": 1334,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/iczsMBZU/black#68",
+   "fen": "k6r/1bRNp3/pB2P3/1p3p2/5q2/1P6/6p1/R5K1 w - - 0 35",
+   "fen_antes": "k6r/1bRNp3/pB2P3/1p3p2/5q2/1P5p/6P1/R5K1 b - - 1 34",
+   "previa": "h3g2",
+   "soluciones": [
+    [
+     "Rxa6+",
+     "Bxa6",
+     "Ra7#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01rGp",
+   "rating": 843,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "rookEndgame",
+    "short",
+    "xRayAttack"
+   ],
+   "url": "https://lichess.org/game/bxPR69ZC#77",
+   "fen": "1r6/5pkp/6p1/8/8/8/1R3PPP/rR4K1 b - - 0 39",
+   "fen_antes": "1r6/5pkp/6p1/8/8/8/1pR2PPP/rR4K1 w - - 2 39",
+   "previa": "c2b2",
+   "soluciones": [
+    [
+     "Rxb1+",
+     "Rxb1",
+     "Rxb1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01rWZ",
+   "rating": 904,
+   "temas": [
+    "arabianMate",
+    "kingsideAttack",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/WFz9uXcF#53",
+   "fen": "r6k/ppp2B2/3p1b1p/4p2r/2P1Pp2/P2P1n2/1P3P1R/R4Q1K b - - 0 27",
+   "fen_antes": "r6k/ppp2B2/3p1b1p/4p2r/2P1Pp2/P2P1n2/1P3PRq/R4Q1K w - - 0 27",
+   "previa": "g2h2",
+   "soluciones": [
+    [
+     "Rxh2#"
+    ]
+   ],
+   "tipo": "mate árabe",
+   "distancia": 0
+  },
+  {
+   "id": "01rgi",
+   "rating": 1042,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "pin",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/qGETyzwU/black#20",
+   "fen": "r2qkbnr/pp1npppb/2p4p/7P/2P1N3/3B1N2/PP2QPP1/R1B1K2R w KQkq - 1 11",
+   "fen_antes": "rn1qkbnr/pp2pppb/2p4p/7P/2P1N3/3B1N2/PP2QPP1/R1B1K2R b KQkq - 0 10",
+   "previa": "b8d7",
+   "soluciones": [
+    [
+     "Nd6#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "01srl",
+   "rating": 801,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "queenRookEndgame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/T6cxLj6c#67",
+   "fen": "2r1R3/pQ5p/5kp1/1P6/P7/8/5PPP/6K1 b - - 0 34",
+   "fen_antes": "2r1r3/pQ5p/5kp1/1P6/P7/8/5PPP/4R1K1 w - - 1 34",
+   "previa": "e1e8",
+   "soluciones": [
+    [
+     "Rc1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "01wIv",
+   "rating": 1572,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/xNeKTRXN#79",
+   "fen": "3r4/p5R1/8/2p2p1k/4rB2/1KP2bR1/PP3P2/8 b - - 4 40",
+   "fen_antes": "3r4/p5R1/8/2p2p1k/2K1rB2/2P2bR1/PP3P2/8 w - - 3 40",
+   "previa": "c4b3",
+   "soluciones": [
+    [
+     "Bd1+",
+     "Ka3",
+     "Ra4#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "01yBt",
+   "rating": 989,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "morphysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/QNy71vca#87",
+   "fen": "4k1r1/2p4Q/pN3r2/1p6/1P6/P2B3P/7K/3b4 b - - 0 44",
+   "fen_antes": "4k1r1/2pN3Q/pq3r2/1p6/1P6/P2B3P/7K/3b4 w - - 22 44",
+   "previa": "d7b6",
+   "soluciones": [
+    [
+     "Rf2+",
+     "Kh1",
+     "Bf3#"
+    ]
+   ],
+   "tipo": "mate de Morphy",
+   "distancia": 0
+  },
+  {
+   "id": "01z9G",
+   "rating": 1075,
+   "temas": [
+    "bodenMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/zoXC7Dtn/black#30",
+   "fen": "2kr1b1r/pp1n1pp1/2p1pnp1/8/2Bq1BP1/2N2Q1P/PPP2P2/2K1R2R w - - 0 16",
+   "fen_antes": "2kr1b1r/pp1n1pp1/1qp1pnp1/8/2BP1BP1/2N2Q1P/PPP2P2/2K1R2R b - - 1 15",
+   "previa": "b6d4",
+   "soluciones": [
+    [
+     "Qxc6+",
+     "bxc6",
+     "Ba6#"
+    ]
+   ],
+   "tipo": "mate de Boden",
+   "distancia": 0
+  },
+  {
+   "id": "01zRG",
+   "rating": 601,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/kOXTd0Lj/black#44",
+   "fen": "r2r2k1/p1p2ppp/2p1p3/4P3/N2R4/1q5P/2b2BP1/3Q1RK1 w - - 1 23",
+   "fen_antes": "r2r2k1/p1p2ppp/2p1p3/4Pb2/N2R4/1q5P/5BP1/3Q1RK1 b - - 0 22",
+   "previa": "f5c2",
+   "soluciones": [
+    [
+     "Rxd8+",
+     "Rxd8",
+     "Qxd8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "021Dc",
+   "rating": 1613,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/qS4iIfTa/black#28",
+   "fen": "r2q1rk1/pbp2pb1/1p1pp1p1/n5n1/3BP3/P1NP3Q/BPP2PP1/R3K2R w KQ - 0 15",
+   "fen_antes": "r2q1rk1/pbp2pbn/1p1pp1p1/n5P1/3BP3/P1NP3Q/BPP2PP1/R3K2R b KQ - 2 14",
+   "previa": "h7g5",
+   "soluciones": [
+    [
+     "Qh8+",
+     "Bxh8",
+     "Rxh8#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "023E4",
+   "rating": 1282,
+   "temas": [
+    "hookMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/94q1e8Cj/black#50",
+   "fen": "1r5N/1p2R1bp/p2k4/2pN3B/2Pn1P2/8/b5PP/6K1 w - - 2 26",
+   "fen_antes": "1r5N/1p1kR1bp/p7/2pN3B/2Pn1P2/8/b5PP/6K1 b - - 1 25",
+   "previa": "d7d6",
+   "soluciones": [
+    [
+     "Nf7+",
+     "Kc6",
+     "Rc7#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "024fF",
+   "rating": 778,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/4zumGLcG/black#46",
+   "fen": "1k5r/ppp5/1r3pRp/4pB2/1n1pPP2/qP1P3P/2PQ1P2/1K4R1 w - - 1 24",
+   "fen_antes": "1k5r/ppp5/nr3pRp/4pB2/3pPP2/qP1P3P/2PQ1P2/1K4R1 b - - 0 23",
+   "previa": "a6b4",
+   "soluciones": [
+    [
+     "Rg8+",
+     "Rxg8",
+     "Rxg8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02DSN",
+   "rating": 1336,
+   "temas": [
+    "endgame",
+    "epauletteMate",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/yV53iTNH/black#72",
+   "fen": "8/5p1R/3bpkP1/3p4/5P2/4r3/2B5/6K1 w - - 1 37",
+   "fen_antes": "8/4kp1R/3bp1P1/3p4/5P2/4r3/2B5/6K1 b - - 0 36",
+   "previa": "e7f6",
+   "soluciones": [
+    [
+     "Rxf7#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "02HAo",
+   "rating": 726,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "fork",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/xC5barOi#55",
+   "fen": "Q6B/2r1kp2/2Pp4/p6p/P3n1pq/8/1P3PPP/4R1K1 b - - 6 28",
+   "fen_antes": "Q6B/2r1kp2/2Pp4/p6p/P3n1pq/8/1P3PPP/R5K1 w - - 5 28",
+   "previa": "a1e1",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02Int",
+   "rating": 896,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/A5IwHud3/black#18",
+   "fen": "r2qkbnr/1p1bnppp/p2p4/1Np5/Q3P3/2PB4/PP3PPP/RNB1K2R w KQkq - 0 10",
+   "fen_antes": "r2qkbnr/pp1bnppp/3p4/1Np5/Q3P3/2PB4/PP3PPP/RNB1K2R b KQkq - 1 9",
+   "previa": "a7a6",
+   "soluciones": [
+    [
+     "Nxd6#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "02K2m",
+   "rating": 960,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/LLqnol5k#67",
+   "fen": "8/6pk/p4r2/4P3/3R3p/1PN3nP/1PP3P1/6K1 b - - 0 34",
+   "fen_antes": "8/6pk/p4r2/4P3/3q3p/1PN3nP/1PP3P1/3R2K1 w - - 0 34",
+   "previa": "d1d4",
+   "soluciones": [
+    [
+     "Rf1+",
+     "Kh2",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "02L8F",
+   "rating": 982,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/d2eitv89/black#50",
+   "fen": "6r1/1p2kp2/p1r1p3/4B2p/4b3/P5P1/1PPR3P/2K2R2 w - - 4 26",
+   "fen_antes": "4k1r1/1p3p2/p1r1p3/4B2p/4b3/P5P1/1PPR3P/2K2R2 b - - 3 25",
+   "previa": "e8e7",
+   "soluciones": [
+    [
+     "Bf6+",
+     "Kf8",
+     "Rd8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "02LWp",
+   "rating": 625,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/oh0XKotT/black#54",
+   "fen": "1r6/r4Rp1/k3p2q/2Bp4/P6p/7P/2P3P1/6K1 w - - 0 28",
+   "fen_antes": "rr6/Q4Rp1/k3p2q/2Bp4/P6p/7P/2P3P1/6K1 b - - 0 27",
+   "previa": "a8a7",
+   "soluciones": [
+    [
+     "Rxa7#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "02MgK",
+   "rating": 698,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "hangingPiece",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/gyDXOBbe/black#78",
+   "fen": "2r4k/q5pp/4Qp2/8/1Ppb4/5PPP/7K/4BB2 w - - 1 40",
+   "fen_antes": "2r3k1/q5pp/4Qp2/8/1Ppb4/5PPP/7K/4BB2 b - - 0 39",
+   "previa": "g8h8",
+   "soluciones": [
+    [
+     "Qxc8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02Mt2",
+   "rating": 885,
+   "temas": [
+    "arabianMate",
+    "endgame",
+    "hangingPiece",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/NibrzlHY#63",
+   "fen": "6k1/R5Np/8/5p2/5P2/5RP1/P2r3n/5BK1 b - - 0 32",
+   "fen_antes": "6k1/R5pp/4N3/5p2/5P2/5RP1/P2r3n/5BK1 w - - 0 32",
+   "previa": "e6g7",
+   "soluciones": [
+    [
+     "Nxf3+",
+     "Kh1",
+     "Rh2#"
+    ]
+   ],
+   "tipo": "mate árabe",
+   "distancia": 0
+  },
+  {
+   "id": "02Ofv",
+   "rating": 629,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/ZKMjUUSC#65",
+   "fen": "8/p3R3/k4p2/3b2p1/7P/7P/PPr2P1B/6KR b - - 0 33",
+   "fen_antes": "8/p3R3/k4p2/3b2p1/7p/6PP/PPr2P1B/6KR w - - 0 33",
+   "previa": "g3h4",
+   "soluciones": [
+    [
+     "Rc1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "02QKd",
+   "rating": 955,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/KMP2yAKn/black#36",
+   "fen": "6k1/1p1p1ppp/1P2p3/2r5/6n1/7q/1PPPPP1P/R1BQ1nK1 w - - 1 19",
+   "fen_antes": "2r3k1/1p1p1ppp/1P2p3/8/6n1/7q/1PPPPP1P/R1BQ1nK1 b - - 0 18",
+   "previa": "c8c5",
+   "soluciones": [
+    [
+     "Ra8+",
+     "Rc8",
+     "Rxc8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02R28",
+   "rating": 1203,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/QuPc7btg#63",
+   "fen": "2Q2r2/6kp/3P4/pN1Qp2q/2P1P3/P3RrPp/6bP/R5K1 b - - 0 32",
+   "fen_antes": "2Q2r2/6kp/3P4/pN1Qp2q/2P1P3/P3brPp/6bP/R3R1K1 w - - 1 32",
+   "previa": "e1e3",
+   "soluciones": [
+    [
+     "Rf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "02TUT",
+   "rating": 1353,
+   "temas": [
+    "anastasiaMate",
+    "master",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/VGyhkvZ7/black#64",
+   "fen": "4r3/ppp1Nppk/8/1P6/5Bq1/3RQ3/b6p/7K w - - 6 33",
+   "fen_antes": "5r2/ppp1Nppk/8/1P6/5Bq1/3RQ3/b6p/7K b - - 5 32",
+   "previa": "f8e8",
+   "soluciones": [
+    [
+     "Qh3+",
+     "Qxh3",
+     "Rxh3#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "02U15",
+   "rating": 1015,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/ja0lqoSv/black#24",
+   "fen": "3rkb1r/pp1bnppp/2n5/2pBP3/4NP2/5N2/PP4PP/R1B1K2R w KQk - 7 13",
+   "fen_antes": "3rkbnr/pp1b1ppp/2n5/2pBP3/4NP2/5N2/PP4PP/R1B1K2R b KQk - 6 12",
+   "previa": "g8e7",
+   "soluciones": [
+    [
+     "Nd6#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "02U6g",
+   "rating": 1229,
+   "temas": [
+    "arabianMate",
+    "fork",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/PojDFGyw#65",
+   "fen": "8/1p1b3k/p3p3/3pP1Bp/1P1n2r1/P6B/3R3K/6R1 b - - 1 33",
+   "fen_antes": "8/1p1b3k/p3p3/3pP1Bp/1P1n2r1/P7/3R2BK/6R1 w - - 0 33",
+   "previa": "g2h3",
+   "soluciones": [
+    [
+     "Nf3+",
+     "Kh1",
+     "Rxg1#"
+    ]
+   ],
+   "tipo": "mate árabe",
+   "distancia": 0
+  },
+  {
+   "id": "02ahl",
+   "rating": 929,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/MbzNK0p0/black#44",
+   "fen": "2k5/ppp2Bpp/8/8/5b2/1KP5/PP5r/3R4 w - - 0 23",
+   "fen_antes": "2k5/ppp2Bpp/8/8/5b2/1KP5/PP3r1P/3R4 b - - 0 22",
+   "previa": "f2h2",
+   "soluciones": [
+    [
+     "Be6+",
+     "Kb8",
+     "Rd8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02aw9",
+   "rating": 684,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/0i86KI8p#73",
+   "fen": "4n1k1/Q4p2/3p3p/p1pP1Rp1/8/Pr4P1/6PP/7K b - - 0 37",
+   "fen_antes": "4n1k1/Q4p2/3p3p/p1pP1qp1/8/Pr4P1/6PP/5R1K w - - 0 37",
+   "previa": "f1f5",
+   "soluciones": [
+    [
+     "Rb1+",
+     "Rf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02dPT",
+   "rating": 718,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/08aPUoEq/black#62",
+   "fen": "3r2k1/p4pp1/1p3b1p/3Q1B2/5p2/2q4P/P4PP1/3R2K1 w - - 2 32",
+   "fen_antes": "1r4k1/p4pp1/1p3b1p/3Q1B2/5p2/2q4P/P4PP1/3R2K1 b - - 1 31",
+   "previa": "b8d8",
+   "soluciones": [
+    [
+     "Qxd8+",
+     "Bxd8",
+     "Rxd8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "02dZy",
+   "rating": 1682,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/YBdmq4by#83",
+   "fen": "8/6kr/3Q2p1/3p4/4b1P1/2P2r1P/PP3P1K/5R2 b - - 2 42",
+   "fen_antes": "8/6kr/2Q3p1/3p4/4b1P1/2P2r1P/PP3P1K/5R2 w - - 1 42",
+   "previa": "c6d6",
+   "soluciones": [
+    [
+     "Rfxh3+",
+     "Kg1",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "02dgL",
+   "rating": 1550,
+   "temas": [
+    "doubleBishopMate",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/iU4zGAwe/black#40",
+   "fen": "r1b2r1k/p2n3p/2p1B1pQ/q2p2B1/4p3/2P5/P1P4P/R3K2R w KQ - 1 21",
+   "fen_antes": "r1bq1r1k/p2n3p/2p1B1pQ/3p2B1/4p3/2P5/P1P4P/R3K2R b KQ - 0 20",
+   "previa": "d8a5",
+   "soluciones": [
+    [
+     "Qxf8+",
+     "Nxf8",
+     "Bf6#"
+    ]
+   ],
+   "tipo": "mate de los dos alfiles",
+   "distancia": 0
+  },
+  {
+   "id": "02fPe",
+   "rating": 913,
+   "temas": [
+    "endgame",
+    "epauletteMate",
+    "hookMate",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/M4iB7XOq/black#66",
+   "fen": "1R6/5pkp/4pNp1/P3r1P1/8/5n2/1P6/2K5 w - - 0 34",
+   "fen_antes": "1R6/5pkp/4pNp1/P3P1P1/8/4rn2/1P6/2K5 b - - 2 33",
+   "previa": "e3e5",
+   "soluciones": [
+    [
+     "Rg8#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "02fqW",
+   "rating": 711,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/6PazadNo#61",
+   "fen": "2r3k1/R3R1n1/3r2p1/1P3p2/1p1P4/8/1P3PPP/6K1 b - - 2 31",
+   "fen_antes": "2r3k1/R5n1/3r2p1/1P3p2/1p1P4/8/1P3PPP/4R1K1 w - - 1 31",
+   "previa": "e1e7",
+   "soluciones": [
+    [
+     "Rc1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02gEE",
+   "rating": 779,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "morphysMate",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/6TB3vOws/black#50",
+   "fen": "3rr2k/5p1p/p4p2/1p1P3b/3BP3/1B3P2/P3K3/6R1 w - - 0 26",
+   "fen_antes": "3rr2k/5ppp/p4Q2/1p1P3b/3BP3/1B3P2/P3K3/6R1 b - - 0 25",
+   "previa": "g7f6",
+   "soluciones": [
+    [
+     "Bxf6#"
+    ]
+   ],
+   "tipo": "mate de Morphy",
+   "distancia": 0
+  },
+  {
+   "id": "02gM8",
+   "rating": 1517,
+   "temas": [
+    "advancedPawn",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "morphysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/60hPrcKx#67",
+   "fen": "4k1r1/8/p7/2pP2b1/P5p1/7p/2BNr1PP/R3R2K b - - 1 34",
+   "fen_antes": "4k1r1/8/p7/2pP2b1/P5p1/7p/2BNr1PP/R4R1K w - - 0 34",
+   "previa": "f1e1",
+   "soluciones": [
+    [
+     "hxg2+",
+     "Kg1",
+     "Be3#"
+    ]
+   ],
+   "tipo": "mate de Morphy",
+   "distancia": 0
+  },
+  {
+   "id": "02hO3",
+   "rating": 1246,
+   "temas": [
+    "master",
+    "masterVsMaster",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/RfNxpqNZ#69",
+   "fen": "8/1b6/pk2p3/1p1pb3/1P2PP2/P1PBK1P1/3R2rr/1N1R4 b - - 0 35",
+   "fen_antes": "8/1b6/pk2p3/1p1pb3/1P2P3/P1PBK1P1/3R1Prr/1N1R4 w - - 0 35",
+   "previa": "f2f4",
+   "soluciones": [
+    [
+     "Rxg3#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "02iLq",
+   "rating": 1018,
+   "temas": [
+    "arabianMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/J5wotFMa/black#64",
+   "fen": "r6k/pR5p/2p2N2/4n3/3p4/7P/3q2P1/4R2K w - - 1 33",
+   "fen_antes": "r6k/pR5p/2p2N2/4n3/3p4/7P/2q3P1/4R2K b - - 0 32",
+   "previa": "c2d2",
+   "soluciones": [
+    [
+     "Rxh7#"
+    ]
+   ],
+   "tipo": "mate árabe",
+   "distancia": 0
+  },
+  {
+   "id": "02k1g",
+   "rating": 1063,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/Xu91Bs2y#79",
+   "fen": "6k1/2R4p/6p1/5p2/4nPP1/4NK2/r6P/8 b - - 0 40",
+   "fen_antes": "6k1/2R4p/6p1/5p2/4nP2/4NK2/r5PP/8 w - - 3 40",
+   "previa": "g2g4",
+   "soluciones": [
+    [
+     "Rf2#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "02k8t",
+   "rating": 692,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/fAUXyP2G#47",
+   "fen": "4r1k1/3Q1pp1/p4b1p/1pB1q3/1P6/P7/5PPP/3R2K1 b - - 1 24",
+   "fen_antes": "4r1k1/5pp1/p4b1p/1pBQq3/1P6/P7/5PPP/3R2K1 w - - 0 24",
+   "previa": "d5d7",
+   "soluciones": [
+    [
+     "Qe1+",
+     "Rxe1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02lt5",
+   "rating": 811,
+   "temas": [
+    "endgame",
+    "epauletteMate",
+    "hookMate",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/wej6uAPS#113",
+   "fen": "8/8/Q6p/2R3pk/5n2/4pNKb/1r6/8 b - - 3 57",
+   "fen_antes": "8/8/Q6p/2R3pk/5n2/4pN1b/1r5K/8 w - - 2 57",
+   "previa": "h2g3",
+   "soluciones": [
+    [
+     "Rg2#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "02mg4",
+   "rating": 970,
+   "temas": [
+    "doubleBishopMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/gBUimIjK/black#66",
+   "fen": "2r4k/1b5p/p5p1/5p2/1BB2P1K/1P1P3P/4q3/8 w - - 0 34",
+   "fen_antes": "2r4k/1b5p/p5p1/5p2/1BB2P1K/1P1P3P/1q2R3/8 b - - 0 33",
+   "previa": "b2e2",
+   "soluciones": [
+    [
+     "Bc3+",
+     "Qe5",
+     "Bxe5#"
+    ]
+   ],
+   "tipo": "mate de los dos alfiles",
+   "distancia": 0
+  },
+  {
+   "id": "02mx1",
+   "rating": 935,
+   "temas": [
+    "doubleBishopMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/oZsxknVt/black#68",
+   "fen": "2bk4/1p2b2p/6p1/1B2np2/4p3/2B1P2P/1P3PP1/5K2 w - - 0 35",
+   "fen_antes": "2bk4/1p2b2p/2n3p1/1B2Np2/4p3/2B1P2P/1P3PP1/5K2 b - - 3 34",
+   "previa": "c6e5",
+   "soluciones": [
+    [
+     "Ba5+",
+     "b6",
+     "Bxb6#"
+    ]
+   ],
+   "tipo": "mate de los dos alfiles",
+   "distancia": 0
+  },
+  {
+   "id": "02o2h",
+   "rating": 1660,
+   "temas": [
+    "anastasiaMate",
+    "attraction",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/m5gukUcG#37",
+   "fen": "r5k1/pQp2ppp/5q2/2P5/7r/P3B3/1P2nPPP/R4R1K b - - 0 19",
+   "fen_antes": "r5k1/ppp2ppp/5q2/2PQ4/7r/P3B3/1P2nPPP/R4R1K w - - 3 19",
+   "previa": "d5b7",
+   "soluciones": [
+    [
+     "Rxh2+",
+     "Kxh2",
+     "Qh4#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "02pxM",
+   "rating": 744,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/2BeSqRXC#61",
+   "fen": "1k2r3/p1pP3p/BnR2q2/5pp1/5P2/8/PPQ3PP/7K b - - 0 31",
+   "fen_antes": "1k2r3/p1pr3p/BnR1Pq2/5pp1/5P2/8/PPQ3PP/7K w - - 0 31",
+   "previa": "e6d7",
+   "soluciones": [
+    [
+     "Re1+",
+     "Bf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02s84",
+   "rating": 698,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/joPT7WJb#75",
+   "fen": "4rk2/R7/8/3b4/R7/2b3PP/5P2/6K1 b - - 0 38",
+   "fen_antes": "4rk2/R7/8/3b4/p6R/2b3PP/5P2/6K1 w - - 6 38",
+   "previa": "h4a4",
+   "soluciones": [
+    [
+     "Re1+",
+     "Kh2",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "02sRN",
+   "rating": 1418,
+   "temas": [
+    "master",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/MekHZFIU#53",
+   "fen": "r3r1k1/1p3p2/pR4p1/1bNp2Q1/3p4/P5R1/1P4PP/6K1 b - - 0 27",
+   "fen_antes": "r3r1k1/1p3p2/pq3Rp1/1bNp2Q1/3p4/P5R1/1P4PP/6K1 w - - 0 27",
+   "previa": "f6b6",
+   "soluciones": [
+    [
+     "Re1+",
+     "Kf2",
+     "Rf1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "02tzm",
+   "rating": 693,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "hangingPiece",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/yXoyWcp3#67",
+   "fen": "R7/4kP1p/8/3pp3/8/1P6/p5PP/1r3R1K b - - 0 34",
+   "fen_antes": "r5R1/4kP1p/8/3pp3/8/1P6/p5PP/1r3R1K w - - 5 34",
+   "previa": "g8a8",
+   "soluciones": [
+    [
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02u4D",
+   "rating": 631,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/aHgA2hyB/black#48",
+   "fen": "3b2k1/p4ppp/1p6/8/8/BPq1rN2/P5PP/3R2K1 w - - 0 25",
+   "fen_antes": "3Q2k1/p4ppp/1p3b2/8/8/BPq1rN2/P5PP/3R2K1 b - - 2 24",
+   "previa": "f6d8",
+   "soluciones": [
+    [
+     "Rxd8+",
+     "Re8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02ufd",
+   "rating": 972,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/nwSkeP1p#49",
+   "fen": "1r3r2/5qbk/Rp1p2np/2pNp1p1/1PP1P3/3PB1Pb/2Q4P/4R1KB b - - 2 25",
+   "fen_antes": "1r3r2/5qbk/Rp1p2np/2pNp1p1/1PP1P3/3P2Pb/2QB3P/4R1KB w - - 1 25",
+   "previa": "d2e3",
+   "soluciones": [
+    [
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "02zOY",
+   "rating": 855,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/UEFHgetY#45",
+   "fen": "r4r1k/ppp3pp/1q1pQ3/3P2B1/4R3/8/PP3PPP/R5K1 b - - 0 23",
+   "fen_antes": "r4r1k/ppp3pp/1q1pQ3/3P2b1/4RB2/8/PP3PPP/R5K1 w - - 3 23",
+   "previa": "f4g5",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "02zWb",
+   "rating": 1639,
+   "temas": [
+    "collinearMove",
+    "endgame",
+    "hookMate",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/dVFEWefN/black#46",
+   "fen": "4r2r/ppp3pp/2b2k2/5pN1/5P2/4R3/PPP4P/2K1R3 w - - 8 24",
+   "fen_antes": "r6r/ppp3pp/2b2k2/5pN1/5P2/4R3/PPP4P/2K1R3 b - - 7 23",
+   "previa": "a8e8",
+   "soluciones": [
+    [
+     "Re6+",
+     "Rxe6",
+     "Rxe6#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "02zar",
+   "rating": 1175,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/1SQdTSeo#33",
+   "fen": "r1bk1r2/pppp2pp/8/2PNQq2/8/8/PPP3PP/R1B1R1K1 b - - 0 17",
+   "fen_antes": "r1bk1r2/pppp2pp/8/2PNnq2/5Q2/8/PPP3PP/R1B1R1K1 w - - 1 17",
+   "previa": "f4e5",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "0339N",
+   "rating": 692,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "sacrifice",
+    "veryLong"
+   ],
+   "url": "https://lichess.org/game/vZ9pfVuX/black#52",
+   "fen": "6k1/p3rppp/1n2p3/3q4/8/P1Q1PP2/6PP/2R3K1 w - - 0 27",
+   "fen_antes": "4r1k1/p3Nppp/1n2p3/3q4/8/P1Q1PP2/6PP/2R3K1 b - - 5 26",
+   "previa": "e8e7",
+   "soluciones": [
+    [
+     "Qc8+",
+     "Nxc8",
+     "Rxc8+",
+     "Qd8",
+     "Rxd8+",
+     "Re8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "033ae",
+   "rating": 929,
+   "temas": [
+    "bodenMate",
+    "master",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "queensideAttack"
+   ],
+   "url": "https://lichess.org/game/Bep1SHhP/black#32",
+   "fen": "2kr1b1r/3n1pp1/p1p1p1b1/2p4p/3PPB1P/1PP2P2/6P1/R3KB1R w KQ - 0 17",
+   "fen_antes": "2kr1b1r/1p1n1pp1/p1N1p1b1/2p4p/3PPB1P/1PP2P2/6P1/R3KB1R b KQ - 1 16",
+   "previa": "b7c6",
+   "soluciones": [
+    [
+     "Bxa6#"
+    ]
+   ],
+   "tipo": "mate de Boden",
+   "distancia": 0
+  },
+  {
+   "id": "033rG",
+   "rating": 1178,
+   "temas": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/r1mH4PkO#57",
+   "fen": "5r1k/1p3qbp/3Q2p1/2P5/1P6/8/6PP/3R1NK1 b - - 2 29",
+   "fen_antes": "5r1k/1p3qbp/6p1/2P5/1P1Q4/8/6PP/3R1NK1 w - - 1 29",
+   "previa": "d4d6",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Qxf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "0342j",
+   "rating": 815,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/hIHhdGF0/black#20",
+   "fen": "r2qkb1r/1b1pnppp/p3p3/n3P3/2p1N3/5N2/PPPPQPPP/R1B2RK1 w kq - 3 11",
+   "fen_antes": "r2qkbnr/1b1p1ppp/p3p3/n3P3/2p1N3/5N2/PPPPQPPP/R1B2RK1 b kq - 2 10",
+   "previa": "g8e7",
+   "soluciones": [
+    [
+     "Nd6#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "034yb",
+   "rating": 1186,
+   "temas": [
+    "exposedKing",
+    "killBoxMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/k22MElm8/black#52",
+   "fen": "3r1r1k/p1p2p1P/4p1p1/4P3/7Q/P3nK2/q5P1/nR6 w - - 0 27",
+   "fen_antes": "3r1r1k/p1p2p1P/4p1p1/4P3/2n4Q/P3BK2/q5P1/nR6 b - - 2 26",
+   "previa": "c4e3",
+   "soluciones": [
+    [
+     "Qf6+",
+     "Kxh7",
+     "Rh1+",
+     "Kg8",
+     "Rh8#"
+    ]
+   ],
+   "tipo": "mate en caja",
+   "distancia": 0
+  },
+  {
+   "id": "037Me",
+   "rating": 734,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/Czn4P9Jo#41",
+   "fen": "r5k1/pp3pbp/1qpp4/3p1NQ1/2P1r3/8/PP3RPP/1RB4K b - - 2 21",
+   "fen_antes": "r5k1/pp3pbp/1qpp4/3p1N2/2P1rQ2/8/PP3RPP/1RB4K w - - 1 21",
+   "previa": "f4g5",
+   "soluciones": [
+    [
+     "Re1+",
+     "Rf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "038TX",
+   "rating": 1140,
+   "temas": [
+    "backRankMate",
+    "clearance",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/0P7kSZ1h#49",
+   "fen": "3r2k1/5ppp/bQn1p3/8/8/Rp1q1NB1/3N1PPP/1R4K1 b - - 0 25",
+   "fen_antes": "3r2k1/5ppp/brn1p3/2Q5/8/Rp1q1NB1/3N1PPP/1R4K1 w - - 1 25",
+   "previa": "c5b6",
+   "soluciones": [
+    [
+     "Qxb1+",
+     "Nxb1",
+     "Rd1+",
+     "Ne1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "039ga",
+   "rating": 1469,
+   "temas": [
+    "discoveredAttack",
+    "discoveredCheck",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/AImlWKqO/black#46",
+   "fen": "r2q2r1/4p2k/3p1bpB/p7/1P6/2N2P2/1PP3P1/2KR3R w - - 0 24",
+   "fen_antes": "r2q2rk/4p2Q/3p1bpB/p7/1P6/2N2P2/1PP3P1/2KR3R b - - 0 23",
+   "previa": "h8h7",
+   "soluciones": [
+    [
+     "Bf8+",
+     "Bh4",
+     "Rxh4#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03AWC",
+   "rating": 1544,
+   "temas": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "operaMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/o9rbDbcG/black#46",
+   "fen": "2r1r1k1/1b3p1p/p2q1Bp1/3P2P1/1p4R1/3p3Q/PPP4P/1K6 w - - 0 24",
+   "fen_antes": "2r1r1k1/1b3p1p/p2q1Bp1/3P2P1/1p2p1R1/3B3Q/PPP4P/1K6 b - - 1 23",
+   "previa": "e4d3",
+   "soluciones": [
+    [
+     "Qxh7+",
+     "Kxh7",
+     "Rh4+",
+     "Kg8",
+     "Rh8#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03BSR",
+   "rating": 900,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/aV4YW1aK/black#54",
+   "fen": "6rk/5prn/p1p2q2/1p2p2Q/6P1/3B1P1R/PPP4P/6K1 w - - 0 28",
+   "fen_antes": "6rk/4qprn/p1p2N2/1p2p2Q/6P1/3B1P1R/PPP4P/6K1 b - - 0 27",
+   "previa": "e7f6",
+   "soluciones": [
+    [
+     "Qxh7+",
+     "Rxh7",
+     "Rxh7#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03EDn",
+   "rating": 777,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/2nTop47v/black#32",
+   "fen": "r2q2rk/ppp3pp/2n5/4N3/3P4/2P5/P4PPP/R3K2R w KQ - 0 17",
+   "fen_antes": "r2qr1Qk/ppp3pp/2n5/4N3/3P4/2P5/P4PPP/R3K2R b KQ - 2 16",
+   "previa": "e8g8",
+   "soluciones": [
+    [
+     "Nf7#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "03FvM",
+   "rating": 1431,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/fxpDZ9Tg#51",
+   "fen": "4r3/1p6/p2k1N2/2p5/3p2bP/1N4R1/PPP5/2K5 b - - 0 26",
+   "fen_antes": "4r3/1p6/p2k1n2/2pN4/3p2bP/1N4R1/PPP5/2K5 w - - 2 26",
+   "previa": "d5f6",
+   "soluciones": [
+    [
+     "Re1+",
+     "Kd2",
+     "Rd1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03HnL",
+   "rating": 975,
+   "temas": [
+    "advancedPawn",
+    "backRankMate",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "promotion"
+   ],
+   "url": "https://lichess.org/game/uSKKqY0r/black#76",
+   "fen": "4r2k/2rP2pp/1q3p2/8/1p6/1B4PP/P4bK1/2RR4 w - - 0 39",
+   "fen_antes": "2r1Q2k/2rP2pp/1q3p2/8/1p6/1B4PP/P4bK1/2RR4 b - - 1 38",
+   "previa": "c8e8",
+   "soluciones": [
+    [
+     "dxe8=Q#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03INy",
+   "rating": 966,
+   "temas": [
+    "advancedPawn",
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "promotion",
+    "short"
+   ],
+   "url": "https://lichess.org/game/GMu7oxyb/black#72",
+   "fen": "3r3k/r2P2pp/p3R3/8/3q1p2/5Q2/6PP/4N2K w - - 0 37",
+   "fen_antes": "3r3k/r2P2pp/p3R3/8/q2R1p2/5Q2/6PP/4N2K b - - 0 36",
+   "previa": "a4d4",
+   "soluciones": [
+    [
+     "Re8+",
+     "Rxe8",
+     "dxe8=Q#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03LKc",
+   "rating": 933,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/0dpJ9eKf#59",
+   "fen": "r5k1/5p1p/p5p1/8/2Q5/1P4Nn/P5PP/6RK b - - 0 30",
+   "fen_antes": "r5k1/5p1p/p5p1/8/2Q5/1P4Nn/P5PP/R5qK w - - 8 30",
+   "previa": "a1g1",
+   "soluciones": [
+    [
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "03MpQ",
+   "rating": 1444,
+   "temas": [
+    "attraction",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/hTxczbDD#59",
+   "fen": "3R4/p5kp/1p3prq/2b1p1n1/5p2/2B2P2/PPP1Q1PP/3R3K b - - 18 30",
+   "fen_antes": "3R4/p5kp/1p3prq/2b1p1n1/5p2/2B2P2/PPP1Q1PP/5R1K w - - 17 30",
+   "previa": "f1d1",
+   "soluciones": [
+    [
+     "Qxh2+",
+     "Kxh2",
+     "Rh6#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03N75",
+   "rating": 1247,
+   "temas": [
+    "advancedPawn",
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "promotion",
+    "short"
+   ],
+   "url": "https://lichess.org/game/aM58pb9L/black#62",
+   "fen": "r5k1/P4ppp/3Qp3/r2p4/2n5/7P/5PP1/6K1 w - - 3 32",
+   "fen_antes": "r5k1/P4ppp/3Qp3/r2pn3/8/7P/5PP1/6K1 b - - 2 31",
+   "previa": "e5c4",
+   "soluciones": [
+    [
+     "Qb8+",
+     "Rxb8",
+     "axb8=Q#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03P7w",
+   "rating": 664,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/DgFyOoXD/black#80",
+   "fen": "6k1/5ppp/8/1R1P4/2r5/3n1P1P/6P1/6K1 w - - 0 41",
+   "fen_antes": "2r3k1/5ppp/8/1R1P4/2Q5/3n1P1P/6P1/6K1 b - - 0 40",
+   "previa": "c8c4",
+   "soluciones": [
+    [
+     "Rb8+",
+     "Rc8",
+     "Rxc8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03Q6i",
+   "rating": 1154,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "xRayAttack"
+   ],
+   "url": "https://lichess.org/game/sFX34Gxw/black#54",
+   "fen": "r5k1/2p2ppp/1q6/2p1P3/8/5QB1/r4PPP/R5K1 w - - 0 28",
+   "fen_antes": "r5k1/2p2ppp/1q6/2p1P3/r7/5QB1/P4PPP/R5K1 b - - 0 27",
+   "previa": "a4a2",
+   "soluciones": [
+    [
+     "Qxa8+",
+     "Rxa8",
+     "Rxa8+",
+     "Qb8",
+     "Rxb8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03R4H",
+   "rating": 900,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/XTdibgnH/black#44",
+   "fen": "3r2k1/5ppp/1Q1B1b2/1p6/2p5/8/1P1q1PPP/4R1K1 w - - 2 23",
+   "fen_antes": "3r2k1/5ppp/1Q1B1b2/1p6/2p5/8/1Pq2PPP/4R1K1 b - - 1 22",
+   "previa": "c2d2",
+   "soluciones": [
+    [
+     "Qxd8+",
+     "Bxd8",
+     "Re8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03RDi",
+   "rating": 1022,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/P6MAD9ck#77",
+   "fen": "8/5pp1/p2k4/1p1p2p1/1P2nPP1/P1NRPK1P/r7/8 b - - 4 39",
+   "fen_antes": "8/5pp1/p2k4/1p1p2p1/1P2nPP1/P2RPK1P/r3N3/8 w - - 3 39",
+   "previa": "e2c3",
+   "soluciones": [
+    [
+     "Rf2#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "03RFD",
+   "rating": 1014,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/o0QNnghL#45",
+   "fen": "r4r1k/6p1/p6p/4Q3/3P4/P1P1R3/2q2PPP/R5K1 b - - 0 23",
+   "fen_antes": "r4r1k/6p1/p6p/4Q3/3P4/P1P1n3/2q2PPP/R3R1K1 w - - 0 23",
+   "previa": "e1e3",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03RI0",
+   "rating": 934,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/zffbtTGp/black#60",
+   "fen": "2b3rk/3p2pp/p5nN/p1P5/1P5q/P4p2/5PPP/3R1RK1 w - - 0 31",
+   "fen_antes": "2b2rQk/3p2pp/p5nN/p1P5/1P5q/P4p2/5PPP/3R1RK1 b - - 5 30",
+   "previa": "f8g8",
+   "soluciones": [
+    [
+     "Nf7#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "03RXa",
+   "rating": 1325,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "queensideAttack",
+    "short"
+   ],
+   "url": "https://lichess.org/game/WAsjuy6H/black#44",
+   "fen": "2kr3r/Qpp2p2/p1p5/q6p/8/B2P3P/1PP5/2K1R2b w - - 0 23",
+   "fen_antes": "2kr3r/Qpp2p2/p1p5/q2b3p/8/B2P3P/1PP5/2K1R2R b - - 5 22",
+   "previa": "d5h1",
+   "soluciones": [
+    [
+     "Qa8+",
+     "Kd7",
+     "Re7#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03U0F",
+   "rating": 610,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/50Y3mmmh#97",
+   "fen": "8/rb3R1p/8/2k5/5N1P/6P1/5P2/6K1 b - - 2 49",
+   "fen_antes": "8/rb5p/5R2/2k5/5N1P/6P1/5P2/6K1 w - - 1 49",
+   "previa": "f6f7",
+   "soluciones": [
+    [
+     "Ra1+",
+     "Kh2",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03UCL",
+   "rating": 1249,
+   "temas": [
+    "master",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/9Y2yoTS4#65",
+   "fen": "2r2rk1/5p2/6P1/5b2/3q4/5Q2/1B6/K5RR b - - 1 33",
+   "fen_antes": "2r2rk1/5p2/6P1/5b2/3q4/B4Q2/8/K5RR w - - 0 33",
+   "previa": "a3b2",
+   "soluciones": [
+    [
+     "Ra8+",
+     "Qxa8",
+     "Rxa8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03UDS",
+   "rating": 1151,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/ltrUXt2f#41",
+   "fen": "r3r2k/p1pR2p1/2p4p/5R2/8/2N5/PPP3PP/7K b - - 0 21",
+   "fen_antes": "r3r2k/p1pR2p1/2p4p/5q2/8/2N5/PPP3PP/5R1K w - - 0 21",
+   "previa": "f1f5",
+   "soluciones": [
+    [
+     "Re1+",
+     "Rf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03Ud3",
+   "rating": 866,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/8NAynywR#37",
+   "fen": "6k1/p1p1R1pp/bqp2r2/3p4/6Q1/1B6/PPPB1PPP/R5K1 b - - 0 19",
+   "fen_antes": "6k1/p1p1b1pp/bqp2r2/3p4/6Q1/1B6/PPPB1PPP/R3R1K1 w - - 0 19",
+   "previa": "e1e7",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03Ulb",
+   "rating": 612,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/pqt0GU3v/black#72",
+   "fen": "6k1/P1p2ppp/4p3/8/2n5/7P/r5P1/3RK3 w - - 1 37",
+   "fen_antes": "6k1/P1p2ppp/4p3/8/2n5/7P/1r4P1/3RK3 b - - 0 36",
+   "previa": "b2a2",
+   "soluciones": [
+    [
+     "Rd8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03W5g",
+   "rating": 1436,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "pin",
+    "short"
+   ],
+   "url": "https://lichess.org/game/h1E4CUel/black#56",
+   "fen": "4r3/pp1n1r1k/6p1/2p5/2B2P2/1P2P1R1/PB1q3P/2R2K2 w - - 0 29",
+   "fen_antes": "4r1k1/pp1n1r1Q/6p1/2p5/2B2P2/1P2P1R1/PB1q3P/2R2K2 b - - 0 28",
+   "previa": "g8h7",
+   "soluciones": [
+    [
+     "Rh3+",
+     "Kg8",
+     "Rh8#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03XcA",
+   "rating": 1529,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/wbEFWefj#39",
+   "fen": "Q7/pp1k1p1p/8/8/1b2q3/1bN5/1P3PPP/RN3K1R b - - 2 20",
+   "fen_antes": "Q7/pp1k1p1p/8/8/1b2q3/1bN5/1P3PPP/RN2K2R w KQ - 1 20",
+   "previa": "e1f1",
+   "soluciones": [
+    [
+     "Bc4+",
+     "Ne2",
+     "Qxe2+",
+     "Kg1",
+     "Qd1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03XdS",
+   "rating": 1194,
+   "temas": [
+    "dovetailMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/qdmwlf1i#33",
+   "fen": "4rk2/ppp2p1p/2qp4/8/8/2PK4/PP1P1Q1P/R1B3N1 b - - 0 17",
+   "fen_antes": "4rk2/ppp2p1p/2qp4/8/8/3K4/PPPP1Q1P/R1B3N1 w - - 0 17",
+   "previa": "c2c3",
+   "soluciones": [
+    [
+     "Qe4#"
+    ]
+   ],
+   "tipo": "mate de Damiano",
+   "distancia": 0
+  },
+  {
+   "id": "03YTO",
+   "rating": 641,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "fork",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/LmXc04jF#81",
+   "fen": "5k2/6p1/6Qp/pp1q4/5P2/8/1B2R1PP/7K b - - 3 41",
+   "fen_antes": "5k2/6p1/7p/pp1q4/5P2/8/1BQ1R1PP/7K w - - 2 41",
+   "previa": "c2g6",
+   "soluciones": [
+    [
+     "Qd1+",
+     "Re1",
+     "Qxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03YqX",
+   "rating": 855,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/Mfibmnyc#67",
+   "fen": "5r2/kpR1R1pp/p7/4P3/5n2/8/6PP/6K1 b - - 5 34",
+   "fen_antes": "5r2/kp2R1pp/p7/4P3/2R2n2/8/6PP/6K1 w - - 4 34",
+   "previa": "c4c7",
+   "soluciones": [
+    [
+     "Ne2+",
+     "Kh1",
+     "Rf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03a1M",
+   "rating": 1031,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/NdkBNtie/black#44",
+   "fen": "r5k1/ppp1Qppp/1q6/6r1/2P2R2/2P1P2P/PB3PP1/1b4K1 w - - 0 23",
+   "fen_antes": "r5k1/ppp1Qppp/1q4b1/6r1/2P2R2/2P1P2P/PB3PP1/1R4K1 b - - 8 22",
+   "previa": "g6b1",
+   "soluciones": [
+    [
+     "Qxf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03av2",
+   "rating": 1557,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "mate",
+    "mateIn2",
+    "opening",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/ehq2Kwrj#23",
+   "fen": "r1b1r1k1/1pN1bppp/p1n2n2/8/8/P2P3P/BPP2PP1/R1B1K1NR b KQ - 0 12",
+   "fen_antes": "r1b1r1k1/1pp1bppp/p1n2n2/3N4/8/P2P3P/BPP2PP1/R1B1K1NR w KQ - 1 12",
+   "previa": "d5c7",
+   "soluciones": [
+    [
+     "Bb4+",
+     "Kd1",
+     "Re1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03eaM",
+   "rating": 1353,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short",
+    "xRayAttack"
+   ],
+   "url": "https://lichess.org/game/cNSvDYve/black#76",
+   "fen": "3Qr2k/q5p1/2p1r1Bp/p7/Pp6/5P1P/1P4P1/4R2K w - - 2 39",
+   "fen_antes": "3Q3k/q3r1p1/2p1r1Bp/p7/Pp6/5P1P/1P4P1/4R2K b - - 1 38",
+   "previa": "e7e8",
+   "soluciones": [
+    [
+     "Qxe8+",
+     "Rxe8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03fGe",
+   "rating": 785,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/pJhvkCBu#55",
+   "fen": "3r2k1/2p3p1/2p1pn2/3q3p/4pP2/2Q3PP/PPP5/1K2R1B1 b - - 3 28",
+   "fen_antes": "3r2k1/2p3p1/2p1pn2/3q3p/2Q1pP2/6PP/PPP5/1K2R1B1 w - - 2 28",
+   "previa": "c4c3",
+   "soluciones": [
+    [
+     "Qd1+",
+     "Rxd1",
+     "Rxd1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03goR",
+   "rating": 1314,
+   "temas": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "fork",
+    "mate",
+    "mateIn4",
+    "veryLong"
+   ],
+   "url": "https://lichess.org/game/INlXIi2L#45",
+   "fen": "2r3k1/R4pbp/6p1/8/1B6/8/P4RPP/6K1 b - - 0 23",
+   "fen_antes": "2r3k1/R4pbp/6p1/8/1B6/8/P4rPP/5RK1 w - - 0 23",
+   "previa": "f1f2",
+   "soluciones": [
+    [
+     "Rc1+",
+     "Be1",
+     "Rxe1+",
+     "Rf1",
+     "Bd4+",
+     "Kh1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03hf0",
+   "rating": 668,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/QU6nCA7f/black#40",
+   "fen": "4r2k/pppb2p1/3p3p/8/1n2BQ2/3P3P/PqPKN1P1/5R2 w - - 2 21",
+   "fen_antes": "4r2k/pppb2p1/2np3p/8/4BQ2/3P3P/PqPKN1P1/5R2 b - - 1 20",
+   "previa": "c6b4",
+   "soluciones": [
+    [
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03hjM",
+   "rating": 692,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/xF8xZsEX#83",
+   "fen": "8/bp5p/4k1p1/pN6/1pP1KP1P/r5P1/P1R5/8 b - - 3 42",
+   "fen_antes": "8/bp5p/3Nk1p1/p7/1pP1KP1P/r5P1/P1R5/8 w - - 2 42",
+   "previa": "d6b5",
+   "soluciones": [
+    [
+     "Re3#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03iF3",
+   "rating": 1210,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/9VWlAoWo#37",
+   "fen": "2kr1r2/pp1NR1p1/7p/2pQ1q2/8/2N5/PP1B1PPP/4R1K1 b - - 0 19",
+   "fen_antes": "2kr1r2/pp1nR1p1/7p/2pQNq2/8/2N5/PP1B1PPP/4R1K1 w - - 3 19",
+   "previa": "e5d7",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03kYO",
+   "rating": 922,
+   "temas": [
+    "anastasiaMate",
+    "endgame",
+    "master",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/HM8MMDTK/black#62",
+   "fen": "5r2/6p1/kp1Np2r/4Pp1p/1P1n1P2/8/6PP/5RK1 w - - 0 32",
+   "fen_antes": "5r2/k5p1/Rp1Np2r/4Pp1p/1P1n1P2/8/6PP/5RK1 b - - 0 31",
+   "previa": "a7a6",
+   "soluciones": [
+    [
+     "Ra1#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "03lYP",
+   "rating": 1718,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/qfk7zPAv/black#38",
+   "fen": "3r1k1r/pp1Q1ppp/2n3q1/1B6/8/8/PP3PPP/4R1K1 w - - 4 20",
+   "fen_antes": "2r2k1r/pp1Q1ppp/2n3q1/1B6/8/8/PP3PPP/4R1K1 b - - 3 19",
+   "previa": "c8d8",
+   "soluciones": [
+    [
+     "Qxd8+",
+     "Nxd8",
+     "Re8#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "03mE3",
+   "rating": 1172,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/w0zQhMYe#47",
+   "fen": "r6r/1ppbk3/1b1p4/pP1PpnN1/P1P5/3P2p1/4N1PP/R2Q1R1K b - - 0 24",
+   "fen_antes": "r6r/1ppbk3/1b1p4/pP1Ppnq1/P1P1N3/3P2p1/4N1PP/R2Q1R1K w - - 0 24",
+   "previa": "e4g5",
+   "soluciones": [
+    [
+     "Rxh2#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03mkp",
+   "rating": 735,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/uYptccZH#47",
+   "fen": "r1b1r1k1/p1R2pp1/2Q4p/8/3N4/2P1q3/PP4PP/R6K b - - 1 24",
+   "fen_antes": "r1b1r1k1/p1R2pp1/2Q4p/8/3N4/2P1q3/PP4PP/R5K1 w - - 0 24",
+   "previa": "g1h1",
+   "soluciones": [
+    [
+     "Qe1+",
+     "Rxe1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03oTJ",
+   "rating": 620,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "hangingPiece",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/i0xYpjqT#61",
+   "fen": "2k1r3/ppp2pp1/2p5/1P5p/2P4P/3b4/6PR/4Q2K b - - 0 31",
+   "fen_antes": "2k1r3/ppp2pp1/2p5/QP5p/2P4P/3b4/6PR/4r2K w - - 0 31",
+   "previa": "a5e1",
+   "soluciones": [
+    [
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03ojQ",
+   "rating": 1662,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "morphysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/ljcpIgXA#85",
+   "fen": "8/2k4P/2p5/1p1b4/5r2/2K3Q1/P1P2P2/2b5 b - - 0 43",
+   "fen_antes": "8/2k5/2p4P/1p1b4/5r2/2K3Q1/P1P2P2/2b5 w - - 3 43",
+   "previa": "h6h7",
+   "soluciones": [
+    [
+     "b4+",
+     "Kd3",
+     "Bc4#"
+    ]
+   ],
+   "tipo": "mate de Morphy",
+   "distancia": 0
+  },
+  {
+   "id": "03oqC",
+   "rating": 974,
+   "temas": [
+    "discoveredAttack",
+    "discoveredCheck",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/w4kEqpUm#31",
+   "fen": "r3k2r/pp3pp1/2n1p3/2bpPnP1/Q6p/2N5/PP1B2PP/R4R1K b kq - 0 16",
+   "fen_antes": "r3k2r/pp3pp1/2n1p3/2bpPnq1/Q4P1p/2N5/PP1B2PP/R4R1K w kq - 0 16",
+   "previa": "f4g5",
+   "soluciones": [
+    [
+     "Ng3+",
+     "hxg3",
+     "hxg3+",
+     "Qh4",
+     "Rxh4#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03rAR",
+   "rating": 1156,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/P8QgcLOi#75",
+   "fen": "b6r/4Q1p1/p3p1k1/2p2p1p/6R1/P5BK/1P5P/8 b - - 0 38",
+   "fen_antes": "b6r/4Q1p1/p3p1k1/2p2p1p/5Rq1/P5BK/1P5P/8 w - - 2 38",
+   "previa": "f4g4",
+   "soluciones": [
+    [
+     "hxg4#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03sho",
+   "rating": 1421,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "opening",
+    "pin",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/ylziBnzp#17",
+   "fen": "r1b1k2r/ppppqppp/8/4n3/1bP5/1P3N1P/P2NPPP1/R2QKB1R b KQkq - 4 9",
+   "fen_antes": "r1b1k2r/ppppqppp/8/4n3/1bP5/1P5P/P2NPPP1/R2QKBNR w KQkq - 3 9",
+   "previa": "g1f3",
+   "soluciones": [
+    [
+     "Nd3#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "03vEG",
+   "rating": 1267,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "triangleMate"
+   ],
+   "url": "https://lichess.org/game/vHfNbpx1/black#78",
+   "fen": "8/6p1/1qn1p2p/3kP3/2R4Q/7P/r4PP1/6K1 w - - 1 40",
+   "fen_antes": "8/6p1/1q2p2p/3kP3/1nR4Q/7P/r4PP1/6K1 b - - 0 39",
+   "previa": "b4c6",
+   "soluciones": [
+    [
+     "Qe4#"
+    ]
+   ],
+   "tipo": "mate del triángulo",
+   "distancia": 0
+  },
+  {
+   "id": "03wAm",
+   "rating": 1059,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/Kt0WxjvO/black#80",
+   "fen": "4r1k1/1Q4pp/p1p5/P2p4/4q3/6P1/5R1P/6K1 w - - 0 41",
+   "fen_antes": "4r1k1/1Q4pp/p1p5/P2p4/3qB3/6P1/5R1P/6K1 b - - 0 40",
+   "previa": "d4e4",
+   "soluciones": [
+    [
+     "Qf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03x8Z",
+   "rating": 1694,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/qJSyJZR0#71",
+   "fen": "8/3R4/6R1/2k2p2/7P/1P1P2K1/1PPb2P1/5r2 b - - 0 36",
+   "fen_antes": "8/3R4/1R4p1/2k2p2/7P/1P1P2K1/1PPb2P1/5r2 w - - 7 36",
+   "previa": "b6g6",
+   "soluciones": [
+    [
+     "Bf4+",
+     "Kh3",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03xKf",
+   "rating": 890,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/0OGz0URo/black#66",
+   "fen": "2k5/ppp5/8/6p1/1K3p2/1P2pP2/r4r2/3R1B2 w - - 4 34",
+   "fen_antes": "1k6/ppp5/8/6p1/1K3p2/1P2pP2/r4r2/3R1B2 b - - 3 33",
+   "previa": "b8c8",
+   "soluciones": [
+    [
+     "Bh3+",
+     "g4",
+     "Bxg4+",
+     "Kb8",
+     "Rd8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03xmY",
+   "rating": 1145,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/mktOIBNP#69",
+   "fen": "1R3bk1/7p/2Qp1rp1/2p5/P1P1p3/8/q4PPP/1R4K1 b - - 3 35",
+   "fen_antes": "1RQ2bk1/7p/3p1rp1/2p5/P1P1p3/8/q4PPP/1R4K1 w - - 2 35",
+   "previa": "c8c6",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "03ySM",
+   "rating": 1768,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/uhKyxEt2/black#52",
+   "fen": "2r3k1/5pp1/Q3b2p/3p4/3q4/3B3P/1P3PP1/4R1K1 w - - 0 27",
+   "fen_antes": "2r3k1/5pp1/Qq2b2p/3p4/3P4/3B3P/1P3PP1/4R1K1 b - - 0 26",
+   "previa": "b6d4",
+   "soluciones": [
+    [
+     "Qxc8+",
+     "Bxc8",
+     "Re8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "03yaI",
+   "rating": 1090,
+   "temas": [
+    "dovetailMate",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/923uC8SW#61",
+   "fen": "3r1r1k/1p4pp/p1p5/PbRPN3/1P3P2/4Q1P1/3R2KP/1q6 b - - 0 31",
+   "fen_antes": "3r1r1k/1p4pp/p1p5/PbR1N3/1P1P1P2/4Q1P1/3R2KP/1q6 w - - 7 31",
+   "previa": "d4d5",
+   "soluciones": [
+    [
+     "Qf1#"
+    ]
+   ],
+   "tipo": "mate de Damiano",
+   "distancia": 0
+  },
+  {
+   "id": "03ylE",
+   "rating": 1392,
+   "temas": [
+    "attraction",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "pillsburysMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/bx8Dolqe/black#94",
+   "fen": "5r1k/5BRp/1n1p1P2/2p5/p1P5/Pp1P1R2/1P4K1/4q3 w - - 8 48",
+   "fen_antes": "5r1k/5BRp/1n1p1P2/2p5/p1P5/Pp1PqR2/1P4K1/8 b - - 7 47",
+   "previa": "e3e1",
+   "soluciones": [
+    [
+     "Rxh7+",
+     "Kxh7",
+     "Rh3+",
+     "Qh4",
+     "Rxh4#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "0421L",
+   "rating": 1555,
+   "temas": [
+    "anastasiaMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/qhRlerYE/black#78",
+   "fen": "r7/p7/bp2NQpk/2p5/3p4/3P4/PPP1K2P/2q5 w - - 1 40",
+   "fen_antes": "r7/p7/bp2NQpk/2p5/3p4/3P4/PPP1K2P/q7 b - - 0 39",
+   "previa": "a1c1",
+   "soluciones": [
+    [
+     "Qh4#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "042eg",
+   "rating": 1565,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/TU821hER/black#80",
+   "fen": "8/5R1p/6pk/p2B4/3P1PPP/3b4/7K/1rq5 w - - 0 41",
+   "fen_antes": "8/5R1p/6pk/p2B4/3P1PPP/3b4/2p4K/1r6 b - - 0 40",
+   "previa": "c2c1q",
+   "soluciones": [
+    [
+     "g5+",
+     "Kh5",
+     "Bf3+",
+     "Kxh4",
+     "Rxh7#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "042fY",
+   "rating": 1264,
+   "temas": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "sacrifice",
+    "veryLong"
+   ],
+   "url": "https://lichess.org/game/mNvYqaC8#43",
+   "fen": "2r3k1/1R3ppp/8/4p1N1/3n4/3n4/P4PPP/5RK1 b - - 1 22",
+   "fen_antes": "2r3k1/5ppp/8/4p1N1/3n4/3n4/P4PPP/1R3RK1 w - - 0 22",
+   "previa": "b1b7",
+   "soluciones": [
+    [
+     "Ne2+",
+     "Kh1",
+     "Nxf2+",
+     "Rxf2",
+     "Rc1+",
+     "Rf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "042sd",
+   "rating": 1146,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "long",
+    "master",
+    "masterVsMaster",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/77cGVrk0/black#36",
+   "fen": "2r3k1/pb3ppp/4pn2/7q/4n3/B4NP1/P1Q1PPBP/3R2K1 w - - 1 19",
+   "fen_antes": "2r3k1/pb3ppp/4pn2/2n4q/8/B4NP1/P1Q1PPBP/3R2K1 b - - 0 18",
+   "previa": "c5e4",
+   "soluciones": [
+    [
+     "Qxc8+",
+     "Bxc8",
+     "Rd8+",
+     "Ne8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "0441R",
+   "rating": 677,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/j4U5nB70/black#26",
+   "fen": "r1b2k1r/p4ppp/4p3/1Bb3B1/4n3/8/PP3PPP/RN1R2K1 w - - 5 14",
+   "fen_antes": "r1b1k2r/p4ppp/4p3/1Bb3B1/4n3/8/PP3PPP/RN1R2K1 b kq - 4 13",
+   "previa": "e8f8",
+   "soluciones": [
+    [
+     "Rd8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "044Hb",
+   "rating": 1790,
+   "temas": [
+    "discoveredAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "operaMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/1csRmama/black#46",
+   "fen": "2rk1b1r/2p2ppp/2Qp1n2/1B1P4/6q1/4B3/PPP3bP/4R1KR w - - 3 24",
+   "fen_antes": "2rk1b1r/2p2ppp/2Qp1n2/1B1P3q/8/4B3/PPP3bP/4R1KR b - - 2 23",
+   "previa": "h5g4",
+   "soluciones": [
+    [
+     "Qe8+",
+     "Nxe8",
+     "Bg5+",
+     "f6",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "045qD",
+   "rating": 1075,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/HsHF7wIk/black#50",
+   "fen": "r5k1/6pp/2p1p3/1p1pq3/4b3/1BP1P1P1/2P2Q1P/5RK1 w - - 0 26",
+   "fen_antes": "r5k1/6pp/2p1p3/1p1pP1q1/4b3/1BP1P1P1/2P2Q1P/5RK1 b - - 2 25",
+   "previa": "g5e5",
+   "soluciones": [
+    [
+     "Qf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "046cO",
+   "rating": 866,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/SqwIhe5s/black#40",
+   "fen": "5rk1/pn3p1p/1p2p1p1/4P3/2p1NP2/3rP2R/PP4PP/R5K1 w - - 2 21",
+   "fen_antes": "3r1rk1/pn3p1p/1p2p1p1/4P3/2p1NP2/4P2R/PP4PP/R5K1 b - - 1 20",
+   "previa": "d8d3",
+   "soluciones": [
+    [
+     "Nf6+",
+     "Kg7",
+     "Rxh7#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "047Qs",
+   "rating": 1690,
+   "temas": [
+    "dovetailMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/yy4T5OMz/black#46",
+   "fen": "3r3r/3kq1pp/1Q3p2/3pp3/P7/2R1PP2/3P1P1P/6K1 w - - 1 24",
+   "fen_antes": "2kr3r/4q1pp/1Q3p2/3pp3/P7/2R1PP2/3P1P1P/6K1 b - - 0 23",
+   "previa": "c8d7",
+   "soluciones": [
+    [
+     "Qc6#"
+    ]
+   ],
+   "tipo": "mate de Damiano",
+   "distancia": 0
+  },
+  {
+   "id": "047hJ",
+   "rating": 723,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ],
+   "url": "https://lichess.org/game/CciCUn3l#63",
+   "fen": "2r5/QR2bkpp/2qp4/3n1p2/3Bp3/8/P4PPP/1R4K1 b - - 2 32",
+   "fen_antes": "2r5/QR2bkpp/2qp4/3n1p2/3Bp3/8/P4PPP/5RK1 w - - 1 32",
+   "previa": "f1b1",
+   "soluciones": [
+    [
+     "Qc1+",
+     "Rxc1",
+     "Rxc1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "047ma",
+   "rating": 898,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "operaMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/3fvTradX#79",
+   "fen": "4k3/4r3/p1bb1Q2/2p5/2P4P/P5P1/1P3P2/6K1 b - - 0 40",
+   "fen_antes": "4k3/4r3/p1bb1n1Q/2p5/2P4P/P5P1/1P3P2/6K1 w - - 5 40",
+   "previa": "h6f6",
+   "soluciones": [
+    [
+     "Re1+",
+     "Kh2",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "04AJP",
+   "rating": 1399,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ],
+   "url": "https://lichess.org/game/oEyzm9V0#67",
+   "fen": "2r4k/6p1/p3p2p/3pPp2/P4P2/1Q6/3q2PP/1R1B3K b - - 2 34",
+   "fen_antes": "2r4k/6p1/p3p2p/3pPp2/P4P2/1Q6/2Bq2PP/1R5K w - - 1 34",
+   "previa": "c2d1",
+   "soluciones": [
+    [
+     "Qe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "04Fjm",
+   "rating": 653,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/SJZOl0X9/black#58",
+   "fen": "6k1/p4pp1/P1p4p/8/1n6/1PrB3P/2P2KP1/4R3 w - - 6 30",
+   "fen_antes": "6k1/p4pp1/P1p4p/3n4/8/1PrB3P/2P2KP1/4R3 b - - 5 29",
+   "previa": "d5b4",
+   "soluciones": [
+    [
+     "Re8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "04Gew",
+   "rating": 811,
+   "temas": [
+    "kingsideAttack",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/scSK4Ncm/black#36",
+   "fen": "rnb2r1k/pp5p/6pB/2p5/2PpP2q/3P2NP/PP4B1/R3NRK1 w - - 0 19",
+   "fen_antes": "rnb1rQ1k/pp5p/6pB/2p5/2PpP2q/3P2NP/PP4B1/R3NRK1 b - - 2 18",
+   "previa": "e8f8",
+   "soluciones": [
+    [
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "04I7U",
+   "rating": 1627,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "master",
+    "masterVsMaster",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/6KyvDuLs/black#58",
+   "fen": "6k1/p2R2p1/6Np/5P2/6P1/7P/P1r2r2/6K1 w - - 0 30",
+   "fen_antes": "6B1/p2R2pk/6Np/5P2/6P1/7P/P1r2r2/6K1 b - - 1 29",
+   "previa": "h7g8",
+   "soluciones": [
+    [
+     "Rd8+",
+     "Kf7",
+     "Rf8#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "04KbJ",
+   "rating": 775,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "endgame",
+    "hookMate",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/dP1vkSDD#85",
+   "fen": "8/pR6/5ppk/8/2P4p/1P3P1P/P4BP1/4rn1K b - - 1 43",
+   "fen_antes": "8/pR6/5ppk/8/2P4p/1P3P1P/P5P1/4rnBK w - - 0 43",
+   "previa": "g1f2",
+   "soluciones": [
+    [
+     "Ng3+",
+     "Kh2",
+     "Rh1#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "04Li6",
+   "rating": 812,
+   "temas": [
+    "anastasiaMate",
+    "endgame",
+    "fork",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/NM6xL1iH#65",
+   "fen": "r5k1/5qp1/4p3/1QB1P3/6R1/8/4nPPK/8 b - - 0 33",
+   "fen_antes": "r5k1/5qp1/4p3/1pB1P3/6R1/1Q6/4nPPK/8 w - - 2 33",
+   "previa": "b3b5",
+   "soluciones": [
+    [
+     "Qh5+",
+     "Rh4",
+     "Qxh4#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "04Ljg",
+   "rating": 764,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/rSPTQoBG#45",
+   "fen": "3r4/pp3Rpk/7p/8/3b4/1B6/PPP3PP/2K5 b - - 0 23",
+   "fen_antes": "3r4/pp2Rppk/7p/8/3b4/1B6/PPP3PP/2K5 w - - 2 23",
+   "previa": "e7f7",
+   "soluciones": [
+    [
+     "Be3+",
+     "Kb1",
+     "Rd1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "04NEh",
+   "rating": 1499,
+   "temas": [
+    "anastasiaMate",
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/eyE0TYq5/black#44",
+   "fen": "r4r1k/ppp1N1pp/3n4/5p2/8/3BPq2/PPPQ3R/6K1 w - - 0 23",
+   "fen_antes": "r4r1k/ppp1Nppp/3n4/8/8/3BPq2/PPPQ3R/6K1 b - - 5 22",
+   "previa": "f7f5",
+   "soluciones": [
+    [
+     "Rxh7+",
+     "Kxh7",
+     "Qh2+",
+     "Qh3",
+     "Qxh3#"
+    ]
+   ],
+   "tipo": "mate de Anastasia",
+   "distancia": 0
+  },
+  {
+   "id": "04Q6b",
+   "rating": 1502,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/KyoqPCST/black#56",
+   "fen": "r7/7R/2p2k2/3p4/pp6/qP1Br3/P1P1N1R1/1K6 w - - 0 29",
+   "fen_antes": "r7/5k1R/2p2P2/3p4/pp6/qP1Br3/P1P1N1R1/1K6 b - - 1 28",
+   "previa": "f7f6",
+   "soluciones": [
+    [
+     "Rg6+",
+     "Ke5",
+     "Rh5#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "04QuI",
+   "rating": 615,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/c56Zi6Ma/black#54",
+   "fen": "3rr1k1/ppp2ppp/1q6/4Q3/8/P2b1B1P/5PP1/4R1K1 w - - 1 28",
+   "fen_antes": "3r1rk1/ppp2ppp/1q6/4Q3/8/P2b1B1P/5PP1/4R1K1 b - - 0 27",
+   "previa": "f8e8",
+   "soluciones": [
+    [
+     "Qxe8+",
+     "Rxe8",
+     "Rxe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "04SG1",
+   "rating": 609,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/5kR6VS1w#73",
+   "fen": "5rk1/6p1/2p5/p1Qp4/2b5/P5B1/6PP/5RK1 b - - 0 37",
+   "fen_antes": "5rk1/6p1/2p5/p1Qp4/2b5/P5B1/6PP/4RqK1 w - - 10 37",
+   "previa": "e1f1",
+   "soluciones": [
+    [
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "04TYh",
+   "rating": 1225,
+   "temas": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ],
+   "url": "https://lichess.org/game/FNMrvmZu/black#44",
+   "fen": "rn1q1r1k/p1b3pp/2p4N/P2pp3/1pPP1QP1/7P/1P6/R4RK1 w - - 2 23",
+   "fen_antes": "rn1q1rk1/p1b3pp/2p4N/P2pp3/1pPP1QP1/7P/1P6/R4RK1 b - - 1 22",
+   "previa": "g8h8",
+   "soluciones": [
+    [
+     "Qxf8+",
+     "Qxf8",
+     "Rxf8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "04UtS",
+   "rating": 773,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "triangleMate"
+   ],
+   "url": "https://lichess.org/game/rOmqhw2P#65",
+   "fen": "7k/1pq3p1/4R2p/pBP5/1P4R1/P1Q2P1P/5r2/6K1 b - - 0 33",
+   "fen_antes": "7k/1pq3p1/4R2p/pBP5/1P4R1/P1Q2r1P/5rP1/6K1 w - - 3 33",
+   "previa": "g2f3",
+   "soluciones": [
+    [
+     "Qh2#"
+    ]
+   ],
+   "tipo": "mate del triángulo",
+   "distancia": 0
+  },
+  {
+   "id": "04VKp",
+   "rating": 1229,
+   "temas": [
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/YZFM7Cuh#77",
+   "fen": "6k1/4b1p1/4q1P1/2p1pQ2/2r4P/5PNK/1r6/R4R2 b - - 4 39",
+   "fen_antes": "6k1/4b1p1/4q1P1/2p1p2Q/2r4P/5PNK/1r6/R4R2 w - - 3 39",
+   "previa": "h5f5",
+   "soluciones": [
+    [
+     "Rxh4#"
+    ]
+   ],
+   "tipo": "mate de la ópera",
+   "distancia": 0
+  },
+  {
+   "id": "04VRv",
+   "rating": 975,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "triangleMate"
+   ],
+   "url": "https://lichess.org/game/Ystsl7Y8/black#98",
+   "fen": "8/3Q3p/q3rk2/p5R1/1p6/1P5P/7K/8 w - - 5 50",
+   "fen_antes": "8/3Q1k1p/q3r3/p5R1/1p6/1P5P/7K/8 b - - 4 49",
+   "previa": "f7f6",
+   "soluciones": [
+    [
+     "Qg7#"
+    ]
+   ],
+   "tipo": "mate del triángulo",
+   "distancia": 0
+  },
+  {
+   "id": "04XdA",
+   "rating": 629,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/Qz0PhP83#53",
+   "fen": "6k1/1pbrRpp1/p4B1p/2P5/1P6/P6P/5PP1/6K1 b - - 0 27",
+   "fen_antes": "6k1/1pbrRpp1/p4n1p/2P5/1P6/P1B4P/5PP1/6K1 w - - 3 27",
+   "previa": "c3f6",
+   "soluciones": [
+    [
+     "Rd1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "04aHd",
+   "rating": 988,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/hCneSJTk/black#90",
+   "fen": "7k/6pp/5p2/3p1Q1P/4r3/8/1p1q4/1R5K w - - 0 46",
+   "fen_antes": "7k/6pp/5p2/3p1Q1P/4r3/8/1pqN4/1R5K b - - 0 45",
+   "previa": "c2d2",
+   "soluciones": [
+    [
+     "Qc8+",
+     "Re8",
+     "Qxe8#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "04bBi",
+   "rating": 1384,
+   "temas": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "morphysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/rIgZ8Pud#59",
+   "fen": "7b/p3Np2/3p1Ppk/2p1p3/2P1Pn2/5RK1/Pr6/R6N b - - 2 30",
+   "fen_antes": "7b/p3Np2/3p1Ppk/2p1p3/2P1Pn2/5R2/Pr5K/R6N w - - 1 30",
+   "previa": "h2g3",
+   "soluciones": [
+    [
+     "Rg2+",
+     "Kh4",
+     "Bxf6#"
+    ]
+   ],
+   "tipo": "mate de Morphy",
+   "distancia": 0
+  },
+  {
+   "id": "04bch",
+   "rating": 934,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "endgame",
+    "epauletteMate",
+    "hookMate",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/DkrAf8ck/black#76",
+   "fen": "3RN1k1/4bp1p/6p1/4p1P1/2n1P3/8/1P3r2/2K5 w - - 0 39",
+   "fen_antes": "3RNbk1/4Np1p/6p1/4p1P1/2n1P3/8/1P3r2/2K5 b - - 9 38",
+   "previa": "f8e7",
+   "soluciones": [
+    [
+     "Nf6+",
+     "Kg7",
+     "Rg8#"
+    ]
+   ],
+   "tipo": "mate del gancho",
+   "distancia": 0
+  },
+  {
+   "id": "04cdQ",
+   "rating": 822,
+   "temas": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pillsburysMate",
+    "short"
+   ],
+   "url": "https://lichess.org/game/6m2dBML1#51",
+   "fen": "6k1/1p4p1/p2bR2p/8/P2B4/2P4P/3r1PP1/6K1 b - - 3 26",
+   "fen_antes": "6k1/1p4p1/p2b3p/8/P2BR3/2P4P/3r1PP1/6K1 w - - 2 26",
+   "previa": "e4e6",
+   "soluciones": [
+    [
+     "Rd1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate de Pillsbury",
+   "distancia": 0
+  },
+  {
+   "id": "04fMB",
+   "rating": 1297,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/Wz1FQRM1#35",
+   "fen": "2r2rk1/3Q1ppp/pq2p3/1p2N3/1P3P2/P1P5/5nPP/RNB2RK1 b - - 4 18",
+   "fen_antes": "2r2rk1/3Q1ppp/pq2p3/1p2N3/1P3P2/P1P5/5nPP/RNB2R1K w - - 3 18",
+   "previa": "h1g1",
+   "soluciones": [
+    [
+     "Nh3+",
+     "Kh1",
+     "Qg1+",
+     "Rxg1",
+     "Nf2#"
+    ]
+   ],
+   "tipo": "mate de la coz",
+   "distancia": 0
+  },
+  {
+   "id": "04hNb",
+   "rating": 1132,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/M613vZ3D#35",
+   "fen": "r1b2r2/pp4k1/1n2pq2/3nN2Q/Pb1N4/4P3/1P3PPP/R1BR2K1 b - - 4 18",
+   "fen_antes": "r1b2r2/pp4k1/1n2pq2/3n3Q/Pb1N4/4PN2/1P3PPP/R1BR2K1 w - - 3 18",
+   "previa": "f3e5",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  },
+  {
+   "id": "04hZD",
+   "rating": 710,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ],
+   "url": "https://lichess.org/game/Z6gfnhsA#51",
+   "fen": "8/p1p4p/2N2kp1/3p4/8/3PR3/PrP2PPP/6K1 b - - 0 26",
+   "fen_antes": "8/p1p4p/2p2kp1/3pN3/8/3PR3/PrP2PPP/6K1 w - - 3 26",
+   "previa": "e5c6",
+   "soluciones": [
+    [
+     "Rb1+",
+     "Re1",
+     "Rxe1#"
+    ]
+   ],
+   "tipo": "mate del pasillo",
+   "distancia": 0
+  }
+ ]
+}

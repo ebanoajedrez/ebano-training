@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ebonotraining — esbozo</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: inherit; color: var(--foreground); }
+  .wrap { display: flex; gap: 28px; flex-wrap: wrap; align-items: flex-start; }
+  .col { width: 300px; }
+  .cap { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 10px 2px; }
+  .phone {
+    border: 1px solid var(--border); border-radius: 26px; padding: 16px 14px;
+    background: var(--card); min-height: 560px; display: flex; flex-direction: column; gap: 12px;
+  }
+  .top { display: flex; justify-content: space-between; align-items: baseline; }
+  .brand { font-weight: 700; font-size: 13px; letter-spacing: .02em; }
+  .muted { color: var(--muted-foreground); font-size: 11px; }
+  .h1 { font-size: 18px; font-weight: 650; margin: 2px 0 0; }
+  .card { border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
+  .card.accent { border-color: var(--accent); }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .pill { font-size: 10px; border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; color: var(--muted-foreground); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .btn { border: 1px solid var(--border); border-radius: 11px; padding: 10px; font-size: 12px; display: flex; flex-direction: column; gap: 4px; }
+  .btn b { font-size: 12.5px; font-weight: 600; }
+  .btn span { color: var(--muted-foreground); font-size: 10.5px; }
+  .board { width: 100%; aspect-ratio: 1; display: grid; grid-template-columns: repeat(8, 1fr); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+  .sq { display: flex; align-items: center; justify-content: center; font-size: 25px; line-height: 1; }
+  .lt { background: color-mix(in srgb, var(--foreground) 9%, transparent); }
+  .dk { background: color-mix(in srgb, var(--foreground) 26%, transparent); }
+  .w { color: #fbfbfd; -webkit-text-stroke: .8px rgba(0,0,0,.55); }
+  .b { color: #101014; -webkit-text-stroke: .9px rgba(255,255,255,.72); }
+  .bar { height: 6px; border-radius: 99px; background: color-mix(in srgb, var(--foreground) 12%, transparent); overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+  .metric { display: flex; flex-direction: column; gap: 6px; margin-bottom: 10px; }
+  .metric .row { font-size: 11.5px; }
+  .check { display: flex; gap: 8px; align-items: flex-start; font-size: 11.5px; margin: 6px 0; }
+  .dot { width: 14px; height: 14px; border-radius: 4px; border: 1px solid var(--border); flex: none; margin-top: 1px; }
+  .dot.on { background: var(--accent); border-color: var(--accent); }
+  .foot { margin-top: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="col">
+    <p class="cap">1 · Inicio</p>
+    <div class="phone">
+      <div class="top"><span class="brand">ÉBANO TRAINING</span><span class="pill">sin conexión</span></div>
+      <p class="h1">Hola, Juan</p>
+      <p class="muted" style="margin:-8px 0 0">Grupo: Benjamín · nivel Maia 1400</p>
+
+      <div class="card accent">
+        <div class="row"><b style="font-size:12.5px">Entrenar hoy</b><span class="pill">18 min</span></div>
+        <div class="check"><span class="dot"></span> 12 puzzles de medio juego</div>
+        <div class="check"><span class="dot"></span> 1 final: rey y peón</div>
+        <div class="check"><span class="dot on"></span> Partida vs Maia 1400</div>
+      </div>
+
+      <div class="grid2">
+        <div class="btn"><b>Jugar</b><span>vs Maia</span></div>
+        <div class="btn"><b>Analizar</b><span>Stockfish + Maia</span></div>
+        <div class="btn"><b>Ejercicios</b><span>Aperturas · Medio · Finales</span></div>
+        <div class="btn"><b>Mis partidas</b><span>PGN</span></div>
+      </div>
+
+      <div class="card foot">
+        <div class="row"><span class="muted">Racha</span><b style="font-size:12px">6 días</b></div>
+        <div class="row" style="margin-top:6px"><span class="muted">Pendiente de repaso</span><b style="font-size:12px">9 fallos</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <p class="cap">2 · Jugar contra Maia</p>
+    <div class="phone">
+      <div class="top"><span class="brand">ÉBANO TRAINING</span><span class="pill">Maia 1400</span></div>
+      <div class="row" style="font-size:11.5px"><span>Juan (blancas)</span><span class="muted">12:40</span></div>
+      <div class="board">
+        <div class="sq lt b">♜</div><div class="sq dk"></div><div class="sq lt b">♝</div><div class="sq dk b">♛</div><div class="sq lt b">♚</div><div class="sq dk"></div><div class="sq lt b">♞</div><div class="sq dk b">♜</div>
+        <div class="sq dk b">♟</div><div class="sq lt b">♟</div><div class="sq dk b">♟</div><div class="sq lt b">♟</div><div class="sq dk"></div><div class="sq lt b">♟</div><div class="sq dk b">♟</div><div class="sq lt b">♟</div>
+        <div class="sq lt"></div><div class="sq dk"></div><div class="sq lt b">♞</div><div class="sq dk"></div><div class="sq lt"></div><div class="sq dk"></div><div class="sq lt"></div><div class="sq dk"></div>
+        <div class="sq dk"></div><div class="sq lt"></div><div class="sq dk b">♝</div><div class="sq lt"></div><div class="sq dk b">♟</div><div class="sq lt"></div><div class="sq dk"></div><div class="sq lt"></div>
+        <div class="sq lt"></div><div class="sq dk"></div><div class="sq lt w">♝</div><div class="sq dk"></div><div class="sq lt w">♟</div><div class="sq dk"></div><div class="sq lt"></div><div class="sq dk"></div>
+        <div class="sq dk"></div><div class="sq lt"></div><div class="sq dk"></div><div class="sq lt"></div><div class="sq dk"></div><div class="sq lt w">♞</div><div class="sq dk"></div><div class="sq lt"></div>
+        <div class="sq lt w">♟</div><div class="sq dk w">♟</div><div class="sq lt w">♟</div><div class="sq dk w">♟</div><div class="sq lt"></div><div class="sq dk w">♟</div><div class="sq lt w">♟</div><div class="sq dk w">♟</div>
+        <div class="sq dk w">♜</div><div class="sq lt w">♞</div><div class="sq dk w">♝</div><div class="sq lt w">♛</div><div class="sq dk w">♚</div><div class="sq lt"></div><div class="sq dk"></div><div class="sq lt w">♜</div>
+      </div>
+      <div class="row" style="font-size:11.5px"><span class="muted">Maia (negras)</span><span class="muted">12:40</span></div>
+      <div class="card foot">
+        <div class="row"><span class="muted" style="font-size:11px">Nivel</span>
+          <span class="pill">600</span><span class="pill" style="border-color:var(--accent)">1400</span><span class="pill">2000</span><span class="pill">2600</span></div>
+        <div class="row" style="margin-top:10px; gap:6px">
+          <span class="pill" style="flex:1; text-align:center">Deshacer</span>
+          <span class="pill" style="flex:1; text-align:center">Pausa</span>
+          <span class="pill" style="flex:1; text-align:center">Guardar PGN</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <p class="cap">3 · Progreso</p>
+    <div class="phone">
+      <div class="top"><span class="brand">ÉBANO TRAINING</span><span class="pill">semana 12</span></div>
+      <p class="h1" style="font-size:15px">Tu semana</p>
+
+      <div class="card">
+        <div class="metric">
+          <div class="row"><span class="muted">Precisión media</span><b style="font-size:11.5px">72 % <span class="muted">(+6)</span></b></div>
+          <div class="bar"><i style="width:72%"></i></div>
+        </div>
+        <div class="metric">
+          <div class="row"><span class="muted">Puzzles acertados</span><b style="font-size:11.5px">34 / 40</b></div>
+          <div class="bar"><i style="width:85%"></i></div>
+        </div>
+        <div class="metric" style="margin-bottom:0">
+          <div class="row"><span class="muted">Finales jugados</span><b style="font-size:11.5px">7</b></div>
+          <div class="bar"><i style="width:58%"></i></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row"><b style="font-size:12.5px">Temas flojos</b><span class="pill">3</span></div>
+        <div class="check"><span class="dot"></span> Horquilla · 62 %</div>
+        <div class="check"><span class="dot"></span> Final de peones · 55 %</div>
+        <div class="check"><span class="dot"></span> Defensa siciliana · 48 %</div>
+      </div>
+
+      <div class="card foot">
+        <div class="row"><span class="muted" style="font-size:11px">Informe semanal</span><span class="pill">.md</span></div>
+        <div class="row" style="margin-top:8px"><span class="muted" style="font-size:11px">Destino</span><span style="font-size:11.5px">Drive · Ebonotraining 2026-27</span></div>
+        <div class="row" style="margin-top:10px"><span class="pill" style="flex:1; text-align:center">Compartir</span><span class="pill" style="flex:1; text-align:center">Ver PGN</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

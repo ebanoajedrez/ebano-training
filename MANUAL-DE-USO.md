@@ -1,0 +1,85 @@
+# Manual de uso
+
+La app tiene seis cosas: jugar, ejercicios, finales, aprender, registrar partidas y ajustes.
+Todo en castellano y todo sin conexión (salvo las descargas que pidas tú).
+
+## Portada
+
+De arriba abajo: **⚙** (ajustes, arriba a la derecha), **Jugar contra Maia**, **Ejercicios**,
+**Practicar posiciones**, **Aprende** y **Registra tus partidas**.
+
+## Jugar contra Maia
+
+- Eliges nivel con el botón **Nivel** (600 a 2400). Maia piensa ~1,5 s y a veces duda medio segundo
+  más, para que no parezca una máquina.
+- El botón **⚙ Oponente** cambia en cualquier momento entre **Maia** (ritmo humano) y **Stockfish**
+  (juego exacto).
+- Se mueve tocando origen y destino, o arrastrando. La jugada previa queda sombreada.
+- **⏮ ◀ ▶ ⏭** para repasar la partida; la lista de jugadas de abajo es tocable y salta a esa jugada.
+- **Analizar** abre el análisis de la partida; **Compartir** genera el PGN y lo manda a donde elijas.
+
+## Ejercicios
+
+La pantalla es una lista por tipos, con el número de posiciones al lado:
+
+- **MATES**: Mate en 1, 2, 3, 4 y 5 o más.
+- **PATRONES DE MATE**: Anastasia, Boden, la coz, cola de milano, charreteras, pasillo…
+- **TÁCTICA**: horquilla, clavada, rayos X, desvío, pieza atrapada, zugzwang…
+- **FINALES EN EJERCICIO** y **FINALES DE VERDAD**.
+
+Al tocar un tipo pregunta la dificultad: todas, fácil (menos de 1200), medio (1200-1900) o difícil
+(más de 1900). Dentro del ejercicio:
+
+| Botón | Qué hace |
+|---|---|
+| 💡 **Pista** | primer toque: aro en la pieza; segundo: flecha con la jugada |
+| **Flechas: sí/no** | dibuja la jugada buena antes de que muevas |
+| **Ver solución** | juega la línea entera |
+| **Analizar** | lleva lo que llevas hecho al análisis (barra, lista, variantes) |
+| **Siguiente** | pasa al siguiente ejercicio |
+
+Si el ejercicio es de las negras, el tablero se gira y lo dice: «Juegas con negras». Si te
+equivocas, la jugada se deshace con un aviso.
+
+## Practicar posiciones
+
+1. **Montar una posición (tablero o FEN)**: abre el editor. Toca una pieza de la paleta y luego la
+   casilla; tocar una pieza ya puesta le cambia el color; arrastrarla la mueve. Se puede pegar un FEN.
+2. Debajo, los **finales en árbol**: «Los de siempre» (10) y las 12 categorías de listudy.org. Al
+   abrir uno: idea en una línea y **Jugar contra el motor** desde esa posición.
+
+## Aprende
+
+Cada **pack** es un archivo PGN; dentro están todos sus capítulos.
+
+- Packs incluidos: *100 Finales que hay que saber 3*, *Finales Torre*, *Motivos y temas tácticos*,
+  *Ataques al enroque*, *Trampas de apertura*, *Apertura Bird* y *1. e4 contra la Francesa*.
+- **Añadir un PGN propio**: botón de arriba; el archivo se copia a la app y sale como un pack más.
+  Manteniendo pulsado un pack añadido se puede quitar.
+- Dentro de un capítulo: tablero, **⏮ ◀ ▶ ⏭** y el comentario del autor debajo. La cabecera dice en
+  qué capítulo estás y cuántas jugadas tiene.
+
+## Registra tus partidas
+
+- **Importar PGN** desde el almacenamiento, o escribir la partida en el tablero (con variantes: la
+  jugada que no sigue la línea se guarda como variante entre paréntesis).
+- Cada partida guardada se puede **analizar** igual que las de Maia, **compartir** o borrar.
+
+## Análisis
+
+- Arriba la **barra de evaluación** con el número exacto (+0.4, −2.1, mate en 5).
+- **Lista de jugadas** tocable; los errores van marcados con los símbolos de Lichess (?!, ?, ??).
+- **Comentario** de la jugada: qué pasó, con hechos medidos (material, piezas colgadas, jaques).
+- Puedes **mover las piezas**: se crea una variante y Stockfish la evalúa al momento, con barra,
+  número, flecha y recomendación.
+- **Informe** genera el texto completo (precisión, errores por fase, momentos clave) para guardarlo o
+  compartirlo.
+
+## Ajustes ⚙
+
+- **Quién juega**: nombre y apellidos, **FIDE ID** (con botón *Buscar* que trae el nombre y los Elo de
+  clásico, rápido y blitz de la ficha oficial) y los tres Elo a mano si no hay conexión.
+- **Ajustes básicos**: sonidos de piezas y jaques.
+- **Descargar todo**: Maia, motor de análisis y ejercicios, con barra de progreso. Dice qué falta (✓/✗).
+
+Ese nombre es el que aparece como Blancas en los PGN que se guardan o se comparten.

@@ -1,0 +1,2570 @@
+{
+ "ejercicios": [
+  {
+   "id": "001wR",
+   "rating": 1170,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/ruvbd9JW/black#52",
+   "fen": "6nr/p4p1p/k1p5/1p6/1QN5/2P1P3/4KPqP/8 w - - 0 27",
+   "fen_antes": "6nr/pp3p1p/k1p5/8/1QN5/2P1P3/4KPqP/8 b - - 5 26",
+   "previa": "b7b5",
+   "soluciones": [
+    [
+     "Qa5+",
+     "Kb7",
+     "Nd6+",
+     "Kb8",
+     "Qd8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "0048x",
+   "rating": 1433,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/GlWr58Ue#77",
+   "fen": "6k1/7p/4p1p1/QP2Pp2/P1pq4/5bR1/7K/6R1 b - - 0 39",
+   "fen_antes": "6k1/7p/4p1p1/QP2Pp2/P1pq4/5bRK/7r/6R1 w - - 0 39",
+   "previa": "h3h2",
+   "soluciones": [
+    [
+     "Qh4+",
+     "Rh3",
+     "Qf2+",
+     "Rg2",
+     "Qxg2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "007en",
+   "rating": 1766,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/jzE2yKAk#39",
+   "fen": "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20",
+   "fen_antes": "rn3rk1/4pp1p/3p2pB/2q4P/3bP1b1/Pp2Q3/1P2B3/1K1R2NR w - - 0 20",
+   "previa": "e3d4",
+   "soluciones": [
+    [
+     "Qc2+",
+     "Ka1",
+     "Rxa3+",
+     "bxa3",
+     "Qa2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00BrZ",
+   "rating": 1380,
+   "temas": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/ANKrgoJi#55",
+   "fen": "r6r/pp2kb2/3p1p2/1N1Pp3/3bP3/P2B2P1/1P1Q2PP/7K b - - 7 28",
+   "fen_antes": "r6r/pp2kb2/3p1p1Q/1N1Pp3/3bP3/P2B2P1/1P4PP/7K w - - 6 28",
+   "previa": "h6d2",
+   "soluciones": [
+    [
+     "Rxh2+",
+     "Kxh2",
+     "Rh8+",
+     "Qh6",
+     "Rxh6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00F6y",
+   "rating": 937,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/Hii0fRVd/black#46",
+   "fen": "2k3r1/pppb1prp/1q6/8/Q7/2P1R1P1/P4P1P/4R1K1 w - - 4 24",
+   "fen_antes": "2k3r1/ppp2prp/1q2b3/8/Q7/2P1R1P1/P4P1P/4R1K1 b - - 3 23",
+   "previa": "e6d7",
+   "soluciones": [
+    [
+     "Re8+",
+     "Bxe8",
+     "Rxe8+",
+     "Rxe8",
+     "Qxe8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00GuD",
+   "rating": 1109,
+   "temas": [
+    "advancedPawn",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "promotion",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/zcHeWRaO/black#50",
+   "fen": "1n5k/6p1/p2q1rPp/1ppB4/8/3P4/PPP1rPQ1/2K4R w - - 0 26",
+   "fen_antes": "1n5k/4r1p1/p2q1rPp/1ppB4/8/3P4/PPP1RPQ1/2K4R b - - 4 25",
+   "previa": "e7e2",
+   "soluciones": [
+    [
+     "Rxh6+",
+     "gxh6",
+     "g7+",
+     "Kh7",
+     "g8=Q#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00Gv1",
+   "rating": 989,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/cF0zaKHB#63",
+   "fen": "3R4/1pp1r1kp/4r1p1/p1P5/5Q2/P4PPq/1P5P/3R2K1 b - - 3 32",
+   "fen_antes": "8/1pp1r1kp/4r1p1/p1P5/5Q2/P4PPq/1P1R3P/3R2K1 w - - 2 32",
+   "previa": "d2d8",
+   "soluciones": [
+    [
+     "Re1+",
+     "Rxe1",
+     "Rxe1+",
+     "Kf2",
+     "Qf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00Ivf",
+   "rating": 1622,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/VX0fLjAC#91",
+   "fen": "8/2p4r/1p3k2/p2PR1p1/P1P2pP1/1P3P1r/4R1K1/8 b - - 0 46",
+   "fen_antes": "8/2p4r/1p3k2/p2Pp1p1/P1P1RpP1/1P3P1r/4R1K1/8 w - - 7 46",
+   "previa": "e4e5",
+   "soluciones": [
+    [
+     "Rh2+",
+     "Kf1",
+     "Rh1+",
+     "Kf2",
+     "R7h2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00J1t",
+   "rating": 1678,
+   "temas": [
+    "exposedKing",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/77hjhVfM/black#44",
+   "fen": "r1qr3k/pp3pb1/1np1p3/8/3P3P/2N2PR1/PP1Q2P1/2KR4 w - - 0 23",
+   "fen_antes": "r1qr3k/pp3pB1/1np1pb2/8/3P3P/2N2PR1/PP1Q2P1/2KR4 b - - 0 22",
+   "previa": "f6g7",
+   "soluciones": [
+    [
+     "Qg5",
+     "Rg8",
+     "Qh5+",
+     "Bh6+",
+     "Qxh6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00JR7",
+   "rating": 1445,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/jSoa2xnc/black#46",
+   "fen": "r5k1/pp2q1p1/2p1p2p/3nP1pP/3P2P1/2PQ1r2/PPB5/R5K1 w - - 0 24",
+   "fen_antes": "r4rk1/pp2q1p1/2p1p2p/3nP1pP/3P2P1/2PQ1R2/PPB5/R5K1 b - - 1 23",
+   "previa": "f8f3",
+   "soluciones": [
+    [
+     "Qh7+",
+     "Kf7",
+     "Bg6+",
+     "Kf8",
+     "Qh8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00Kbj",
+   "rating": 1481,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/PW8a1JvE#77",
+   "fen": "8/8/6p1/PR3p2/1P3k1P/8/r5P1/7K b - - 0 39",
+   "fen_antes": "8/8/6p1/PR3p2/1P3k2/7P/r5P1/7K w - - 1 39",
+   "previa": "h3h4",
+   "soluciones": [
+    [
+     "Kg3",
+     "Rd5",
+     "Ra1+",
+     "Rd1",
+     "Rxd1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00Kyy",
+   "rating": 1242,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "master",
+    "mate",
+    "mateIn3",
+    "queenRookEndgame"
+   ],
+   "url": "https://lichess.org/game/VrBw9rnh#99",
+   "fen": "Q7/8/8/5k2/8/5pr1/5r2/R6K b - - 0 50",
+   "fen_antes": "8/P7/8/5k2/8/5pr1/5r2/R6K w - - 0 50",
+   "previa": "a7a8q",
+   "soluciones": [
+    [
+     "Rh3+",
+     "Kg1",
+     "Rg2+",
+     "Kf1",
+     "Rh1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00NHK",
+   "rating": 1847,
+   "temas": [
+    "attraction",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/YWzSZGeb/black#34",
+   "fen": "r1b2rk1/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK2R w KQ - 0 18",
+   "fen_antes": "r1b2rk1/1p2b1p1/pqn1p1P1/3pP3/1P1P4/P1N1P3/6P1/R2QK2R b KQ - 0 17",
+   "previa": "c6e5",
+   "soluciones": [
+    [
+     "Rh8+",
+     "Kxh8",
+     "Qh5+",
+     "Kg8",
+     "Qh7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00O9a",
+   "rating": 925,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/t6wbqTty#69",
+   "fen": "1k3r2/q5r1/2Qp3p/3Bp3/2N1P1p1/P7/1PP2PPP/R5K1 b - - 13 35",
+   "fen_antes": "1k3r2/q5r1/2Qp3p/N2Bp3/4P1p1/P7/1PP2PPP/R5K1 w - - 12 35",
+   "previa": "a5c4",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00Pr6",
+   "rating": 1496,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/CtrEbVZV/black#34",
+   "fen": "r1b2rk1/p4ppp/2p5/6q1/6P1/3p1Q1P/PPP5/1K2RR2 w - - 0 18",
+   "fen_antes": "r1b2rk1/p4ppp/2p5/6q1/2p3P1/3P1Q1P/PPP5/1K2RR2 b - - 0 17",
+   "previa": "c4d3",
+   "soluciones": [
+    [
+     "Qxf7+",
+     "Rxf7",
+     "Re8+",
+     "Rf8",
+     "Rfxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00QHM",
+   "rating": 904,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/VyUHT6ng/black#56",
+   "fen": "6k1/pp3rpp/4Nb2/4p3/1r6/6PK/PP5P/2R5 w - - 0 29",
+   "fen_antes": "6k1/pp3rpp/4Nb2/4p3/1B1r4/6PK/PP5P/2R5 b - - 0 28",
+   "previa": "d4b4",
+   "soluciones": [
+    [
+     "Rc8+",
+     "Bd8",
+     "Rxd8+",
+     "Rf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00QW1",
+   "rating": 974,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/I3LnvYRW#61",
+   "fen": "8/3r1ppp/4p3/k3P3/pR2R2P/2P5/3r1PP1/2K5 b - - 5 31",
+   "fen_antes": "8/3r1ppp/4p3/k3P3/pR2R2P/2P5/2Kr1PP1/8 w - - 4 31",
+   "previa": "c2c1",
+   "soluciones": [
+    [
+     "Rd1+",
+     "Kb2",
+     "R7d2+",
+     "Ka3",
+     "Ra1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00Ycz",
+   "rating": 1100,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/9BdeH5eE#63",
+   "fen": "5k2/5r1p/pp2Q3/8/8/1P6/P1q2PPP/4R1K1 b - - 0 32",
+   "fen_antes": "5k2/5r1p/pp2pQ2/8/8/1P6/P1q2PPP/4R1K1 w - - 1 32",
+   "previa": "f6e6",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00d5g",
+   "rating": 1081,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "pillsburysMate"
+   ],
+   "url": "https://lichess.org/game/Vf4zaDk5/black#64",
+   "fen": "2b2r1k/pp4p1/2p5/4r3/2B5/1P6/P4pK1/5R2 w - - 5 33",
+   "fen_antes": "2b2rk1/pp4p1/2p5/4r3/2B5/1P6/P4pK1/5R2 b - - 4 32",
+   "previa": "g8h8",
+   "soluciones": [
+    [
+     "Rh1+",
+     "Bh3+",
+     "Rxh3+",
+     "Rh5",
+     "Rxh5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00gH0",
+   "rating": 1349,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/vnNaoc4v/black#70",
+   "fen": "3r2k1/6pp/8/5Q2/2pP4/2q3P1/5RKP/8 w - - 0 36",
+   "fen_antes": "3r2k1/6pp/8/5Q2/2pP4/2Pq2P1/5RKP/8 b - - 2 35",
+   "previa": "d3c3",
+   "soluciones": [
+    [
+     "Qf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00gNl",
+   "rating": 855,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/JhG6365X/black#76",
+   "fen": "6k1/5R2/pp4p1/2p4p/7P/1P6/P2rr1PK/5R2 w - - 1 39",
+   "fen_antes": "6k1/5R2/pp4p1/2p4p/7P/1P1r4/P3r1PK/5R2 b - - 0 38",
+   "previa": "d3d2",
+   "soluciones": [
+    [
+     "Rf8+",
+     "Kh7",
+     "R1f7+",
+     "Kh6",
+     "Rh8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00hdN",
+   "rating": 1163,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/1rJrtrSW#55",
+   "fen": "2kr3r/2p2p2/p4q2/1p6/P2PQ3/1PP3pP/6P1/3RR1K1 b - - 0 28",
+   "fen_antes": "2kr3r/2p2p2/p4q2/1p6/P2PQ3/1PP3p1/6PP/3RR1K1 w - - 0 28",
+   "previa": "h2h3",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Rxh3+",
+     "gxh3",
+     "Qh2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00hgt",
+   "rating": 939,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/V4t9VxQd/black#48",
+   "fen": "r6k/pp4p1/3p2rp/6q1/2Q2p2/1P3P1b/PBP1R1P1/4R1K1 w - - 0 25",
+   "fen_antes": "r6k/pp1b2p1/3p2rp/6q1/2Q2p2/1P3P1P/PBP1R1P1/4R1K1 b - - 1 24",
+   "previa": "d7h3",
+   "soluciones": [
+    [
+     "Re8+",
+     "Rxe8",
+     "Rxe8+",
+     "Kh7",
+     "Qg8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00j3i",
+   "rating": 1416,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/InWtDWaB#75",
+   "fen": "5rk1/R5p1/5q1p/8/3p2Q1/1P6/P3rPPP/5RK1 b - - 3 38",
+   "fen_antes": "5rk1/R5p1/5q1p/8/3p4/1P4Q1/P3rPPP/5RK1 w - - 2 38",
+   "previa": "g3g4",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Rxf2",
+     "Re1+",
+     "Rf1",
+     "Rexf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00l68",
+   "rating": 1300,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/jJLdwY9R/black#74",
+   "fen": "6Q1/q1k5/3pB1p1/2pP1p2/2P2P2/rp2PK1P/8/8 w - - 3 38",
+   "fen_antes": "3k2Q1/q7/3pB1p1/2pP1p2/2P2P2/rp2PK1P/8/8 b - - 2 37",
+   "previa": "d8c7",
+   "soluciones": [
+    [
+     "Qc8+",
+     "Kb6",
+     "Qc6+",
+     "Ka5",
+     "Qb5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00noA",
+   "rating": 1397,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/wzqiWq1O/black#82",
+   "fen": "8/1b4p1/p3p1Pr/1p1p4/3N4/2PBk3/PP5r/1K3R2 w - - 21 42",
+   "fen_antes": "8/1b4p1/p3p1Pr/1p1p4/3N4/2PB4/PP3k1r/1K3R2 b - - 20 41",
+   "previa": "f2e3",
+   "soluciones": [
+    [
+     "Rf3+",
+     "Kd2",
+     "Nb3+",
+     "Ke1",
+     "Rf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00pSv",
+   "rating": 1008,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/AE7pbh2M#51",
+   "fen": "5k2/5p1p/6p1/1p2q3/2p1p1Q1/1P2P3/P1R2PPP/6K1 b - - 0 26",
+   "fen_antes": "5k2/5p1p/6p1/1p2q3/2p1p1n1/1P2P3/P1R1QPPP/6K1 w - - 0 26",
+   "previa": "e2g4",
+   "soluciones": [
+    [
+     "Qa1+",
+     "Rc1",
+     "Qxc1+",
+     "Qd1",
+     "Qxd1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00rw0",
+   "rating": 1727,
+   "temas": [
+    "exposedKing",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/37v3pkKy/black#78",
+   "fen": "r2q3k/5P2/2n3Bp/3p2pP/pp1b2Q1/6B1/1PP5/6K1 w - - 0 40",
+   "fen_antes": "r2q3k/5Pb1/2n3Bp/3p2pP/pp1P2Q1/6B1/1PP5/6K1 b - - 0 39",
+   "previa": "g7d4",
+   "soluciones": [
+    [
+     "Qxd4+",
+     "Nxd4",
+     "Be5+",
+     "Qf6",
+     "Bxf6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00ueM",
+   "rating": 1761,
+   "temas": [
+    "advancedPawn",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "promotion"
+   ],
+   "url": "https://lichess.org/game/d2IhwIPS/black#98",
+   "fen": "2kr4/2pR4/2P1K1P1/8/8/4n3/p7/8 w - - 0 50",
+   "fen_antes": "2kr4/2pR4/2P1K1P1/8/8/p3n3/8/8 b - - 1 49",
+   "previa": "a3a2",
+   "soluciones": [
+    [
+     "Rxd8+",
+     "Kxd8",
+     "g7",
+     "a1=Q",
+     "g8=Q#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "00wUm",
+   "rating": 1544,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/nBCoCtRO/black#56",
+   "fen": "5rk1/pR1Q1ppp/4N3/3p1n2/8/7P/q4rP1/4R1K1 w - - 0 29",
+   "fen_antes": "5rk1/pR1Q1ppp/4N3/3p1n2/8/7P/q1r2PP1/4R1K1 b - - 0 28",
+   "previa": "c2f2",
+   "soluciones": [
+    [
+     "Qxf7+",
+     "Rxf7",
+     "Rb8+",
+     "Rf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "014It",
+   "rating": 1435,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/xX1gLSnb#49",
+   "fen": "1k1rR3/p1p3pp/Pp3r2/3p4/Q2N4/8/1PPq1PPP/4R1K1 b - - 4 25",
+   "fen_antes": "1k1r4/p1p3pp/Pp3r2/3pR3/Q2N4/8/1PPq1PPP/4R1K1 w - - 3 25",
+   "previa": "e5e8",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "0156a",
+   "rating": 1514,
+   "temas": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/oux7jARd#41",
+   "fen": "2k4r/ppp1q1p1/3b2p1/3Q4/1P2NPn1/P1P5/6P1/R1B2RKN b - - 0 21",
+   "fen_antes": "2k4r/ppp1q1p1/3b2p1/3Q4/1P2NPn1/P1P3N1/6P1/R1B2RKr w - - 5 21",
+   "previa": "g3h1",
+   "soluciones": [
+    [
+     "Rxh1+",
+     "Kxh1",
+     "Qh4+",
+     "Kg1",
+     "Qh2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "016rF",
+   "rating": 1770,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/IoUBUxjr/black#38",
+   "fen": "r5k1/pppb2p1/1bnp1q2/6N1/8/2NQ2B1/PP4PP/7K w - - 0 20",
+   "fen_antes": "r4qk1/pppb2p1/1bnp1R2/6N1/8/2NQ2B1/PP4PP/7K b - - 0 19",
+   "previa": "f8f6",
+   "soluciones": [
+    [
+     "Qh7+",
+     "Kf8",
+     "Qh8+",
+     "Ke7",
+     "Nd5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "0175u",
+   "rating": 1248,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/ZAjVr7XP#59",
+   "fen": "4r1k1/4qp2/3p3p/3P1np1/8/2Q5/1P3PPP/R2N1K2 b - - 3 30",
+   "fen_antes": "4r1k1/4qp2/3p3p/3P1np1/8/2Q5/1P3PPP/R2N2K1 w - - 2 30",
+   "previa": "g1f1",
+   "soluciones": [
+    [
+     "Qe2+",
+     "Kg1",
+     "Qe1+",
+     "Qxe1",
+     "Rxe1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01BeL",
+   "rating": 1521,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/jye6zZRK#77",
+   "fen": "8/6QR/pr5p/6p1/5p1k/q6P/2P2PPK/8 b - - 7 39",
+   "fen_antes": "8/5Q1R/pr5p/6p1/5p1k/q6P/2P2PPK/8 w - - 6 39",
+   "previa": "f7g7",
+   "soluciones": [
+    [
+     "Qg3+",
+     "fxg3+",
+     "fxg3+",
+     "Kg1",
+     "Rb1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01DhL",
+   "rating": 1336,
+   "temas": [
+    "killBoxMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/pT896h9l/black#62",
+   "fen": "1r4k1/2q3p1/p3R2p/b2p4/2pP3N/6P1/1rQ1RPP1/6K1 w - - 0 32",
+   "fen_antes": "1r4k1/2q3p1/p3R2p/b2p4/1rpP3N/6P1/1PQ1RPP1/6K1 b - - 0 31",
+   "previa": "b4b2",
+   "soluciones": [
+    [
+     "Re8+",
+     "Rxe8",
+     "Rxe8+",
+     "Kf7",
+     "Qg6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Dq7",
+   "rating": 1080,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "queensideAttack"
+   ],
+   "url": "https://lichess.org/game/4SXAZbeY/black#60",
+   "fen": "2k5/ppp4q/4p1r1/4P3/3P4/1PP2RPp/P3Q1nP/5K2 w - - 3 31",
+   "fen_antes": "2k5/ppp3q1/4p1r1/4P3/3P4/1PP2RPp/P3Q1nP/5K2 b - - 2 30",
+   "previa": "g7h7",
+   "soluciones": [
+    [
+     "Rf8+",
+     "Kd7",
+     "Qb5+",
+     "c6",
+     "Qxb7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Dtr",
+   "rating": 727,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/ZvCTnCI7#53",
+   "fen": "b4rk1/2pR2p1/1p4q1/6N1/7Q/4B3/1P3PPP/6K1 b - - 0 27",
+   "fen_antes": "b4rk1/2pn2p1/1p4q1/6N1/7Q/4B3/1P3PPP/3R2K1 w - - 6 27",
+   "previa": "d1d7",
+   "soluciones": [
+    [
+     "Qb1+",
+     "Bc1",
+     "Qxc1+",
+     "Rd1",
+     "Qxd1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01FmQ",
+   "rating": 1643,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pin",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/e8I8ds3w#63",
+   "fen": "3r2k1/2B1P1pp/1Q3p2/2b5/P3n3/5N2/2q2PPP/5RK1 b - - 0 32",
+   "fen_antes": "3r2k1/2B3pp/1Q2Pp2/2b5/P3n3/5N2/2q2PPP/5RK1 w - - 4 32",
+   "previa": "e6e7",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Rxf2",
+     "Rd1+",
+     "Ne1",
+     "Rxe1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Gjl",
+   "rating": 1750,
+   "temas": [
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/ATVeox2b/black#42",
+   "fen": "rn3k1N/p1pn3p/8/3b2B1/3p4/N7/PP4PP/4R1K1 w - - 4 22",
+   "fen_antes": "rn2k2N/p1pn3p/8/3b2B1/3p4/N7/PP4PP/4R1K1 b - - 3 21",
+   "previa": "e8f8",
+   "soluciones": [
+    [
+     "Bh6+",
+     "Kg8",
+     "Re8+",
+     "Nf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01IA8",
+   "rating": 1299,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/0sYYsIVJ/black#56",
+   "fen": "r6k/pp2Qrpp/2p5/8/2n5/8/Pq4PP/3R3K w - - 0 29",
+   "fen_antes": "r4r1k/pp2QRpp/2p5/8/2n5/8/Pq4PP/3R3K b - - 0 28",
+   "previa": "f8f7",
+   "soluciones": [
+    [
+     "Rd8+",
+     "Rxd8",
+     "Qxd8+",
+     "Rf8",
+     "Qxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Kz0",
+   "rating": 1173,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/Q262mNXq#57",
+   "fen": "4rr2/1Q4pk/R1p2q1p/8/8/1P1P4/2P2PPP/5RK1 b - - 4 29",
+   "fen_antes": "4rr2/RQ4pk/2p2q1p/8/8/1P1P4/2P2PPP/5RK1 w - - 3 29",
+   "previa": "a7a6",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Rxf2",
+     "Re1+",
+     "Rf1",
+     "Rexf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01LaG",
+   "rating": 1574,
+   "temas": [
+    "advancedPawn",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/UtNFI4I6#55",
+   "fen": "6rk/5R2/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K b - - 1 28",
+   "fen_antes": "6rk/R7/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K w - - 0 28",
+   "previa": "a7f7",
+   "soluciones": [
+    [
+     "fxg2+",
+     "Kg1",
+     "Qd4+",
+     "Rf2",
+     "Qxf2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01NPD",
+   "rating": 1264,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "queenEndgame"
+   ],
+   "url": "https://lichess.org/game/Bjg4tsry/black#78",
+   "fen": "8/5p2/6pk/3PQp2/8/4PP2/p5PK/4q3 w - - 0 40",
+   "fen_antes": "8/5p2/6pk/3PQp2/8/p3PP2/6PK/4q3 b - - 6 39",
+   "previa": "a3a2",
+   "soluciones": [
+    [
+     "Qh8+",
+     "Kg5",
+     "f4+",
+     "Kg4",
+     "Qh3#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01PIs",
+   "rating": 1899,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/cGPyOmEJ#65",
+   "fen": "r7/6kp/5rp1/3Bn3/1K2P3/2P3b1/PP1B2P1/R6R b - - 2 33",
+   "fen_antes": "r7/6kp/5rp1/K2Bn3/4P3/2P3b1/PP1B2P1/R6R w - - 1 33",
+   "previa": "a5b4",
+   "soluciones": [
+    [
+     "Rb6+",
+     "Kc5",
+     "Bf2+",
+     "Be3",
+     "Bxe3#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01S2P",
+   "rating": 964,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/PpvbkBkX#35",
+   "fen": "r4rk1/5qpp/p1p1p3/3pB3/6Q1/4R3/PPP2PPP/R5K1 b - - 5 18",
+   "fen_antes": "r4rk1/5qpp/p1p1p3/3pB3/6Q1/8/PPP2PPP/R3R1K1 w - - 4 18",
+   "previa": "e1e3",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Sr1",
+   "rating": 1790,
+   "temas": [
+    "discoveredAttack",
+    "discoveredCheck",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/mKXjReAm#69",
+   "fen": "1r4k1/Q5pp/4p3/1BR2p2/3q4/B3nP1P/P5P1/6K1 b - - 1 35",
+   "fen_antes": "1r4k1/6pp/4p3/QBR2p2/3q4/B3nP1P/P5P1/6K1 w - - 0 35",
+   "previa": "a5a7",
+   "soluciones": [
+    [
+     "Ng4+",
+     "Kh1",
+     "Qd1+",
+     "Bf1",
+     "Qxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01TmZ",
+   "rating": 1314,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "opening",
+    "sacrifice",
+    "smotheredMate"
+   ],
+   "url": "https://lichess.org/game/RIwXCRjL#25",
+   "fen": "r1b2rk1/1p2bppp/pqnp4/3Np3/2B1PP2/PN6/1PP2nPP/R1BQ1RK1 b - - 6 13",
+   "fen_antes": "r1b2rk1/1p2bppp/pqnp4/3Np3/2B1PP2/PN6/1PP2nPP/R1BQ1R1K w - - 5 13",
+   "previa": "h1g1",
+   "soluciones": [
+    [
+     "Nh3+",
+     "Kh1",
+     "Qg1+",
+     "Rxg1",
+     "Nf2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Vrb",
+   "rating": 1175,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/NpP2cn85#39",
+   "fen": "2k5/pp4pp/4pr2/2qp1n2/8/2PN2P1/PP4PP/R2Q1R1K b - - 3 20",
+   "fen_antes": "2k5/pp4pp/4pr2/2qpNn2/8/2P3P1/PP4PP/R2Q1R1K w - - 2 20",
+   "previa": "e5d3",
+   "soluciones": [
+    [
+     "Nxg3+",
+     "hxg3",
+     "Rh6+",
+     "Qh5",
+     "Rxh5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01VvX",
+   "rating": 972,
+   "temas": [
+    "blindSwineMate",
+    "discoveredAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/DdF2bsez/black#52",
+   "fen": "5rk1/pp3Npp/3p2r1/8/bnN5/8/5RP1/5RK1 w - - 0 27",
+   "fen_antes": "5rk1/pp1b1Npp/3p2r1/8/PnN5/8/5RP1/5RK1 b - - 1 26",
+   "previa": "d7a4",
+   "soluciones": [
+    [
+     "Nh6+",
+     "gxh6",
+     "Rxf8+",
+     "Kg7",
+     "R1f7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01XIa",
+   "rating": 1746,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/k669VH9K/black#54",
+   "fen": "2r3k1/p4ppp/qp3b2/3Q4/5PN1/P5P1/1Pr4P/3RR1K1 w - - 3 28",
+   "fen_antes": "2r3k1/p1r2ppp/qp3b2/3Q4/5PN1/P5P1/1P5P/3RR1K1 b - - 2 27",
+   "previa": "c7c2",
+   "soluciones": [
+    [
+     "Qd8+",
+     "Rxd8",
+     "Rxd8+",
+     "Bxd8",
+     "Re8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01Xgf",
+   "rating": 1199,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/tTxHHZ15#63",
+   "fen": "5r1k/p1p3p1/7p/4p1N1/2P2q2/1P5Q/P5PP/3R2K1 b - - 0 32",
+   "fen_antes": "5r1k/p1p3p1/7p/4p1r1/2P1Nq2/1P5Q/P5PP/3R2K1 w - - 6 32",
+   "previa": "e4g5",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01YV3",
+   "rating": 1444,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "triangleMate"
+   ],
+   "url": "https://lichess.org/game/UFUflidH/black#44",
+   "fen": "1r4k1/p3R2p/3p2pQ/3q4/3b4/3p4/PP3rPP/1RB4K w - - 0 23",
+   "fen_antes": "1r3rk1/p3R2p/3p2pQ/3q4/3b4/3p4/PP3PPP/1RB4K b - - 3 22",
+   "previa": "f8f2",
+   "soluciones": [
+    [
+     "Qxh7+",
+     "Kf8",
+     "Bh6+",
+     "Bg7",
+     "Qxg7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01a8M",
+   "rating": 1158,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/JuRsjYiE#67",
+   "fen": "8/R4pkp/1p1R4/8/4PP1K/2r3rP/P7/8 b - - 0 34",
+   "fen_antes": "8/p2R1pkp/1p1R4/8/4PP1K/2r3rP/P7/8 w - - 13 34",
+   "previa": "d7a7",
+   "soluciones": [
+    [
+     "Rxh3+",
+     "Kg5",
+     "Rcg3+",
+     "Kf5",
+     "Rh5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01aP5",
+   "rating": 1453,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/Y9TYZm8S/black#68",
+   "fen": "6rk/3Q2bp/p2p4/5p2/Pq6/2p4P/2P5/K3R1R1 w - - 9 35",
+   "fen_antes": "6rk/3Q2bp/p2p4/q4p2/P7/2p4P/2P5/K3R1R1 b - - 8 34",
+   "previa": "a5b4",
+   "soluciones": [
+    [
+     "Qxg7+",
+     "Rxg7",
+     "Re8+",
+     "Rg8",
+     "Rgxg8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01dKr",
+   "rating": 1413,
+   "temas": [
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/xCPIW9r6/black#70",
+   "fen": "1Qrk3r/5p2/4p3/3pP2q/6p1/3B2P1/2P4n/5R1K w - - 3 36",
+   "fen_antes": "1Q1k3r/5p2/2r1p3/3pP2q/6p1/3B2P1/2P4n/5R1K b - - 2 35",
+   "previa": "c6c8",
+   "soluciones": [
+    [
+     "Qd6+",
+     "Ke8",
+     "Bb5+",
+     "Rc6",
+     "Bxc6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01h56",
+   "rating": 1706,
+   "temas": [
+    "attraction",
+    "long",
+    "master",
+    "masterVsMaster",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/uaj4IOa9/black#58",
+   "fen": "r3n2k/2q1b2p/3p2p1/2n2N2/2B1P3/8/1Pp2B2/1NKR3R w - - 2 30",
+   "fen_antes": "r3n3/2q1b1kp/3p2p1/2n2N2/2B1P3/8/1Pp2B2/1NKR3R b - - 1 29",
+   "previa": "g7h8",
+   "soluciones": [
+    [
+     "Rxh7+",
+     "Kxh7",
+     "Rh1+",
+     "Bh4",
+     "Rxh4#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01irj",
+   "rating": 1625,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/fC3Zmgz0/black#56",
+   "fen": "r6r/pp4pp/8/3R4/kbR5/8/1PP2PPP/2K5 w - - 0 29",
+   "fen_antes": "r6r/pp4pp/8/k2R4/PbR5/8/1PP2PPP/2K5 b - - 0 28",
+   "previa": "a5a4",
+   "soluciones": [
+    [
+     "b3+",
+     "Ka3",
+     "Ra5+",
+     "Bxa5",
+     "Ra4#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01iy8",
+   "rating": 1724,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/2ku2FXte#55",
+   "fen": "2r3k1/2P2pp1/6r1/3p2qp/3N2b1/1R2P3/3Q1PPP/2R4K b - - 2 28",
+   "fen_antes": "2r3k1/2P2pp1/6r1/3p2qp/3N2b1/2R1P3/3Q1PPP/2R4K w - - 1 28",
+   "previa": "c3b3",
+   "soluciones": [
+    [
+     "Bf3",
+     "Rg1",
+     "Bxg2+",
+     "Rxg2",
+     "Qxg2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01k7T",
+   "rating": 1318,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/CWyiEGck#49",
+   "fen": "6k1/pBp2ppp/7r/1P5q/2PP2b1/P5N1/3Q1PP1/R5K1 b - - 8 25",
+   "fen_antes": "6k1/pBp2ppp/7r/1P5q/2PPN1b1/P7/3Q1PP1/R5K1 w - - 7 25",
+   "previa": "e4g3",
+   "soluciones": [
+    [
+     "Qh2+",
+     "Kf1",
+     "Qh1+",
+     "Nxh1",
+     "Rxh1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01pl8",
+   "rating": 1174,
+   "temas": [
+    "backRankMate",
+    "deflection",
+    "hangingPiece",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pin"
+   ],
+   "url": "https://lichess.org/game/nCrUcojU#61",
+   "fen": "3r4/pR4p1/2p2N1k/4p2p/2B1Pn1N/1P6/P1P2PPP/3R2K1 b - - 0 31",
+   "fen_antes": "3r4/pR1N2p1/2p2p1k/4p2p/2B1Pn1N/1P6/P1P2PPP/3R2K1 w - - 4 31",
+   "previa": "d7f6",
+   "soluciones": [
+    [
+     "Rxd1+",
+     "Bf1",
+     "Ne2+",
+     "Kh1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01rQs",
+   "rating": 878,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/Qf3G1Z29/black#70",
+   "fen": "r5k1/1q2Rp2/p5rp/1p1b2p1/5n2/8/PQ4PP/4R1K1 w - - 4 36",
+   "fen_antes": "r7/1q2Rpk1/p5rp/1p1b2p1/5n2/8/PQ4PP/4R1K1 b - - 3 35",
+   "previa": "g7g8",
+   "soluciones": [
+    [
+     "Re8+",
+     "Rxe8",
+     "Rxe8+",
+     "Kh7",
+     "Qh8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01riG",
+   "rating": 1466,
+   "temas": [
+    "cornerMate",
+    "endgame",
+    "exposedKing",
+    "long",
+    "master",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/XCT1rd46#69",
+   "fen": "8/8/4P1kp/2R2Np1/2P5/1P4K1/r7/4n3 b - - 0 35",
+   "fen_antes": "8/8/6kp/2R1PNp1/2P5/1P4K1/r7/4n3 w - - 5 35",
+   "previa": "e5e6",
+   "soluciones": [
+    [
+     "Rg2+",
+     "Kh3",
+     "g4+",
+     "Kh4",
+     "Nf3#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01tZ5",
+   "rating": 1245,
+   "temas": [
+    "attraction",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/PtrA8zgf/black#50",
+   "fen": "1r4r1/2q2ppk/2pb1n2/1p2pN1p/4P3/4Q1RP/PP3PP1/R5K1 w - - 0 26",
+   "fen_antes": "1r2n1r1/2q2ppk/2pb1B2/1p2pN1p/4P3/4Q1RP/PP3PP1/R5K1 b - - 1 25",
+   "previa": "e8f6",
+   "soluciones": [
+    [
+     "Rxg7+",
+     "Rxg7",
+     "Qh6+",
+     "Kg8",
+     "Qxg7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01vCu",
+   "rating": 1008,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/sEAi1dbu/black#34",
+   "fen": "rn2r1k1/ppp2ppp/3p4/4q3/4P3/4BQP1/P1P4P/R4RK1 w - - 4 18",
+   "fen_antes": "rn2r1k1/ppp2ppp/3p4/8/3qP3/4BQP1/P1P4P/R4RK1 b - - 3 17",
+   "previa": "d4e5",
+   "soluciones": [
+    [
+     "Qxf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01wET",
+   "rating": 1880,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/4SBlrc5J#77",
+   "fen": "6k1/1P1B1p2/4p3/3pP1Pp/P4K1P/2r5/1R1Q2P1/2q5 b - - 6 39",
+   "fen_antes": "6k1/1P1B1p2/4p3/3pP1Pp/P4K1P/2r5/1R3QP1/2q5 w - - 5 39",
+   "previa": "f2d2",
+   "soluciones": [
+    [
+     "Qf1+",
+     "Qf2",
+     "Qc4+",
+     "Qd4",
+     "Qxd4#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "01yWZ",
+   "rating": 1389,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/6XfujWVE/black#88",
+   "fen": "8/4r1pk/R6p/4p1P1/3p3P/2n5/6K1/8 w - - 1 45",
+   "fen_antes": "8/4r1pk/R6p/4p1P1/3pn2P/8/6K1/8 b - - 0 44",
+   "previa": "e4c3",
+   "soluciones": [
+    [
+     "g6+",
+     "Kh8",
+     "Ra8+",
+     "Re8",
+     "Rxe8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02242",
+   "rating": 1013,
+   "temas": [
+    "anastasiaMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/dGm6aR2k/black#64",
+   "fen": "r4rk1/1p3pp1/8/2p1pNP1/4PnR1/P7/1q5N/3R3K w - - 0 33",
+   "fen_antes": "r4rk1/1p3pp1/8/2p1pNP1/4PnR1/P7/1B3q1N/3R3K b - - 1 32",
+   "previa": "f2b2",
+   "soluciones": [
+    [
+     "Ne7+",
+     "Kh7",
+     "Rh4+",
+     "Nh5",
+     "Rxh5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "023Ba",
+   "rating": 628,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "queenRookEndgame"
+   ],
+   "url": "https://lichess.org/game/rmVpDXl2/black#62",
+   "fen": "6k1/5ppp/1q2p3/4P3/1Prp1P2/2P3P1/7P/R4K2 w - - 0 32",
+   "fen_antes": "2r3k1/5ppp/1q2p3/4P3/1PQp1P2/2P3P1/7P/R4K2 b - - 0 31",
+   "previa": "c8c4",
+   "soluciones": [
+    [
+     "Ra8+",
+     "Rc8",
+     "Rxc8+",
+     "Qd8",
+     "Rxd8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "023sA",
+   "rating": 1352,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/xSDjaF7E#51",
+   "fen": "5r1k/p1p2qpp/6b1/1P1QP3/8/4P1R1/PB4PP/3R2K1 b - - 0 26",
+   "fen_antes": "5r1k/p1p2qpp/6b1/1P1nP3/8/1Q2P1R1/PB4PP/3R2K1 w - - 2 26",
+   "previa": "b3d5",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02AXB",
+   "rating": 1663,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/iwM6UWir/black#82",
+   "fen": "7k/2pr4/4N1p1/1p5p/8/2P1Q1K1/2q3PP/8 w - - 11 42",
+   "fen_antes": "8/2pr2k1/4N1p1/1p5p/8/2P1Q1K1/2q3PP/8 b - - 10 41",
+   "previa": "g7h8",
+   "soluciones": [
+    [
+     "Qh6+",
+     "Kg8",
+     "Qf8+",
+     "Kh7",
+     "Ng5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02D0f",
+   "rating": 1462,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/OvPP9SNA#61",
+   "fen": "5r1k/pR4q1/6Pp/3Q4/P7/6b1/3N2P1/7K b - - 0 31",
+   "fen_antes": "5r1k/pp4q1/6Pp/3Q4/P7/6b1/3N2P1/1R5K w - - 1 31",
+   "previa": "b1b7",
+   "soluciones": [
+    [
+     "Qa1+",
+     "Rb1",
+     "Qxb1+",
+     "Nxb1",
+     "Rf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02Eaa",
+   "rating": 1601,
+   "temas": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/lqfTNNSI#53",
+   "fen": "8/pp2Q1pk/1qp3p1/3p2Pn/8/1P6/PBPN1r1P/3R3K b - - 5 27",
+   "fen_antes": "8/pp2Q1pk/1qp3p1/3p2Pn/8/1P6/PBPN1r1P/R6K w - - 4 27",
+   "previa": "a1d1",
+   "soluciones": [
+    [
+     "Rxh2+",
+     "Kxh2",
+     "Qf2+",
+     "Kh3",
+     "Qg3#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02EcU",
+   "rating": 1391,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/Nshcovak/black#62",
+   "fen": "8/p4R1p/bp4r1/4B1pk/4p3/1P2P1PP/P2r4/6K1 w - - 3 32",
+   "fen_antes": "8/pb3R1p/1p4r1/4B1pk/4p3/1P2P1PP/P2r4/6K1 b - - 2 31",
+   "previa": "b7a6",
+   "soluciones": [
+    [
+     "Rxh7+",
+     "Rh6",
+     "g4+",
+     "Kg6",
+     "Rg7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02EdZ",
+   "rating": 1113,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/I4izEYk4/black#66",
+   "fen": "3r2k1/1p3p1p/2p3p1/3q1bPP/3r1P2/pP2Q3/P7/K1R1R3 w - - 1 34",
+   "fen_antes": "3r2k1/1p3p1p/2p3p1/3q2PP/3r1P2/pP1bQ3/P7/K1R1R3 b - - 0 33",
+   "previa": "d3f5",
+   "soluciones": [
+    [
+     "Qe8+",
+     "Rxe8",
+     "Rxe8+",
+     "Kg7",
+     "h6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02GAF",
+   "rating": 1516,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/TJcdh3bz/black#86",
+   "fen": "7k/R7/8/1p4KP/p4p2/1r3P2/8/8 w - - 7 44",
+   "fen_antes": "8/R5k1/8/1p4KP/p4p2/1r3P2/8/8 b - - 6 43",
+   "previa": "g7h8",
+   "soluciones": [
+    [
+     "Kg6",
+     "Rc3",
+     "Ra8+",
+     "Rc8",
+     "Rxc8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02I6H",
+   "rating": 1766,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/e71xtyYm/black#30",
+   "fen": "2kr2nr/pp1b1ppp/2nB4/1B1N4/Q2P4/7P/Pq1NKP2/8 w - - 2 16",
+   "fen_antes": "r3k1nr/pp1b1ppp/2nB4/1B1N4/Q2P4/7P/Pq1NKP2/8 b kq - 1 15",
+   "previa": "e8c8",
+   "soluciones": [
+    [
+     "Nb6+",
+     "axb6",
+     "Qa8+",
+     "Nb8",
+     "Qxb8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02IqG",
+   "rating": 1773,
+   "temas": [
+    "attraction",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/BfFqbEze/black#70",
+   "fen": "r5k1/p4pn1/4pBp1/1p1r4/3P1Q1R/2q4P/6P1/6K1 w - - 4 36",
+   "fen_antes": "r2r2k1/p4pn1/4pBp1/1p6/3P1Q1R/2q4P/6P1/6K1 b - - 3 35",
+   "previa": "d8d5",
+   "soluciones": [
+    [
+     "Rh8+",
+     "Kxh8",
+     "Qh6+",
+     "Kg8",
+     "Qxg7#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02KOG",
+   "rating": 970,
+   "temas": [
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/W8XFI5q4#63",
+   "fen": "r7/pp5p/7k/2N1B1p1/2B4n/P6P/1PP3r1/3RRK2 b - - 3 32",
+   "fen_antes": "r7/pp5p/7k/2N1B1p1/2B4n/P6P/1PP3r1/3RR1K1 w - - 2 32",
+   "previa": "g1f1",
+   "soluciones": [
+    [
+     "Rf8+",
+     "Bf7",
+     "Rxf7+",
+     "Bf4",
+     "Rxf4#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02LtX",
+   "rating": 1723,
+   "temas": [
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/2KqyOx6N/black#44",
+   "fen": "r3k2r/ppQ1n1p1/1p1R4/6p1/8/P3qP2/BPP4P/5b1K w kq - 0 23",
+   "fen_antes": "r3k2r/ppQ1n1p1/1p1R4/6p1/8/P3qP1b/BPP4P/5R1K b kq - 2 22",
+   "previa": "h3f1",
+   "soluciones": [
+    [
+     "Qd7+",
+     "Kf8",
+     "Qd8+",
+     "Rxd8",
+     "Rxd8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02Ub7",
+   "rating": 1194,
+   "temas": [
+    "backRankMate",
+    "deflection",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/lzeuazSX/black#46",
+   "fen": "2r2nk1/p5pp/bp2p3/3pP1q1/3P4/1P3QP1/P2N2B1/5RK1 w - - 2 24",
+   "fen_antes": "2r2nk1/pb4pp/1p2p3/3pP1q1/3P4/1P3QP1/P2N2B1/5RK1 b - - 1 23",
+   "previa": "b7a6",
+   "soluciones": [
+    [
+     "Qf7+",
+     "Kh8",
+     "Qxf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02Uju",
+   "rating": 1741,
+   "temas": [
+    "endgame",
+    "hookMate",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/gTC1F0td/black#82",
+   "fen": "8/1pp2pk1/p4Np1/4P1K1/1Pr5/2r4R/8/8 w - - 0 42",
+   "fen_antes": "8/1pp2pk1/p4Np1/4P1K1/1Pr5/r1P4R/8/8 b - - 5 41",
+   "previa": "a3c3",
+   "soluciones": [
+    [
+     "Rh7+",
+     "Kf8",
+     "Rh8+",
+     "Ke7",
+     "Re8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02Vx1",
+   "rating": 1256,
+   "temas": [
+    "advancedPawn",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pin"
+   ],
+   "url": "https://lichess.org/game/ffGvaEfd/black#60",
+   "fen": "r2r1bk1/1b5p/p4Pp1/1p2N1P1/4P2Q/1PPpq2P/6K1/R4R2 w - - 1 31",
+   "fen_antes": "r2r1bk1/1b5p/pq3Pp1/1p2N1P1/4P2Q/1PPp3P/6K1/R4R2 b - - 0 30",
+   "previa": "b6e3",
+   "soluciones": [
+    [
+     "f7+",
+     "Kh8",
+     "Nxg6+",
+     "Kg7",
+     "Qh6#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02ZqC",
+   "rating": 1333,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/ynZ9yu1x/black#78",
+   "fen": "8/3N1Qqk/6pp/3P4/4P3/6P1/q4PKP/8 w - - 1 40",
+   "fen_antes": "8/3N1Q1k/6pp/3P4/4P3/6P1/qq3PKP/8 b - - 0 39",
+   "previa": "b2g7",
+   "soluciones": [
+    [
+     "Nf6+",
+     "Kh8",
+     "Qe8+",
+     "Qf8",
+     "Qxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02cgy",
+   "rating": 1563,
+   "temas": [
+    "clearance",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/ZwN9V8j6#33",
+   "fen": "B4k1r/p6p/3ppnp1/2p5/3bPP2/2NP1PR1/PPPQ1q1P/R1B2b1K b - - 6 17",
+   "fen_antes": "B4k1r/p6p/3ppnp1/2p5/3bPP2/2NP1PR1/PPP2q1P/R1BQ1b1K w - - 5 17",
+   "previa": "d1d2",
+   "soluciones": [
+    [
+     "Bg2+",
+     "Rxg2",
+     "Qf1+",
+     "Rg1",
+     "Qxg1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02fS6",
+   "rating": 1726,
+   "temas": [
+    "discoveredCheck",
+    "doubleCheck",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/0R4lKyDK#29",
+   "fen": "r1b2rk1/pppp1ppp/8/8/1KBbP3/3Q2N1/PPq4P/R1B4R b - - 1 15",
+   "fen_antes": "r1b2rk1/pppp1ppp/8/8/1KBbP3/6N1/PPq4P/R1B2Q1R w - - 0 15",
+   "previa": "f1d3",
+   "soluciones": [
+    [
+     "a5+",
+     "Ka3",
+     "Bc5+",
+     "b4",
+     "axb4#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02gUK",
+   "rating": 1294,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/hms2FPiJ#65",
+   "fen": "7r/5p2/1ppBbk2/1P5r/P3P1n1/2N3P1/5P2/1BRR2K1 b - - 0 33",
+   "fen_antes": "7r/5p2/1ppBbk2/1P5r/P3P1n1/2N5/5PP1/1BRR2K1 w - - 1 33",
+   "previa": "g2g3",
+   "soluciones": [
+    [
+     "Rh1+",
+     "Kg2",
+     "R8h2+",
+     "Kf3",
+     "Rxf2#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02gWm",
+   "rating": 1469,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/z0yU6pHe/black#50",
+   "fen": "r2k1r2/pppn2Q1/3p3p/8/8/1PP1R2P/Pq2B2K/8 w - - 4 26",
+   "fen_antes": "r3kr2/pppn2Q1/3p3p/8/8/1PP1R2P/Pq2B2K/8 b - - 3 25",
+   "previa": "e8d8",
+   "soluciones": [
+    [
+     "Qe7+",
+     "Kc8",
+     "Qe8+",
+     "Rxe8",
+     "Rxe8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02gXq",
+   "rating": 938,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/JQSWx2VW/black#52",
+   "fen": "3r2k1/5ppp/p3p3/1q2P3/8/2P1bQPP/8/5R1K w - - 0 27",
+   "fen_antes": "3r2k1/5ppp/p3p3/1qb1P3/8/2P1BQPP/8/5R1K b - - 3 26",
+   "previa": "c5e3",
+   "soluciones": [
+    [
+     "Qxf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02jP2",
+   "rating": 817,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "rookEndgame"
+   ],
+   "url": "https://lichess.org/game/ataPzuaP#53",
+   "fen": "7k/p4r1p/2pR4/8/6RP/6P1/PP3r2/6K1 b - - 0 27",
+   "fen_antes": "7k/p4r1p/2pR4/8/6R1/6P1/PP3r1P/6K1 w - - 0 27",
+   "previa": "h2h4",
+   "soluciones": [
+    [
+     "Rf1+",
+     "Kh2",
+     "R7f2+",
+     "Kh3",
+     "Rh1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02lNd",
+   "rating": 1092,
+   "temas": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/zJmo9En4#45",
+   "fen": "3r1rk1/pQ4pp/3bp3/PP3p2/3q4/3P4/3NBPP1/1R1R3K b - - 0 23",
+   "fen_antes": "3r1rk1/pp4pp/3bp3/PP3p2/3q4/3P1Q2/3NBPP1/1R1R3K w - - 0 23",
+   "previa": "f3b7",
+   "soluciones": [
+    [
+     "Qh4+",
+     "Kg1",
+     "Qh2+",
+     "Kf1",
+     "Qh1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02m66",
+   "rating": 849,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/tPzCU1aO/black#54",
+   "fen": "3r2k1/p1p2ppp/1p6/5Q2/8/4P1qP/PP1r2P1/4RRK1 w - - 1 28",
+   "fen_antes": "3r2k1/p1p2ppp/1p6/5Q2/7q/4P2P/PP1r2P1/4RRK1 b - - 0 27",
+   "previa": "h4g3",
+   "soluciones": [
+    [
+     "Qxf7+",
+     "Kh8",
+     "Qf8+",
+     "Rxf8",
+     "Rxf8#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02mMy",
+   "rating": 1307,
+   "temas": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "operaMate"
+   ],
+   "url": "https://lichess.org/game/G83ZBB1U/black#62",
+   "fen": "r7/p1Bn1p1p/2p5/3p2n1/kpbP4/2R2P2/3K2PP/1R6 w - - 0 32",
+   "fen_antes": "r7/p1Bn1p1p/2p5/k2p2n1/PpbP4/2R2P2/3K2PP/1R6 b - - 1 31",
+   "previa": "a5a4",
+   "soluciones": [
+    [
+     "Ra1+",
+     "Ba2",
+     "Rxa2+",
+     "Kb5",
+     "Ra5#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02nTH",
+   "rating": 877,
+   "temas": [
+    "backRankMate",
+    "fork",
+    "long",
+    "master",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/zKeqH5f5#47",
+   "fen": "3r4/pQ2pkbp/2n3p1/2q3B1/8/P4N2/1P3PPP/2R3K1 b - - 1 24",
+   "fen_antes": "3r4/pQ2pkbp/2n3p1/2q3B1/8/P4N2/1P3PPP/4R1K1 w - - 0 24",
+   "previa": "e1c1",
+   "soluciones": [
+    [
+     "Qxc1+",
+     "Bxc1",
+     "Rd1+",
+     "Ne1",
+     "Rxe1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02nwT",
+   "rating": 1120,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ],
+   "url": "https://lichess.org/game/jO2VEtgG#33",
+   "fen": "rn3rk1/pp4pp/2p2q2/8/3PR3/2P5/P1P3PP/R1BQ2K1 b - - 0 17",
+   "fen_antes": "rn3rk1/pp4pp/2p2q2/8/3Pb3/2P5/P1P3PP/R1BQR1K1 w - - 0 17",
+   "previa": "e1e4",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Qf1+",
+     "Qxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02pbx",
+   "rating": 1501,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/l3kzricJ#49",
+   "fen": "1k3r2/2p3pp/3bQ3/p7/8/2N1P3/1PP1q1PP/3R2K1 b - - 2 25",
+   "fen_antes": "1k3r2/2p3pp/3bQ3/p7/N7/4P3/1PP1q1PP/3R2K1 w - - 1 25",
+   "previa": "a4c3",
+   "soluciones": [
+    [
+     "Qf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02tEk",
+   "rating": 1190,
+   "temas": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/q4moepiz#41",
+   "fen": "1r3rk1/p5pp/1qp5/4R3/8/PPQ5/2P2PPP/4R1K1 b - - 0 21",
+   "fen_antes": "1r3rk1/p5pp/1qp5/3Rp3/8/PPQ5/2P2PPP/4R1K1 w - - 1 21",
+   "previa": "d5e5",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02tV1",
+   "rating": 885,
+   "temas": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/YgTi37hi#43",
+   "fen": "5r2/p2pb2Q/1k3qp1/1p2N1p1/4R3/2PP4/PP3PPP/R5K1 b - - 3 22",
+   "fen_antes": "5r2/p2pbN1Q/1k3qp1/1p4p1/4R3/2PP4/PP3PPP/R5K1 w - - 2 22",
+   "previa": "f7e5",
+   "soluciones": [
+    [
+     "Qxf2+",
+     "Kh1",
+     "Qf1+",
+     "Rxf1",
+     "Rxf1#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02tx7",
+   "rating": 1746,
+   "temas": [
+    "endgame",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ],
+   "url": "https://lichess.org/game/JCotrRCJ#53",
+   "fen": "1k6/1b3pp1/pB1R4/1p2p1P1/1n2P3/1NK2P2/PPP4r/8 b - - 4 27",
+   "fen_antes": "1k6/1b3pp1/pB1R4/1p2p1P1/1n2P3/1N1K1P2/PPP4r/8 w - - 3 27",
+   "previa": "d3c3",
+   "soluciones": [
+    [
+     "Rxc2+",
+     "Kxb4",
+     "Rc4+",
+     "Ka3",
+     "Ra4#"
+    ]
+   ],
+   "distancia": 3
+  },
+  {
+   "id": "02w9I",
+   "rating": 956,
+   "temas": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ],
+   "url": "https://lichess.org/game/6Ip58XqX/black#54",
+   "fen": "6k1/5ppp/8/1q6/3rp3/4P2P/Q4PP1/6K1 w - - 0 28",
+   "fen_antes": "3r2k1/5ppp/8/1q6/3Rp3/4P2P/Q4PP1/6K1 b - - 0 27",
+   "previa": "d8d4",
+   "soluciones": [
+    [
+     "Qa8+",
+     "Rd8",
+     "Qxd8+",
+     "Qe8",
+     "Qxe8#"
+    ]
+   ],
+   "distancia": 3
+  }
+ ],
+ "nivel": 3
+}

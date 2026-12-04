@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Todo local: no se pide ningún permiso -->
+
+    <!-- extractNativeLibs: Stockfish se empaqueta como libstockfish.so y se ejecuta como proceso -->
+    <!-- Solo se usa cuando el usuario pide descargar el modelo de Maia; el resto va sin conexión -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:extractNativeLibs="true"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/TemaEbano">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".PreparacionActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AjustesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AprendeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EstudioActivity"
+            android:exported="false" />
+
+        <!-- ONNX Runtime trae un proveedor de telemetría: fuera. La app no manda nada a ningún sitio. -->
+        <provider
+            android:name="ai.onnxruntime.TelemetryInitializer"
+            android:authorities="${applicationId}.onnxruntime_telemetry_initializer"
+            tools:node="remove" />
+
+        <activity
+            android:name=".JugarActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity
+            android:name=".PracticaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EditorActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BibliotecaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".FinalesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EjerciciosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RegistroActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".InformeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AnalisisActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BoardActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>

@@ -1,0 +1,697 @@
+{
+ "categorias": [
+  {
+   "nombre": "Jaque mate",
+   "descripcion": "Técnicas básicas para dar mate.",
+   "slug": "basic",
+   "finales": [
+    {
+     "nombre": "1. 1 dama y rey contra rey · blancas",
+     "fen": "3k4/7Q/3K4/8/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99999
+    },
+    {
+     "nombre": "2. 1 dama y rey contra rey · blancas",
+     "fen": "3k4/8/3K4/8/8/8/7Q/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99999
+    },
+    {
+     "nombre": "3. 1 dama y rey contra rey · blancas",
+     "fen": "3k4/8/8/3K4/8/8/7Q/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99997
+    },
+    {
+     "nombre": "4. 1 dama y rey contra rey · blancas",
+     "fen": "8/3k4/8/3K4/8/8/7Q/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99997
+    },
+    {
+     "nombre": "5. 1 dama y rey contra rey · blancas",
+     "fen": "8/8/3k4/8/3K4/4Q3/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99995
+    },
+    {
+     "nombre": "6. 1 dama y rey contra rey · blancas",
+     "fen": "8/8/5k2/8/8/3KQ3/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99993
+    },
+    {
+     "nombre": "7. 1 dama y rey contra rey · blancas",
+     "fen": "8/5K2/3Q4/5k2/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99996
+    },
+    {
+     "nombre": "8. 1 torre y rey contra rey · blancas",
+     "fen": "3k4/7R/3K4/8/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99999
+    }
+   ]
+  },
+  {
+   "nombre": "Rey y peón",
+   "descripcion": "Ganar solo con peones.",
+   "slug": "king-and-pawn",
+   "finales": [
+    {
+     "nombre": "1. 2 peones y rey contra 1 peón y rey · blancas",
+     "fen": "8/3k4/1p1P4/1P1K4/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 1025
+    },
+    {
+     "nombre": "2. 2 peones y rey contra 1 peón y rey · blancas",
+     "fen": "3k4/3p4/8/3P4/3P4/3K4/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 646
+    },
+    {
+     "nombre": "3. 2 peones y rey contra 1 peón y rey · blancas",
+     "fen": "8/6kp/8/7P/7K/8/6P1/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 657
+    },
+    {
+     "nombre": "4. 2 peones y rey contra 1 peón y rey · blancas",
+     "fen": "4k3/5p2/3K4/4PP2/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 1603
+    },
+    {
+     "nombre": "5. 2 peones y rey contra 2 peones y rey · blancas",
+     "fen": "8/8/3pkp2/8/8/3PK3/5P2/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 617
+    },
+    {
+     "nombre": "6. 2 peones y rey contra 2 peones y rey · blancas",
+     "fen": "8/2k5/2Pp3p/1P6/8/5K2/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 653
+    },
+    {
+     "nombre": "7. 2 peones y rey contra 2 peones y rey · blancas",
+     "fen": "8/kp6/8/1p6/1P6/5K2/P7/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 632
+    },
+    {
+     "nombre": "8. 2 peones y rey contra 2 peones y rey · blancas",
+     "fen": "8/2p5/7P/8/2Pk4/3p4/5K2/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 671
+    }
+   ]
+  },
+  {
+   "nombre": "Alfiles y peones",
+   "descripcion": "Solo alfiles y peones.",
+   "slug": "kings-bishops-and-pawns",
+   "finales": [
+    {
+     "nombre": "1. 2 peones y rey contra 1 alfil y rey · blancas",
+     "fen": "8/8/2b5/2P5/1k1K1P2/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 660
+    },
+    {
+     "nombre": "2. 3 peones y rey contra 1 alfil y rey · blancas",
+     "fen": "1k1b4/1P1P4/K1P5/8/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 616
+    },
+    {
+     "nombre": "3. 1 alfil y 1 peón y rey contra 1 peón y rey · blancas",
+     "fen": "3B4/4P3/8/8/8/3K4/p7/1k6 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 776
+    },
+    {
+     "nombre": "4. 1 alfil y 1 peón y rey contra 1 peón y rey · blancas",
+     "fen": "8/8/8/5KB1/p7/P4k2/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 618
+    },
+    {
+     "nombre": "5. 1 alfil y 1 peón y rey contra 2 peones y rey · blancas",
+     "fen": "8/8/1k6/1p1K4/1p3B2/8/P7/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 771
+    },
+    {
+     "nombre": "6. 1 alfil y 2 peones y rey contra 4 peones y rey · blancas",
+     "fen": "8/8/P7/2pK4/2P2p2/7p/5kBp/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 653
+    },
+    {
+     "nombre": "7. 3 peones y rey contra 1 alfil y 1 peón y rey · blancas",
+     "fen": "8/4pK1k/8/3PPP2/8/b7/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 659
+    },
+    {
+     "nombre": "8. 3 peones y rey contra 1 alfil y 2 peones y rey · blancas",
+     "fen": "6bk/6p1/4p1PP/4P2K/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 556
+    }
+   ]
+  },
+  {
+   "nombre": "Caballos, alfiles y peones",
+   "descripcion": "Piezas menores con peones.",
+   "slug": "knights-bishops-and-pawns",
+   "finales": [
+    {
+     "nombre": "1. 1 caballo y 1 peón y rey contra 1 caballo y rey · blancas",
+     "fen": "k7/2K5/8/nPN5/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 1010
+    },
+    {
+     "nombre": "2. 1 caballo y 2 peones y rey contra 1 alfil y 2 peones y rey · blancas",
+     "fen": "8/2k2b2/4p1p1/2K1P1P1/2N5/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 703
+    },
+    {
+     "nombre": "3. 1 alfil y 2 peones y rey contra 1 caballo y 3 peones y rey · blancas",
+     "fen": "8/5k2/3K1Ppp/5pP1/B2n4/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 672
+    },
+    {
+     "nombre": "4. 1 caballo y 2 peones y rey contra 1 alfil y 3 peones y rey · blancas",
+     "fen": "6bk/3p4/3Np2K/4Pp2/5P2/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 703
+    },
+    {
+     "nombre": "5. 2 caballos y rey contra 1 peón y rey · blancas",
+     "fen": "8/8/8/8/3p4/1K1N4/8/1k4N1 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99994
+    },
+    {
+     "nombre": "6. 2 caballos y rey contra 1 peón y rey · blancas",
+     "fen": "8/8/8/8/8/6K1/3N1p2/5N1k w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99994
+    },
+    {
+     "nombre": "7. 2 caballos y rey contra 2 peones y rey · blancas",
+     "fen": "8/8/8/8/4p3/4N1K1/5p2/5N1k w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99994
+    }
+   ]
+  },
+  {
+   "nombre": "Dos menores contra uno",
+   "descripcion": "Dos piezas menores contra una.",
+   "slug": "two-minor-pieces-against-one",
+   "finales": [
+    {
+     "nombre": "1. 2 alfiles y rey contra 1 caballo y rey · blancas",
+     "fen": "8/5k2/5n2/5K2/8/5B2/8/4B3 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 220
+    },
+    {
+     "nombre": "2. 1 alfil y 1 caballo y rey contra 1 alfil y rey · blancas",
+     "fen": "7k/4b3/6K1/7N/8/8/8/2B5 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 222
+    },
+    {
+     "nombre": "3. 1 alfil y 1 caballo y rey contra 1 alfil y 1 peón y rey · blancas",
+     "fen": "8/8/8/8/3B4/2N5/1pK5/k1b5 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 204
+    },
+    {
+     "nombre": "4. 1 alfil y 1 caballo y rey contra 1 caballo y 2 peones y rey · blancas",
+     "fen": "1B6/8/1N6/8/8/kp6/p7/n2K4 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 237
+    },
+    {
+     "nombre": "5. 1 alfil y 1 caballo y rey contra 1 caballo y 3 peones y rey · blancas",
+     "fen": "8/8/8/6N1/4p1B1/6p1/7p/4K1kn w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99994
+    },
+    {
+     "nombre": "6. 1 alfil y 1 caballo y 1 peón y rey contra 1 alfil y 1 peón y rey · blancas",
+     "fen": "4b2k/4Np2/5P1K/8/8/8/3B4/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 280
+    },
+    {
+     "nombre": "7. 1 alfil y 1 caballo y rey contra 1 caballo y 3 peones y rey · blancas",
+     "fen": "4B3/8/6N1/8/5p2/6pk/7p/4K2n w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 2
+    },
+    {
+     "nombre": "8. 1 alfil y 3 peones y rey contra 2 caballos y 2 peones y rey · blancas",
+     "fen": "8/kn2K3/8/p1p5/P1P4n/8/1PB5/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 414
+    }
+   ]
+  },
+  {
+   "nombre": "Torre contra peones",
+   "descripcion": "La torre contra los peones.",
+   "slug": "rook-against-pawns",
+   "finales": [
+    {
+     "nombre": "1. 1 torre y rey contra 2 peones y rey · blancas",
+     "fen": "8/8/8/8/k1K5/2p5/1p5R/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 371
+    },
+    {
+     "nombre": "2. 1 torre y rey contra 2 peones y rey · blancas",
+     "fen": "8/8/5K2/7k/8/p7/1p6/1R6 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 0
+    },
+    {
+     "nombre": "3. 1 torre y rey contra 2 peones y rey · blancas",
+     "fen": "8/5R2/8/8/8/2kp4/3p1K2/8 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 0
+    },
+    {
+     "nombre": "4. 1 torre y rey contra 2 peones y rey · blancas",
+     "fen": "2R5/7k/5K2/8/p7/8/1p6/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 633
+    },
+    {
+     "nombre": "5. 1 torre y rey contra 3 peones y rey · blancas",
+     "fen": "8/1k6/7R/1Kp5/1p6/8/p7/8 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 0
+    },
+    {
+     "nombre": "6. 2 peones y rey contra 1 torre y 1 peón y rey · blancas",
+     "fen": "8/8/Kp2r3/8/PP6/8/6k1/8 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Torre contra menores",
+   "descripcion": "Torre contra piezas menores.",
+   "slug": "rook-against-minor-pieces",
+   "finales": [
+    {
+     "nombre": "1. 1 torre y 1 peón y rey contra 1 alfil y rey · blancas",
+     "fen": "7k/4R3/5K2/8/8/8/7P/1b6 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 380
+    },
+    {
+     "nombre": "2. 1 torre y rey contra 1 alfil y rey · blancas",
+     "fen": "5k2/6R1/5K2/8/8/5b2/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 586
+    },
+    {
+     "nombre": "3. 1 torre y 1 peón y rey contra 1 alfil y rey · blancas",
+     "fen": "7K/5k2/7P/3b4/8/8/1R6/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 641
+    },
+    {
+     "nombre": "4. 1 torre y rey contra 1 alfil y 1 peón y rey · blancas",
+     "fen": "8/8/8/8/8/4K1b1/3Rp3/4k3 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 611
+    },
+    {
+     "nombre": "5. 1 torre y rey contra 1 caballo y rey · blancas",
+     "fen": "5k2/7n/8/5K2/8/8/8/6R1 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 749
+    }
+   ]
+  },
+  {
+   "nombre": "Menores contra torre",
+   "descripcion": "Piezas menores contra la torre.",
+   "slug": "minor-pieces-against-rook",
+   "finales": [
+    {
+     "nombre": "1. 1 alfil y 1 caballo y 1 peón y rey contra 1 torre y rey · blancas",
+     "fen": "6k1/8/r2BK2P/6N1/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 190
+    },
+    {
+     "nombre": "2. 1 alfil y 1 caballo y 1 peón y rey contra 1 torre y rey · blancas",
+     "fen": "7k/r7/5NKB/8/8/8/7P/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 191
+    },
+    {
+     "nombre": "3. 1 alfil y 1 caballo y 1 peón y rey contra 1 torre y rey · blancas",
+     "fen": "7k/8/r4NKP/8/7B/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 731
+    },
+    {
+     "nombre": "4. 1 alfil y 1 caballo y 1 peón y rey contra 1 torre y rey · blancas",
+     "fen": "7k/8/7P/r1BK2N1/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 183
+    },
+    {
+     "nombre": "5. 2 alfiles y 1 peón y rey contra 1 torre y rey · blancas",
+     "fen": "6k1/1r6/7P/5B1K/3B4/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 399
+    }
+   ]
+  },
+  {
+   "nombre": "Dama contra peones",
+   "descripcion": "La dama contra los peones.",
+   "slug": "queen-against-pawns",
+   "finales": [
+    {
+     "nombre": "1. 1 dama y rey contra 1 peón y rey · blancas",
+     "fen": "8/7Q/6p1/5k2/8/8/8/K7 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 9165
+    },
+    {
+     "nombre": "2. 1 dama y rey contra 2 peones y rey · blancas",
+     "fen": "1K3Q2/8/8/8/8/8/1p3p2/k7 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 675
+    },
+    {
+     "nombre": "3. 1 dama y rey contra 2 peones y rey · blancas",
+     "fen": "3K1Q2/8/8/8/8/8/3p3p/3k4 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 594
+    },
+    {
+     "nombre": "4. 1 dama y rey contra 2 peones y rey · blancas",
+     "fen": "7Q/8/8/8/8/3k4/p6p/3K4 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 17
+    },
+    {
+     "nombre": "5. 1 dama y rey contra 2 peones y rey · blancas",
+     "fen": "8/8/8/8/8/4k3/3pp2Q/1K6 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 625
+    },
+    {
+     "nombre": "6. 1 dama y rey contra 3 peones y rey · blancas",
+     "fen": "8/8/8/1Q6/7p/7p/p6K/k7 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 605
+    },
+    {
+     "nombre": "7. 1 dama y rey contra 4 peones y rey · blancas",
+     "fen": "8/8/8/8/8/1Q3pp1/p5p1/k5K1 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 828
+    },
+    {
+     "nombre": "8. 1 dama y rey contra 4 peones y rey · blancas",
+     "fen": "8/8/8/8/2p5/Qp6/pK4p1/6k1 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 475
+    }
+   ]
+  },
+  {
+   "nombre": "Damas y peones",
+   "descripcion": "Damas con peones.",
+   "slug": "queens-and-pawns",
+   "finales": [
+    {
+     "nombre": "1. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "8/3KP1q1/8/8/8/4Q3/k7/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 858
+    },
+    {
+     "nombre": "2. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "1k6/3q4/3P4/3K4/5Q2/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 1099
+    },
+    {
+     "nombre": "3. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "K7/1P6/5Q2/1k6/8/8/8/7q w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 701
+    },
+    {
+     "nombre": "4. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "3Q4/8/8/8/8/3K4/1P6/q2k4 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 820
+    },
+    {
+     "nombre": "5. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "1q6/1P3Q2/4K3/8/1k6/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 650
+    },
+    {
+     "nombre": "6. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "4K3/5P2/6q1/8/8/5Q2/k7/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 658
+    },
+    {
+     "nombre": "7. 1 dama y 1 peón y rey contra 1 dama y rey · blancas",
+     "fen": "6K1/5PQ1/4q3/8/1k6/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 598
+    },
+    {
+     "nombre": "8. 1 dama y 1 peón y rey contra 1 dama y 1 peón y rey · blancas",
+     "fen": "7q/4K1k1/7p/6P1/8/8/8/7Q w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 1454
+    }
+   ]
+  },
+  {
+   "nombre": "Dama contra torre",
+   "descripcion": "Dama contra torre.",
+   "slug": "queen-against-rook",
+   "finales": [
+    {
+     "nombre": "1. 1 dama y rey contra 1 torre y rey · blancas",
+     "fen": "7k/6r1/5K2/8/8/8/8/4Q3 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99991
+    },
+    {
+     "nombre": "2. 1 torre y rey contra 1 dama y rey · blancas",
+     "fen": "K2k4/8/1q6/8/8/8/8/R7 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": -49
+    },
+    {
+     "nombre": "3. 1 dama y rey contra 1 torre y 1 peón y rey · blancas",
+     "fen": "4k3/8/4r3/2Q5/4p3/4K3/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 359
+    },
+    {
+     "nombre": "4. 1 dama y rey contra 1 torre y 1 peón y rey · blancas",
+     "fen": "k7/pr6/8/2KQ4/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 593
+    },
+    {
+     "nombre": "5. 1 dama y rey contra 1 torre y 1 peón y rey · blancas",
+     "fen": "8/3k4/3p4/4r3/3K1Q2/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 310
+    },
+    {
+     "nombre": "6. 1 dama y rey contra 1 torre y 2 peones y rey · blancas",
+     "fen": "8/4r3/5k2/5p2/4pQ2/4K3/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 291
+    },
+    {
+     "nombre": "7. 1 dama y rey contra 1 torre y 3 peones y rey · blancas",
+     "fen": "K7/3p1Q2/kp6/p7/1r6/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 1472
+    },
+    {
+     "nombre": "8. 1 dama y rey contra 1 torre y 3 peones y rey · blancas",
+     "fen": "8/8/8/5k2/5p1p/2Q1pr2/8/6K1 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 611
+    }
+   ]
+  },
+  {
+   "nombre": "Dama contra menores",
+   "descripcion": "Dama contra piezas menores.",
+   "slug": "queen-against-minor-pieces",
+   "finales": [
+    {
+     "nombre": "1. 1 dama y rey contra 1 alfil y 3 peones y rey · blancas",
+     "fen": "8/5Q2/8/8/8/6kp/p5p1/1b4K1 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 285
+    },
+    {
+     "nombre": "2. 1 dama y rey contra 2 caballos y rey · blancas",
+     "fen": "K7/8/2n3k1/n7/8/Q7/8/8 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 226
+    },
+    {
+     "nombre": "3. 1 dama y rey contra 1 torre y 1 alfil y rey · blancas",
+     "fen": "4k3/3r1b2/2Q2K2/8/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 932
+    },
+    {
+     "nombre": "4. 1 dama y 1 peón y rey contra 1 torre y 1 alfil y rey · blancas",
+     "fen": "k1b5/7r/1PK5/1Q6/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 99989
+    },
+    {
+     "nombre": "5. 1 dama y rey contra 1 torre y 1 caballo y rey · blancas",
+     "fen": "8/8/4Q3/8/8/4K1k1/8/6nr w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 685
+    },
+    {
+     "nombre": "6. 1 torre y 1 caballo y 1 peón y rey contra 1 dama y 1 peón y rey · blancas",
+     "fen": "1q5k/5Rp1/6KP/4N3/8/8/8/8 w - - 0 1",
+     "meta": "d",
+     "idea": "Juegan blancas y son tablas.",
+     "cp": 19
+    },
+    {
+     "nombre": "7. 1 dama y 1 peón y rey contra 2 torres y rey · blancas",
+     "fen": "1k2r3/4r1Q1/1KP5/8/8/8/8/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 629
+    },
+    {
+     "nombre": "8. 1 torre y 2 caballos y rey contra 1 dama y rey · blancas",
+     "fen": "4q3/8/8/8/3N1N2/3K2R1/7k/8 w - - 0 1",
+     "meta": "w",
+     "idea": "Juegan blancas y ganan.",
+     "cp": 696
+    }
+   ]
+  }
+ ]
+}

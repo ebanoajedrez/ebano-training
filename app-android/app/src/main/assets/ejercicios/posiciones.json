@@ -1,0 +1,64 @@
+{
+ "finales": [
+  {
+   "nombre": "Rey y peón contra rey",
+   "fen": "8/8/8/4k3/8/4K3/4P3/8 w - - 0 1",
+   "idea": "El rey delante del peón y la oposición: la base de todos los finales. Ganan blancas.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "La oposición",
+   "fen": "8/8/4k3/8/4K3/8/4P3/8 w - - 0 1",
+   "idea": "Hay que llegar a e5, d5 o f5 con el rey. Ganan blancas.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Torre y peón contra torre",
+   "fen": "8/8/8/8/3k4/8/3PK3/3R4 w - - 0 1",
+   "idea": "El final más frecuente de la práctica: construir el puente con la torre.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Torre contra peón pasado",
+   "fen": "8/2r5/8/8/1k6/8/1P6/K7 w - - 0 1",
+   "idea": "La torre da tablas si llega a tiempo: jaques desde detrás o desde el lado.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Dama contra peón en séptima",
+   "fen": "8/8/8/8/8/5k2/6p1/4K2Q w - - 0 1",
+   "idea": "Cuidado con el ahogado: primero se acerca el rey, luego se remata con la dama.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Alfiles del mismo color",
+   "fen": "8/8/4k3/8/2b5/8/4P3/3BK3 w - - 0 1",
+   "idea": "Con alfiles del mismo color y un peón de más no se gana si el rey defensor llega: tablas.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Dos peones contra uno",
+   "fen": "8/8/8/4k3/8/2P1P3/8/4K3 w - - 0 1",
+   "idea": "El peón de más no gana solo: hay que crear un peón pasado.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Torre contra dos peones",
+   "fen": "8/8/4k3/8/8/8/1p1p4/2R4K w - - 0 1",
+   "idea": "La torre corta el paso a los peones desde detrás.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Dama contra torre",
+   "fen": "8/8/4k3/8/8/2q5/8/1K5R w - - 0 1",
+   "idea": "La dama gana casi siempre: acercar el rey y evitar los jaques eternos.",
+   "blancas_juegan": true
+  },
+  {
+   "nombre": "Torre contra alfil",
+   "fen": "8/8/4k3/8/8/2b5/8/1KR5 w - - 0 1",
+   "idea": "Con torre contra alfil hay mate: cortar el rey en el borde.",
+   "blancas_juegan": true
+  }
+ ]
+}

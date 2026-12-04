@@ -1,0 +1,359 @@
+package es.ebano.training
+
+import android.app.Activity
+import android.app.AlertDialog
+import android.content.Intent
+import android.os.Bundle
+import android.widget.Button
+import android.widget.TextView
+import android.widget.Toast
+import com.github.bhlangonijr.chesslib.Side
+import com.github.bhlangonijr.chesslib.Square
+import java.io.File
+import java.util.concurrent.Executors
+
+/** Jugar contra Maia: el humano mueve en el tablero y Maia responde en segundo plano. */
+class JugarActivity : Activity() {
+
+    private lateinit var tablero: BoardView
+    private lateinit var estado: TextView
+    private lateinit var detalle: TextView
+    private lateinit var jugadasVista: TextView
+
+    private var fenInicial = FEN_INICIAL
+    private var partida = Partida()
+    private var titulo: String? = null
+    private var ladoHumano = Side.WHITE   // en los finales, el alumno juega el lado que empieza
+    private var yaOfrecido = false
+    private var motor: MotorMaia? = null
+    private var sf: MotorStockfish? = null
+    private var oponente = "maia"          // "maia" o "stockfish": se cambia con un botón
+    private var modelo: File? = null
+    private var elo = 1500
+    private var pensando = false
+    private var retardoMs = 1500L     // pausa "humana" antes de mover
+    private val io = Executors.newSingleThreadExecutor()
+    private val store by lazy { GameStore(this) }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_jugar)
+        Sonidos.preparar(this)
+
+        tablero = findViewById(R.id.tablero)
+        estado = findViewById(R.id.estado)
+        detalle = findViewById(R.id.detalle)
+        jugadasVista = findViewById(R.id.jugadas)
+
+        tablero.sesion = partida
+        tablero.alPedirJugada = { desde, hasta -> jugadaHumana(desde, hasta) }
+
+        findViewById<Button>(R.id.btnNueva).setOnClickListener { nuevaPartida() }
+        findViewById<Button>(R.id.btnNivel).setOnClickListener { elegirNivel() }
+        detalle.setOnClickListener { elegirRetardo() }
+        findViewById<Button>(R.id.btnDeshacer).setOnClickListener { deshacer() }
+        findViewById<Button>(R.id.btnCompartir).setOnClickListener { compartir() }
+        findViewById<Button>(R.id.btnAnalizarMaia).setOnClickListener { analizar() }
+        findViewById<Button>(R.id.btnOponente).setOnClickListener { elegirOponente() }
+
+        fenInicial = intent.getStringExtra("fen") ?: FEN_INICIAL
+        titulo = intent.getStringExtra("titulo")
+        partida = Partida(fenInicial)
+        tablero.sesion = partida
+        ladoHumano = partida.turno
+        tablero.girado = ladoHumano == Side.BLACK
+
+        oponente = intent.getStringExtra("oponente") ?: "maia"
+        findViewById<Button>(R.id.btnOponente).text = nombreOponente()
+
+        val ruta = intent.getStringExtra("modelo")
+        val modelos = Modelos.disponibles(this)
+        modelo = modelos.firstOrNull { it.absolutePath == ruta }
+            ?: modelos.minByOrNull { it.length() }
+        elo = intent.getIntExtra("elo", 1500)
+        retardoMs = getSharedPreferences("ajustes", MODE_PRIVATE).getLong("retardo_maia", 1500L)
+
+        if (oponente == "maia" && modelo == null) {
+            aviso("No hay ningún modelo de Maia instalado: se juega con Stockfish")
+            oponente = "stockfish"
+            findViewById<Button>(R.id.btnOponente).text = nombreOponente()
+        }
+        cargarMotor()
+        refrescar()
+    }
+
+    private fun cargarMotor() {
+        detalle.text = "cargando…"
+        if (oponente == "stockfish") {
+            io.execute {
+                try {
+                    val ruta = MotorStockfish.rutaEnAndroid(applicationInfo.nativeLibraryDir)
+                        ?: throw IllegalStateException("Este APK no trae Stockfish")
+                    val m = MotorStockfish(ruta, profundidadDe(elo), Modelos.red(this)?.absolutePath)
+                    runOnUiThread {
+                        sf = m
+                        refrescar()
+                    }
+                } catch (e: Exception) {
+                    runOnUiThread {
+                        aviso("Stockfish no arranca (${e.message}): se juega con Maia")
+                        if (modelo != null) {
+                            oponente = "maia"
+                            findViewById<Button>(R.id.btnOponente).text = nombreOponente()
+                            cargarMotor()
+                        } else {
+                            finish()
+                        }
+                    }
+                }
+            }
+            return
+        }
+        val f = modelo ?: return
+        io.execute {
+            try {
+                val m = MotorMaia(f, elo)
+                runOnUiThread {
+                    motor = m
+                    refrescar()
+                }
+            } catch (e: Exception) {
+                runOnUiThread {
+                    aviso("No se pudo cargar el modelo: ${e.message}")
+                    finish()
+                }
+            }
+        }
+    }
+
+    /** Fuerza del motor según el nivel: a menos Elo, menos profundidad. */
+    private fun profundidadDe(elo: Int): Int = when {
+        elo <= 600 -> 1
+        elo <= 900 -> 2
+        elo <= 1200 -> 3
+        elo <= 1500 -> 5
+        elo <= 1800 -> 7
+        elo <= 2100 -> 9
+        else -> 14
+    }
+
+    private fun nombreOponente(): String =
+        if (oponente == "stockfish") "Stockfish" else "Maia"
+
+    /** Cambiar de rival a mitad de partida (Maia ⇄ Stockfish). */
+    private fun elegirOponente() {
+        val opciones = arrayOf("Maia (ritmo humano)", "Stockfish (juego exacto)")
+        val actual = if (oponente == "stockfish") 1 else 0
+        AlertDialog.Builder(this)
+            .setTitle(R.string.oponente)
+            .setSingleChoiceItems(opciones, actual) { dialogo, i ->
+                dialogo.dismiss()
+                if ((i == 1) == (oponente == "stockfish")) return@setSingleChoiceItems
+                oponente = if (i == 1) "stockfish" else "maia"
+                if (oponente == "maia" && modelo == null) {
+                    oponente = "stockfish"
+                    aviso("No hay modelo de Maia instalado")
+                    return@setSingleChoiceItems
+                }
+                findViewById<Button>(R.id.btnOponente).text = nombreOponente()
+                try { sf?.close() } catch (e: Exception) { }
+                sf = null
+                try { motor?.close() } catch (e: Exception) { }
+                motor = null
+                cargarMotor()
+                refrescar()
+            }
+            .show()
+    }
+
+    private fun jugadaHumana(desde: Square, hasta: Square) {
+        if (pensando) return
+        if (partida.turno != ladoHumano) return
+        val nodo = partida.jugarDesdeHasta(desde, hasta) ?: return
+        Sonidos.jugada(partida.board, nodo.san, nodo.jugada)
+        refrescar()
+        responder()
+    }
+
+    private fun responder() {
+        if (partida.acabada) return
+        val esSF = oponente == "stockfish"
+        val m = motor
+        val exacto = sf
+        if (esSF && exacto == null) return
+        if (!esSF && m == null) return
+        pensando = true
+        estado.text = if (esSF) "Stockfish piensa…" else "Maia piensa…"
+        val inicio = System.currentTimeMillis()
+        // Maia espera como un humano; Stockfish, solo un instante
+        val espera = if (esSF) 250L else if (retardoMs <= 0) 0L else retardoMs + (Math.random() * 700).toLong()
+        val fen = partida.board.fen
+        io.execute {
+            val movida = try {
+                if (esSF) {
+                    exacto!!.evaluar(fen).mejor?.let { uci ->
+                        partida.board.legalMoves().firstOrNull { it.toString() == uci }
+                    }
+                } else {
+                    m!!.elegir(partida.board)?.jugada
+                }
+            } catch (e: Exception) {
+                null
+            }
+            // la espera es lo que tarda un humano en decidir: no menos de lo calculado
+            val transcurrido = System.currentTimeMillis() - inicio
+            val falta = espera - transcurrido
+            if (falta > 0) Thread.sleep(falta)
+            runOnUiThread {
+                pensando = false
+                if (movida != null) {
+                    // el SAN hay que calcularlo ANTES de mover, o el sonido sale mal
+                    val san = sanDe(partida.board, movida)
+                    partida.jugar(movida)
+                    Sonidos.jugada(partida.board, san)
+                    detalle.text = if (esSF) "Stockfish · prof. ${profundidadDe(elo)}"
+                    else "Maia $elo · ${m?.milisegundosPorJugada} ms"
+                } else {
+                    aviso("El rival no ha encontrado jugada")
+                }
+                refrescar()
+            }
+        }
+    }
+
+    /** SAN de una jugada en la posición actual, para el sonido. */
+    private fun sanDe(board: com.github.bhlangonijr.chesslib.Board, movida: com.github.bhlangonijr.chesslib.move.Move): String =
+        try {
+            com.github.bhlangonijr.chesslib.move.MoveList(board.fen).apply { add(movida) }
+                .toSanArray().lastOrNull() ?: ""
+        } catch (e: Exception) {
+            ""
+        }
+
+    private fun nuevaPartida() {
+        if (partida.profundidad > 0) guardar()
+        partida = Partida(fenInicial)
+        tablero.sesion = partida
+        pensando = false
+        yaOfrecido = false
+        ladoHumano = partida.turno
+        tablero.girado = ladoHumano == Side.BLACK
+        refrescar()
+    }
+
+    private fun deshacer() {
+        if (pensando) return
+        partida.atras()
+        if (partida.profundidad > 0 && partida.turno != ladoHumano) partida.atras()
+        refrescar()
+    }
+
+    /** Pausa antes de que Maia mueva: la diferencia entre un motor y un rival. */
+    private fun elegirRetardo() {
+        val opciones = arrayOf("Sin pausa (instantáneo)", "1 segundo", "2 segundos", "3 segundos")
+        val valores = longArrayOf(0, 1000, 2000, 3000)
+        val actual = valores.indexOfFirst { it == retardoMs }.coerceAtLeast(0)
+        AlertDialog.Builder(this)
+            .setTitle(R.string.pausa_maia)
+            .setSingleChoiceItems(opciones, actual) { dialogo, i ->
+                retardoMs = valores[i]
+                guardarRetardo()
+                dialogo.dismiss()
+                refrescar()
+            }
+            .show()
+    }
+
+    private fun guardarRetardo() {
+        getSharedPreferences("ajustes", MODE_PRIVATE).edit().putLong("retardo_maia", retardoMs).apply()
+    }
+
+    private fun elegirNivel() {
+        val niveles = arrayOf("600", "900", "1200", "1500", "1800", "2100", "2400")
+        AlertDialog.Builder(this)
+            .setTitle(R.string.nivel)
+            .setItems(niveles) { _, i ->
+                elo = niveles[i].toInt()
+                motor?.elo = elo
+                sf?.profundidad = profundidadDe(elo)
+                refrescar()
+            }
+            .show()
+    }
+
+    private fun refrescar() {
+        tablero.invalidate()
+        // al terminar, se ofrece el análisis (con el tablero y la barra)
+        if (partida.acabada && partida.profundidad > 0 && !yaOfrecido) {
+            yaOfrecido = true
+            AlertDialog.Builder(this)
+                .setTitle("${getString(R.string.partida_terminada)} · ${partida.estadoTexto()}")
+                .setMessage(R.string.ver_analisis)
+                .setPositiveButton(R.string.analizar) { _, _ -> analizar() }
+                .setNegativeButton("Ahora no", null)
+                .show()
+        }
+        estado.text = when {
+            partida.acabada -> partida.estadoTexto()
+            pensando -> if (oponente == "stockfish") "Stockfish piensa…" else "Maia piensa…"
+            else -> partida.estadoTexto()
+        }
+        if (!pensando) {
+            detalle.text = if (oponente == "stockfish") {
+                if (sf != null) "Stockfish · prof. ${profundidadDe(elo)}" else "cargando…"
+            } else {
+                "Maia $elo" + motor?.let { " · ${it.milisegundosPorJugada} ms" }.orEmpty()
+            }
+        }
+        jugadasVista.text = if (partida.lineaPrincipal.isEmpty()) {
+            getString(R.string.sin_jugadas)
+        } else {
+            ListaJugadas.construir(partida)
+        }
+        jugadasVista.movementMethod = android.text.method.ScrollingMovementMethod.getInstance()
+        title = titulo ?: "${nombreOponente()} $elo"
+    }
+
+    private fun guardar() {
+        val cab = linkedMapOf(
+            "White" to Perfil.nombreOAlumno(this), "Black" to "${nombreOponente()} $elo", "Event" to "Entrenamiento"
+        )
+        val pgn = Pgn.construir(partida, cab)
+        store.guardar(store.nombreNuevo(Perfil.nombreOAlumno(this), "${nombreOponente()} $elo"), pgn)
+    }
+
+    private fun analizar() {
+        if (partida.lineaPrincipal.isEmpty()) {
+            aviso("Todavía no hay jugadas")
+            return
+        }
+        val cab = linkedMapOf("White" to Perfil.nombreOAlumno(this), "Black" to "${nombreOponente()} $elo", "Event" to "Entrenamiento")
+        val i = Intent(this, AnalisisActivity::class.java)
+        i.putExtra("pgn", Pgn.construir(partida, cab))
+        startActivity(i)
+    }
+
+    private fun compartir() {
+        if (partida.lineaPrincipal.isEmpty()) return
+        val cab = linkedMapOf("White" to Perfil.nombreOAlumno(this), "Black" to "${nombreOponente()} $elo", "Event" to "Entrenamiento")
+        val i = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, Pgn.construir(partida, cab))
+        }
+        startActivity(Intent.createChooser(i, "Compartir PGN con…"))
+    }
+
+    private fun aviso(texto: String) = Toast.makeText(this, texto, Toast.LENGTH_SHORT).show()
+
+    override fun onPause() {
+        super.onPause()
+        if (partida.lineaPrincipal.isNotEmpty()) guardar()
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        try { motor?.close() } catch (e: Exception) { }
+        try { sf?.close() } catch (e: Exception) { }
+        io.shutdown()
+    }
+}

@@ -1,0 +1,296 @@
+{
+ "temas": [
+  {
+   "tema": "endgame",
+   "cuantos": 100315
+  },
+  {
+   "tema": "short",
+   "cuantos": 88816
+  },
+  {
+   "tema": "middlegame",
+   "cuantos": 79119
+  },
+  {
+   "tema": "crushing",
+   "cuantos": 70680
+  },
+  {
+   "tema": "mate",
+   "cuantos": 68448
+  },
+  {
+   "tema": "long",
+   "cuantos": 52288
+  },
+  {
+   "tema": "advantage",
+   "cuantos": 38437
+  },
+  {
+   "tema": "mateIn2",
+   "cuantos": 29414
+  },
+  {
+   "tema": "master",
+   "cuantos": 25972
+  },
+  {
+   "tema": "oneMove",
+   "cuantos": 20077
+  },
+  {
+   "tema": "mateIn1",
+   "cuantos": 20035
+  },
+  {
+   "tema": "kingsideAttack",
+   "cuantos": 18900
+  },
+  {
+   "tema": "sacrifice",
+   "cuantos": 18061
+  },
+  {
+   "tema": "veryLong",
+   "cuantos": 16544
+  },
+  {
+   "tema": "mateIn3",
+   "cuantos": 13710
+  },
+  {
+   "tema": "defensiveMove",
+   "cuantos": 10717
+  },
+  {
+   "tema": "attraction",
+   "cuantos": 10690
+  },
+  {
+   "tema": "rookEndgame",
+   "cuantos": 10344
+  },
+  {
+   "tema": "advancedPawn",
+   "cuantos": 10298
+  },
+  {
+   "tema": "pawnEndgame",
+   "cuantos": 10247
+  },
+  {
+   "tema": "exposedKing",
+   "cuantos": 9233
+  },
+  {
+   "tema": "opening",
+   "cuantos": 8566
+  },
+  {
+   "tema": "queensideAttack",
+   "cuantos": 7091
+  },
+  {
+   "tema": "discoveredCheck",
+   "cuantos": 6831
+  },
+  {
+   "tema": "fork",
+   "cuantos": 6185
+  },
+  {
+   "tema": "deflection",
+   "cuantos": 6034
+  },
+  {
+   "tema": "discoveredAttack",
+   "cuantos": 5962
+  },
+  {
+   "tema": "bishopEndgame",
+   "cuantos": 5644
+  },
+  {
+   "tema": "queenEndgame",
+   "cuantos": 5637
+  },
+  {
+   "tema": "pin",
+   "cuantos": 5636
+  },
+  {
+   "tema": "intermezzo",
+   "cuantos": 5429
+  },
+  {
+   "tema": "doubleCheck",
+   "cuantos": 5411
+  },
+  {
+   "tema": "quietMove",
+   "cuantos": 5395
+  },
+  {
+   "tema": "hangingPiece",
+   "cuantos": 5274
+  },
+  {
+   "tema": "knightEndgame",
+   "cuantos": 4863
+  },
+  {
+   "tema": "clearance",
+   "cuantos": 4856
+  },
+  {
+   "tema": "zugzwang",
+   "cuantos": 4591
+  },
+  {
+   "tema": "promotion",
+   "cuantos": 4572
+  },
+  {
+   "tema": "trappedPiece",
+   "cuantos": 4486
+  },
+  {
+   "tema": "mateIn4",
+   "cuantos": 4438
+  },
+  {
+   "tema": "xRayAttack",
+   "cuantos": 4407
+  },
+  {
+   "tema": "capturingDefender",
+   "cuantos": 4385
+  },
+  {
+   "tema": "skewer",
+   "cuantos": 4307
+  },
+  {
+   "tema": "pillsburysMate",
+   "cuantos": 4174
+  },
+  {
+   "tema": "operaMate",
+   "cuantos": 4159
+  },
+  {
+   "tema": "interference",
+   "cuantos": 3922
+  },
+  {
+   "tema": "backRankMate",
+   "cuantos": 3531
+  },
+  {
+   "tema": "hookMate",
+   "cuantos": 3369
+  },
+  {
+   "tema": "triangleMate",
+   "cuantos": 3279
+  },
+  {
+   "tema": "anastasiaMate",
+   "cuantos": 3176
+  },
+  {
+   "tema": "smotheredMate",
+   "cuantos": 3160
+  },
+  {
+   "tema": "morphysMate",
+   "cuantos": 3082
+  },
+  {
+   "tema": "queenRookEndgame",
+   "cuantos": 2997
+  },
+  {
+   "tema": "arabianMate",
+   "cuantos": 2985
+  },
+  {
+   "tema": "killBoxMate",
+   "cuantos": 2788
+  },
+  {
+   "tema": "dovetailMate",
+   "cuantos": 2466
+  },
+  {
+   "tema": "masterVsMaster",
+   "cuantos": 2445
+  },
+  {
+   "tema": "bodenMate",
+   "cuantos": 2066
+  },
+  {
+   "tema": "attackingF2F7",
+   "cuantos": 1985
+  },
+  {
+   "tema": "doubleBishopMate",
+   "cuantos": 1698
+  },
+  {
+   "tema": "enPassant",
+   "cuantos": 1541
+  },
+  {
+   "tema": "vukovicMate",
+   "cuantos": 1430
+  },
+  {
+   "tema": "collinearMove",
+   "cuantos": 984
+  },
+  {
+   "tema": "epauletteMate",
+   "cuantos": 966
+  },
+  {
+   "tema": "mateIn5",
+   "cuantos": 851
+  },
+  {
+   "tema": "castling",
+   "cuantos": 389
+  },
+  {
+   "tema": "cornerMate",
+   "cuantos": 233
+  },
+  {
+   "tema": "swallowstailMate",
+   "cuantos": 169
+  },
+  {
+   "tema": "blindSwineMate",
+   "cuantos": 159
+  },
+  {
+   "tema": "equality",
+   "cuantos": 158
+  },
+  {
+   "tema": "superGM",
+   "cuantos": 132
+  },
+  {
+   "tema": "balestraMate",
+   "cuantos": 49
+  },
+  {
+   "tema": "underPromotion",
+   "cuantos": 39
+  }
+ ]
+}

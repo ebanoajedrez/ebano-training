@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/estado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/acento"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <es.ebano.training.BoardView
+        android:id="@+id/tablero"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/pRey"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_white_king" />
+        <ImageButton
+            android:id="@+id/pDama"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_white_queen" />
+        <ImageButton
+            android:id="@+id/pTorre"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_white_rook" />
+        <ImageButton
+            android:id="@+id/pAlfil"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_white_bishop" />
+        <ImageButton
+            android:id="@+id/pCaballo"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_white_knight" />
+        <ImageButton
+            android:id="@+id/pPeon"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_white_pawn" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/pReyN"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_black_king" />
+        <ImageButton
+            android:id="@+id/pDamaN"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_black_queen" />
+        <ImageButton
+            android:id="@+id/pTorreN"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_black_rook" />
+        <ImageButton
+            android:id="@+id/pAlfilN"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_black_bishop" />
+        <ImageButton
+            android:id="@+id/pCaballoN"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_black_knight" />
+        <ImageButton
+            android:id="@+id/pPeonN"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@color/superficie"
+            android:contentDescription="@string/paleta"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/piece_black_pawn" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/fen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/texto_suave"
+        android:textIsSelectable="true"
+        android:textSize="10sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnBorrar"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/borrar_pieza"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnVaciar"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="@string/vaciar"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnPegarFen"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1.2"
+            android:text="@string/pegar_fen"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTurno"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1.3"
+            android:text="@string/mueven_blancas"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnJugar"
+        style="@style/BotonPrincipal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/jugar_contra_maia"
+        android:textSize="14sp" />
+</LinearLayout>

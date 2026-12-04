@@ -1,0 +1,41 @@
+# Lo que no se sube al repositorio
+
+# Android / Gradle
+app-android/.gradle/
+app-android/build/
+app-android/app/build/
+app-android/local.properties
+app-android/.idea/
+*.iml
+.kotlin/
+
+# Código y binarios del motor (se descargan o se compilan aparte)
+app-android/nativo/
+
+# Modelos: pesan cientos de MB y la app los descarga sola
+modelos/
+*.onnx
+*.nnue
+
+# Biblioteca de ejercicios (122 MB de base + 50 MB de CSV)
+biblioteca/*.db
+biblioteca/*.csv
+biblioteca/*.part
+biblioteca/*.zst
+
+# APK y paquetes: van a Releases, no al repositorio
+apk/
+*.apk
+*.aab
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Basura del sistema
+.DS_Store
+*.swp
+*~
