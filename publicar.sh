@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-REPO="ebanoajedrez/ebonotraining"
+REPO="ebanoajedrez/ebano-training"
 
 git branch -M main
 
@@ -18,7 +18,7 @@ El repositorio todavía NO existe en GitHub (respuesta $codigo).
 Hay que crearlo primero, vacío, desde el navegador:
 
   1. Abre  https://github.com/new
-  2. Repository name:  ebonotraining
+  2. Repository name:  ebano-training
   3. Public
   4. NO marques "Add a README file", ni .gitignore, ni licencia
   5. Create repository

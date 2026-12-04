@@ -6,7 +6,7 @@ Esta guía es interna del proyecto: no hace falta que quien visite el repositori
 
 - Cuenta en GitHub (gratis): <https://github.com/signup>.
 - El repositorio **público**, sin README inicial (si lo crea GitHub, luego choca al subir el nuestro).
-- Nombre recomendado: **`ebonotraining`** (minúsculas, sin espacios ni acentos).
+- Nombre: **`ebano-training`** (minúsculas, con guion: GitHub no admite espacios).
 
 ## Lo más rápido: subirlo desde aquí
 
@@ -18,7 +18,7 @@ contraseña):
 2. En el ordenador, dentro de la carpeta del proyecto:
 
 ```bash
-git remote add origin https://github.com/TU-USUARIO/ebonotraining.git
+git remote add origin https://github.com/TU-USUARIO/ebano-training.git
 git push -u origin main
 ```
 
@@ -26,7 +26,7 @@ Cuando pida contraseña, se pega **el token**, no la contraseña de GitHub.
 
 ## Subirlo sin usar la terminal (arrastrando archivos)
 
-1. **New repository** → nombre `ebonotraining` → *Public* → **Create repository** sin marcar «Add a
+1. **New repository** → nombre `ebano-training` → *Public* → **Create repository** sin marcar «Add a
    README».
 2. **Add file → Upload files**.
 3. Arrastra **el contenido** de la carpeta (no la carpeta en sí): `README.md`, `LICENSE`,
