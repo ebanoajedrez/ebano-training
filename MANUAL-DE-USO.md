@@ -81,11 +81,14 @@ La tarjeta de la portada (justo debajo del título) enseña tu **EBANELO** y los
 tocarla se abre *Tu progreso*, con el máximo, las estrellas, la racha, el tiempo de hoy y los últimos
 días.
 
-- **EBANELO** empieza en 800. Ejercicio resuelto **+8** (**+4** con pista, **+2** si es mate en 1 o 2);
-  fallado **−3**. Partida ganada **+15 y el nivel del rival**; tablas **+5**; perdida **−5 y poco más**.
-  Final jugado, **una vez y media** lo de una partida. Análisis terminado **+5**. Nunca baja de cero.
+- **EBANELO** empieza en 800 y nunca baja de cero.
+- **Ejercicios**: **+2** cada uno (**+1** si usas la pista) y **−2** al fallar. Ejercicios y análisis
+  juntos no pasan de **25 puntos al día**.
+- **Partidas**: ganar **+4**, o **+5** si el rival es de 1800 para arriba; tablas +2; perder −2. Los
+  finales valen una vez y media. Partidas y finales juntos no pasan de **50 puntos al día**.
+- **Análisis**: +3.
 - **Peones del día** (3 como mucho): jugar una partida, resolver 5 ejercicios y analizar una partida.
-- **Caballo del día**: los tres peones. **Estrella**: tres días seguidos con caballo.
+- **Caballo del día**: los tres peones (+5). **Estrella**: tres días seguidos con caballo (+25).
 - **Una hora y basta**: al llegar a 60 minutos con la app abierta sale una pantalla que invita a
   parar, con **Descansar** (cierra) o **cinco minutos más** (dos veces como mucho). El contador se
   reinicia cada día.

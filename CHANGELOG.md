@@ -3,6 +3,18 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.31.0 — 5 de diciembre de 2026 · Puntos más contenidos y con tope diario
+
+Los números de la 0.30.0 eran demasiado generosos: en media hora se subía un curso entero. Ahora:
+
+- **Ejercicios**: 2 puntos cada uno (**1** si se usa la pista), y fallar resta 2. Tope de
+  **25 puntos al día** entre ejercicios y análisis.
+- **Partidas**: ganar suma **4**, o **5** si el rival es de 1800 para arriba; tablas 2 y derrota −2.
+  Tope de **50 puntos al día** entre partidas y finales.
+- **Análisis**: 3 puntos (dentro del tope de ejercicios).
+- **Caballo del día +5** y **estrella +25**, en proporción a la nueva escala.
+- La pantalla de progreso enseña cuánto llevas hoy de cada tope.
+
 ## 0.30.0 — 5 de diciembre de 2026 · **Gamificación: EBANELO, peones y estrellas**
 
 La versión más grande hasta ahora: la app deja de ser un entrenador y pasa a tener progreso propio.

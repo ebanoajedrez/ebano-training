@@ -48,6 +48,11 @@ class ProgresoActivity : Activity() {
         findViewById<TextView>(R.id.hoyDetalle).text = buildString {
             append("hoy: ${hoy.ejercicios} ejercicios (${hoy.aciertos} bien) y ${hoy.partidas} partidas")
             append("\n")
+            append("puntos de hoy: ${Progreso.puntosEjerciciosHoy(this@ProgresoActivity)} de " +
+                "${Progreso.MAX_EJERCICIOS_DIA} en ejercicios y " +
+                "${Progreso.puntosPartidasHoy(this@ProgresoActivity)} de " +
+                "${Progreso.MAX_PARTIDAS_DIA} en partidas")
+            append("\n")
             append("tiempo con la app: ${hoy.minutos} de ${Progreso.MINUTOS_LIMITE} minutos")
         }
 
