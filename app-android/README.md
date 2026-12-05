@@ -74,6 +74,17 @@ Medido en el emulador Android 14 (x86_64 con gráficos por software): **34 ms po
 - El **número exacto** de la evaluación (+5.3, −4.5, Mate) va encima de la barra.
 - El botón **Informe** abre el informe completo (el de siempre) para leerlo, guardarlo o compartirlo.
 
+## Solo biblioteca, sin límite de tanda (0.27.0)
+
+- Fuera los paquetes de ejercicios que venían dentro del APK: **todos los ejercicios salen de la
+  biblioteca** (387.000). Si aún no está descargada, la pantalla de Ejercicios ofrece el botón para
+  descargarla.
+- Al llegar al final de una tanda de 40 **se piden más** automáticamente y no se repiten los vistos
+  (comprobado en el emulador: «43 de 79» tras pasar de la primera tanda).
+- Verificado en una instalación limpia: se descargan los **tres archivos** (Maia 92 MB, red de
+  Stockfish 98 MB, biblioteca 129 MB), la app dice «Todo listo» y después Maia carga y los ejercicios
+  salen de la base.
+
 ## Arreglo de los ejercicios (0.26.1)
 
 - La posición del ejercicio se montaba mal cuando la biblioteca venía del **CSV**: el FEN del CSV es

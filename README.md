@@ -27,8 +27,9 @@ herramientas; los fallos de criterio son míos.**
    cada bando, errores por fase, momentos clave y comentarios con hechos medidos (material, piezas
    colgadas, jaques, enroques). Una partida de 38 jugadas se analiza en unos 30 s.
 3. **387.000 ejercicios** de la base pública de Lichess (CC0), ordenados por tipo: Mate en 1, 2, 3, 4
-   y 5, patrones de mate, táctica y finales. Con pista en dos toques, flecha de la jugada buena, barra
-   de evaluación y la posibilidad de mover tú y analizar tu variante.
+   y 5, patrones de mate, táctica y finales. Las tandas no se acaban: cuando llegas al final de una se
+   cargan más, sin repetir. Con pista en dos toques, flecha de la jugada buena, barra de evaluación y
+   la posibilidad de mover tú y analizar tu variante.
 4. **Finales de verdad**: 87 posiciones de listudy.org, verificadas una a una con Stockfish, para
    jugarlas contra el motor (o contra Maia, cambiando de oponente en la partida).
 5. **Registrar partidas**: importar PGN o escribirlas en el tablero, con variantes, y analizarlas
@@ -73,7 +74,7 @@ El permiso de internet es solo para eso.
 
 ## Estado y limitaciones
 
-Versión **0.26.1**, en uso en el club. Lo que todavía no hace bien está contado sin adornos en
+Versión **0.27.0**, en uso en el club. Lo que todavía no hace bien está contado sin adornos en
 [LIMITACIONES.md](LIMITACIONES.md): las variantes de los estudios no se recorren, el análisis tarda lo
 que tarda en un móvil modesto, el informe no explica conceptos estratégicos (solo hechos medidos) y la
 primera descarga depende de que Drive y Hugging Face estén disponibles.

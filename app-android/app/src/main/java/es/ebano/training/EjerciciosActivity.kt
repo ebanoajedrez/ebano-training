@@ -68,15 +68,10 @@ class EjerciciosActivity : Activity() {
                 finales.forEach { fila(Biblioteca.nombre(it.first), "${it.second} posiciones", it.first) }
             }
         } else {
-            cuenta.text = "Los paquetes que vienen dentro de la app. " +
-                "Con la biblioteca importada salen todos los tipos."
-            seccion("MATES")
-            paquete("mate1", "Mate en 1")
-            paquete("mate2", "Mate en 2")
-            paquete("mate3", "Mate en 3")
-            seccion("TÁCTICA")
-            paquete("patrones", "Patrones de mate")
-            paquete("tactica", "Táctica")
+            cuenta.text = "Faltan los ejercicios: hay que descargarlos (una sola vez)."
+            filaAccion("Descargar los ejercicios", "Maia, motor y 387.000 posiciones") {
+                startActivity(Intent(this, PreparacionActivity::class.java))
+            }
         }
 
         seccion("FINALES DE VERDAD")
@@ -101,14 +96,6 @@ class EjerciciosActivity : Activity() {
 
     private fun fila(titulo: String, pie: String, tema: String) {
         filaAccion(titulo, pie) { elegirNivel(tema, titulo) }
-    }
-
-    private fun paquete(paquete: String, titulo: String) {
-        val cuantos = Ejercicios.puzzles(this, paquete).size
-        if (cuantos == 0) return
-        filaAccion(titulo, "$cuantos posiciones") {
-            startActivity(Intent(this, PracticaActivity::class.java).putExtra("paquete", paquete))
-        }
     }
 
     private fun filaAccion(titulo: String, pie: String, alTocar: () -> Unit) {

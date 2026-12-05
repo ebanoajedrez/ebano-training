@@ -34,6 +34,10 @@ class PracticaActivity : Activity() {
     private var pistas = 0
     private var resuelto = false
     private var flechas = false
+    private var dbTema: String? = null        // si viene de la biblioteca, se piden más tandas
+    private var dbDif: String? = null
+    private var cargando = false
+    private val io = java.util.concurrent.Executors.newSingleThreadExecutor()
     private val handler = Handler(Looper.getMainLooper())
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -45,14 +49,16 @@ class PracticaActivity : Activity() {
         detalle = findViewById(R.id.detalle)
         pista = findViewById(R.id.pista)
 
-        val tema = intent.getStringExtra("dbTema")
-        val paquete = intent.getStringExtra("paquete") ?: "mate1"
+        dbTema = intent.getStringExtra("dbTema")
+        dbDif = intent.getStringExtra("dbDif")
+        val paquete = intent.getStringExtra("paquete") ?: ""
         puzzles = when {
-            tema != null -> Biblioteca.ejercicios(this, tema, intent.getStringExtra("dbDif"), 30)
-            else -> Ejercicios.puzzles(this, paquete)
+            dbTema != null -> Biblioteca.ejercicios(this, dbTema!!, dbDif, TANDA)
+            paquete.isNotEmpty() -> Ejercicios.puzzles(this, paquete)
+            else -> emptyList()
         }
         if (puzzles.isEmpty()) {
-            estado.text = "No hay ejercicios en este paquete"
+            estado.text = "No hay ejercicios cargados"
             return
         }
         tablero.alPedirJugada = { desde, hasta -> jugadaHumana(desde, hasta) }
@@ -247,7 +253,43 @@ class PracticaActivity : Activity() {
 
     private fun siguiente() {
         handler.removeCallbacksAndMessages(null)
+        // de la biblioteca se piden tandas nuevas: no se acaba nunca
+        if (indice + 1 >= puzzles.size && dbTema != null) {
+            pedirMas(despuesAvanzar = true)
+            return
+        }
         mostrar(indice + 1)
+    }
+
+    /**
+     * Pide otra tanda de la biblioteca y la añade a la lista. Los ejercicios ya vistos no se
+     * repiten mientras queden nuevos.
+     */
+    private fun pedirMas(despuesAvanzar: Boolean = false) {
+        val tema = dbTema ?: return
+        if (cargando) return
+        cargando = true
+        pista.text = "Buscando más ejercicios…"
+        io.execute {
+            val vistos = puzzles.map { it.id }.toHashSet()
+            val nuevos = ArrayList<Ejercicios.Puzzle>()
+            var intentos = 0
+            while (nuevos.isEmpty() && intentos < 4) {
+                Biblioteca.ejercicios(this, tema, dbDif, TANDA)
+                    .filter { it.id.isEmpty() || it.id !in vistos }
+                    .forEach { nuevos.add(it) }
+                intentos++
+            }
+            runOnUiThread {
+                cargando = false
+                if (nuevos.isEmpty()) {
+                    pista.text = "No quedan más de este tipo."
+                    return@runOnUiThread
+                }
+                puzzles = puzzles + nuevos
+                if (despuesAvanzar) mostrar(indice + 1) else pista.text = textoInicial(puzzles[indice])
+            }
+        }
     }
 
     /**
@@ -284,5 +326,11 @@ class PracticaActivity : Activity() {
     override fun onDestroy() {
         super.onDestroy()
         handler.removeCallbacksAndMessages(null)
+        io.shutdown()
+    }
+
+    companion object {
+        /** Cuántos ejercicios se piden de golpe a la biblioteca. */
+        private const val TANDA = 40
     }
 }

@@ -6,7 +6,7 @@ que me dice qué arreglar.
 ## 1. Instalarla (3 minutos)
 
 1. Abre en el móvil: **https://github.com/ebanoajedrez/ebano-training/releases/latest**
-2. Descarga **`EbanoTraining-0.26.1-arm64.apk`** (el otro, `x86_64`, es solo para emuladores).
+2. Descarga **`EbanoTraining-0.27.0-arm64.apk`** (el otro, `x86_64`, es solo para emuladores).
 3. Ábrelo. Android dirá que es de origen desconocido: **Ajustes → permitir** solo para esta
    instalación. Si sale el aviso de Play Protect («app no reconocida»), pulsa **Instalar de todos
    modos**: no está en la tienda porque se reparte por el club.
@@ -36,7 +36,8 @@ Marca lo que vayas probando. Si algo no sale como dice, apúntalo con la pantall
 - [ ] Pulsa **Informe** y léelo entero. ¿Se entiende? ¿Hay algo que suene a máquina?
 
 **Ejercicios**
-- [ ] Ejercicios → Mate en 1 → dificultad *Todas*. Resuelve 5.
+- [ ] Ejercicios → Mate en 1 → dificultad *Todas*. Resuelve 5 y dale a **Siguiente** hasta pasar de
+  40: tienen que seguir saliendo ejercicios nuevos (no se acaba la tanda).
 - [ ] Usa la **bombilla** dos veces: aro y flecha. ¿Acierta la jugada?
 - [ ] Pulsa **Ver solución**: ¿acaba en mate?
 - [ ] Prueba **Mate en 2** y **Táctica → Horquilla**.
