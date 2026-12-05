@@ -56,6 +56,19 @@
     <string name="aprende">Aprende</string>
     <string name="preparando">Preparando ÉbanoTraining</string>
     <string name="anadir_pgn">Añadir un PGN propio</string>
+    <string name="progreso">Tu progreso</string>
+    <string name="ebanelo">EBANELO</string>
+    <string name="hoy">Hoy</string>
+    <string name="como_sube">Cómo se gana</string>
+    <string name="como_sube_texto">Cada ejercicio resuelto suma 8 (4 con pista) y cada mate corto dos más; fallar resta 3. Ganar una partida suma 15 y el nivel del rival, las tablas 5 y perder resta poco. Los finales valen una vez y media y analizar una partida suma 5.
+
+Tres peones al día dan el caballo del día (+10). Tres días seguidos con caballo dan una estrella (+50).</string>
+    <string name="tus_dias">Tus últimos días</string>
+    <string name="limite_titulo">Has entrenado una hora</string>
+    <string name="limite_texto">Ya está bien por hoy. Levántate, mira por la ventana, bebe agua y deja el móvil un rato. El ajedrez se aprende mejor con la cabeza descansada: seguir ahora no te va a hacer mejor.</string>
+    <string name="limite_descansar">Descansar (cerrar la app)</string>
+    <string name="limite_cinco">Cinco minutos más</string>
+    <string name="buscar_por_nombre">Buscar por apellidos y nombre</string>
     <string name="preparando_pie">La primera vez se descarga todo lo necesario para entrenar sin conexión: Maia y el motor de análisis.</string>
     <string name="seguir_sin">Seguir sin descargar</string>
     <string name="empezar">Empezar a entrenar</string>

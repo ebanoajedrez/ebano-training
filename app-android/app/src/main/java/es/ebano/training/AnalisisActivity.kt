@@ -116,6 +116,7 @@ class AnalisisActivity : Activity() {
                         partida = nueva
                         resultado = r
                         informe = texto
+                        Progreso.analisisTerminado(this)
                         tablero.sesion = partida
                         partida.irARaiz()
                         barra.sinDatos = false

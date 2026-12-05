@@ -286,6 +286,10 @@ class JugarActivity : Activity() {
         // al terminar, se ofrece el análisis (con el tablero y la barra)
         if (partida.acabada && partida.profundidad > 0 && !yaOfrecido) {
             yaOfrecido = true
+            // la partida cuenta para el EBANELO y para el peón del día
+            Progreso.partidaTerminada(
+                this, partida.resultado(), elo, intent.getStringExtra("fen") != null
+            )
             AlertDialog.Builder(this)
                 .setTitle("${getString(R.string.partida_terminada)} · ${partida.estadoTexto()}")
                 .setMessage(R.string.ver_analisis)

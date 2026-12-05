@@ -20,7 +20,16 @@ Marca lo que vayas probando. Si algo no sale como dice, apúntalo con la pantall
 **Portada y ajustes**
 - [ ] Abre Ajustes ⚙ y pon tu nombre.
 - [ ] Pon tu **FIDE ID** y pulsa *Buscar*: ¿trae tu nombre y tus Elo de clásico, rápido y blitz?
+- [ ] Prueba **buscar por apellidos y nombre** (por ejemplo «VALLEJO PONS»): ¿sale una lista con tu
+      federación y tus Elo? ¿Te encuentras y se rellenan los campos al elegirte?
 - [ ] Guarda, y comprueba que tu nombre sale al guardar una partida.
+
+**Gamificación (nuevo)**
+- [ ] Mira la tarjeta de la portada: EBANELO y peones del día. Tócala.
+- [ ] Resuelve un ejercicio y vuelve: ¿ha subido el EBANELO?
+- [ ] Falla uno a propósito: ¿baja solo un poco?
+- [ ] Juega una partida y analízala: ¿aparecen los peones del día?
+- [ ] ¿Te parece justo el número que sube o baja? Es lo que más quiero saber.
 
 **Jugar**
 - [ ] Juega 6-8 jugadas contra Maia. ¿Mueve con ritmo humano (1-2 s)?

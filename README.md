@@ -36,9 +36,14 @@ herramientas; los fallos de criterio son míos.**
    después igual que las de Maia.
 6. **Aprende**: 7 packs de estudios en castellano (270 capítulos) con tablero, navegación y el texto
    del autor. Se pueden añadir PGN propios.
-7. **Ajustes con tu ficha FIDE**: nombre, FIDE ID y los Elo de clásico, rápido y blitz (se traen de la
-   ficha oficial si hay conexión). Ese nombre va luego en las cabeceras de los PGN.
-8. **Todo offline.** La primera vez se descarga lo necesario (Maia, motor y ejercicios, ~300 MB) y a
+7. **Tu ficha FIDE, por número o por nombre**: escribes tus apellidos y nombre como los escribe la
+   federación («APELLIDOS, NOMBRE») y sale la lista de candidatos con su federación y sus tres Elo;
+   eliges el tuyo y ya está. Ese nombre firma los PGN y acompaña al progreso.
+8. **EBANELO y gamificación**: puntuación propia del club (empieza en 800) que sube resolviendo
+   ejercicios, ganando partidas y jugando finales, y baja poco cuando las cosas salen mal. Cada día
+   se ganan **3 peones** (una partida, 5 ejercicios, un análisis); los tres dan el **caballo del día**,
+   y tres días seguidos con caballo, una **estrella**. Y a la hora de uso, la app invita a parar.
+9. **Todo offline.** La primera vez se descarga lo necesario (Maia, motor y ejercicios, ~300 MB) y a
    partir de ahí la app no necesita internet para nada.
 
 ## Qué quiero conseguir
@@ -74,7 +79,7 @@ El permiso de internet es solo para eso.
 
 ## Estado y limitaciones
 
-Versión **0.27.0**, en uso en el club. Lo que todavía no hace bien está contado sin adornos en
+Versión **0.30.0**, en uso en el club. Lo que todavía no hace bien está contado sin adornos en
 [LIMITACIONES.md](LIMITACIONES.md): las variantes de los estudios no se recorren, el análisis tarda lo
 que tarda en un móvil modesto, el informe no explica conceptos estratégicos (solo hechos medidos) y la
 primera descarga depende de que Drive y Hugging Face estén disponibles.
@@ -111,7 +116,8 @@ repositorio: pesan cientos de MB y se descargan desde la app o desde *Releases*.
 | Piezas del tablero y sonidos | Lichess (cburnett, celtic) | CC BY-SA 3.0 / GPLv2+ / AGPL-3.0 |
 | Desarrollo asistido por IA | [Hermes Agent](https://hermes-agent.nousresearch.com/), Nous Research | — |
 
-Los créditos completos están en [CREDITOS.md](CREDITOS.md).
+Los créditos completos están en [CREDITOS.md](CREDITOS.md). Todo lo que ha cambiado versión a
+versión está en [CHANGELOG.md](CHANGELOG.md).
 
 ## ¿Quieres probarla?
 

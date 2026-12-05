@@ -53,6 +53,7 @@ class AjustesActivity : Activity() {
         blitz.setText(if (p.blitz > 0) p.blitz.toString() else "")
 
         findViewById<Button>(R.id.btnBuscarFide).setOnClickListener { buscarFide() }
+        findViewById<Button>(R.id.btnBuscarNombre).setOnClickListener { buscarPorNombre() }
         findViewById<Button>(R.id.btnGuardar).setOnClickListener { guardar() }
         findViewById<Button>(R.id.btnDescargarTodo).setOnClickListener { descargarTodo() }
         mirarQueFalta()
@@ -79,6 +80,41 @@ class AjustesActivity : Activity() {
                 if (ficha.blitz > 0) blitz.setText(ficha.blitz.toString())
                 estadoFide.text = "${ficha.nombre} · clásico ${ficha.clasico} · " +
                     "rápido ${ficha.rapido} · blitz ${ficha.blitz}"
+            }
+        }
+    }
+
+    /** Busca en la lista de la FIDE por apellidos y nombre y deja elegir el jugador. */
+    private fun buscarPorNombre() {
+        val texto = findViewById<EditText>(R.id.buscarNombre).text.toString().trim()
+        if (texto.length < 3) {
+            Toast.makeText(this, "Escribe al menos los apellidos", Toast.LENGTH_SHORT).show()
+            return
+        }
+        estadoFide.text = "Buscando «$texto» en la FIDE…"
+        io.execute {
+            val lista = Fide.buscarPorNombre(texto)
+            runOnUiThread {
+                if (lista.isEmpty()) {
+                    estadoFide.text = "No se encontró nadie. Prueba con los apellidos solos " +
+                        "(sin tildes) o con el FIDE ID."
+                    return@runOnUiThread
+                }
+                estadoFide.text = "${lista.size} posibles. Elige el tuyo."
+                AlertDialog.Builder(this)
+                    .setTitle("¿Quién eres?")
+                    .setItems(lista.map { it.etiqueta }.toTypedArray()) { _, i ->
+                        val c = lista[i]
+                        fide.setText(c.id)
+                        nombre.setText(c.nombre)
+                        if (c.clasico > 0) clasico.setText(c.clasico.toString())
+                        if (c.rapido > 0) rapido.setText(c.rapido.toString())
+                        if (c.blitz > 0) blitz.setText(c.blitz.toString())
+                        estadoFide.text = "${c.nombre} · FIDE ${c.id} · ${c.federacion} · " +
+                            "clásico ${c.clasico} · rápido ${c.rapido} · blitz ${c.blitz}"
+                    }
+                    .setNegativeButton("Ninguno", null)
+                    .show()
             }
         }
     }

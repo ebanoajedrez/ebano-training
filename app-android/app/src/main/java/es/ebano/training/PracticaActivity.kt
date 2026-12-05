@@ -124,6 +124,7 @@ class PracticaActivity : Activity() {
                 "Esa no da mate. Prueba otra: jaques primero."
             else "Esa no gana. Prueba otra."
             Sonidos.error()
+            Progreso.ejercicioFallado(this)
             bloqueado = true
             handler.postDelayed({
                 partida = Partida(antes)
@@ -171,6 +172,7 @@ class PracticaActivity : Activity() {
         resuelto = true
         bloqueado = false
         resueltos++
+        Progreso.ejercicioResuelto(this, pistas > 0, puzzles[indice].distancia)
         detalle.text = "${indice + 1} de ${puzzles.size} · $resueltos bien"
         pista.text = if (puzzles[indice].distancia > 0) "¡Mate! Pulsa «Siguiente»."
         else "¡Ganado! Pulsa «Siguiente»."

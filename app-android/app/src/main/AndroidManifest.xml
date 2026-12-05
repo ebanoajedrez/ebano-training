@@ -27,6 +27,14 @@
         </activity>
 
         <activity
+            android:name=".ProgresoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LimiteActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".PreparacionActivity"
             android:exported="false" />
 

@@ -20,6 +20,9 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        Sesion.registrar(application)
+        Progreso.empezarDia(this)
+        pintarProgreso()
         // primera vez: se baja sola todo lo que hace falta para entrenar
         val hecha = getSharedPreferences("ajustes", MODE_PRIVATE)
             .getBoolean("preparacion_hecha", false)
@@ -39,6 +42,9 @@ class MainActivity : Activity() {
 
         findViewById<Button>(R.id.btnJugar).setOnClickListener { jugarMaia() }
         // Ejercicios = la biblioteca de Lichess directamente
+        findViewById<android.view.View>(R.id.tarjetaProgreso).setOnClickListener {
+            startActivity(Intent(this, ProgresoActivity::class.java))
+        }
         findViewById<Button>(R.id.btnAjustes).setOnClickListener {
             startActivity(Intent(this, AjustesActivity::class.java))
         }
@@ -219,5 +225,15 @@ class MainActivity : Activity() {
 
     companion object {
         private const val CODIGO_MODELO = 1002
+    }
+    /** La tarjeta de arriba: EBANELO y lo que llevas hoy. */
+    private fun pintarProgreso() {
+        val hoy = Progreso.hoy(this)
+        findViewById<android.widget.TextView>(R.id.ebaneloPortada).text =
+            "${Progreso.ebanelo(this)} EBANELO"
+        val peones = buildString { repeat(3) { i -> append(if (i < hoy.peones) "♟" else "◦") } }
+        findViewById<android.widget.TextView>(R.id.diaPortada).text =
+            "hoy $peones" + (if (hoy.caballo) "  🐴" else "") +
+                "  ·  racha ${Progreso.racha(this)}"
     }
 }

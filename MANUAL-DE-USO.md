@@ -75,10 +75,28 @@ Cada **pack** es un archivo PGN; dentro están todos sus capítulos.
 - **Informe** genera el texto completo (precisión, errores por fase, momentos clave) para guardarlo o
   compartirlo.
 
+## Progreso: EBANELO, peones y estrellas
+
+La tarjeta de la portada (justo debajo del título) enseña tu **EBANELO** y los peones del día. Al
+tocarla se abre *Tu progreso*, con el máximo, las estrellas, la racha, el tiempo de hoy y los últimos
+días.
+
+- **EBANELO** empieza en 800. Ejercicio resuelto **+8** (**+4** con pista, **+2** si es mate en 1 o 2);
+  fallado **−3**. Partida ganada **+15 y el nivel del rival**; tablas **+5**; perdida **−5 y poco más**.
+  Final jugado, **una vez y media** lo de una partida. Análisis terminado **+5**. Nunca baja de cero.
+- **Peones del día** (3 como mucho): jugar una partida, resolver 5 ejercicios y analizar una partida.
+- **Caballo del día**: los tres peones. **Estrella**: tres días seguidos con caballo.
+- **Una hora y basta**: al llegar a 60 minutos con la app abierta sale una pantalla que invita a
+  parar, con **Descansar** (cierra) o **cinco minutos más** (dos veces como mucho). El contador se
+  reinicia cada día.
+
 ## Ajustes ⚙
 
-- **Quién juega**: nombre y apellidos, **FIDE ID** (con botón *Buscar* que trae el nombre y los Elo de
-  clásico, rápido y blitz de la ficha oficial) y los tres Elo a mano si no hay conexión.
+- **Quién juega**: nombre y apellidos, **FIDE ID** y los tres Elo.
+  - *Buscar* con el **FIDE ID**: trae el nombre y los Elo de tu ficha oficial.
+  - **Buscar por apellidos y nombre**: escribe como lo hace la federación («APELLIDOS, NOMBRE», sin
+    tildes) y sale la lista de candidatos con federación y Elo; eliges el tuyo y se rellenan todos los
+    campos. Si no hay conexión, se escriben a mano.
 - **Ajustes básicos**: sonidos de piezas y jaques.
 - **Descargar todo**: Maia, motor de análisis y ejercicios, con barra de progreso. Dice qué falta (✓/✗).
 

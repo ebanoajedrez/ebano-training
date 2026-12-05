@@ -74,6 +74,19 @@ Medido en el emulador Android 14 (x86_64 con gráficos por software): **34 ms po
 - El **número exacto** de la evaluación (+5.3, −4.5, Mate) va encima de la barra.
 - El botón **Informe** abre el informe completo (el de siempre) para leerlo, guardarlo o compartirlo.
 
+## Gamificación y FIDE por nombre (0.30.0)
+
+- **EBANELO** (800 de salida): +8 por ejercicio resuelto (+4 con pista), −3 al fallar, partida ganada
+  +15 y el nivel del rival, tablas +5, derrota −5, finales ×1,5 y análisis +5. Se guarda el máximo.
+- **Peones, caballo y estrella**: 3 peones al día (partida, 5 ejercicios, análisis) dan el caballo
+  (+10); tres días seguidos con caballo dan la estrella (+50). Racha visible en la portada.
+- **Límite de una hora**: `Sesion` cuenta el tiempo en primer plano con `ActivityLifecycleCallbacks`;
+  a los 60 minutos abre `LimiteActivity` (descansar o cinco minutos más, dos veces).
+- **FIDE por nombre**: `Fide.buscarPorNombre` usa `incl_search_l.php` de ratings.fide.com (hay que
+  mandar `Referer` y `X-Requested-With`), normaliza a mayúsculas sin tildes y devuelve id, nombre,
+  federación y los tres Elo.
+- Pantalla `ProgresoActivity` con EBANELO, peones, racha, tiempo y los últimos días.
+
 ## Solo biblioteca, sin límite de tanda (0.27.0)
 
 - Fuera los paquetes de ejercicios que venían dentro del APK: **todos los ejercicios salen de la

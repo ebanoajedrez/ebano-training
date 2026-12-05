@@ -1,0 +1,115 @@
+# Historial de cambios
+
+Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
+en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
+
+## 0.30.0 — 5 de diciembre de 2026 · **Gamificación: EBANELO, peones y estrellas**
+
+La versión más grande hasta ahora: la app deja de ser un entrenador y pasa a tener progreso propio.
+
+**Tu identidad**
+- Búsqueda en la FIDE **por apellidos y nombre**, como los escribe la federación («APELLIDOS, NOMBRE»):
+  se escribe y sale la lista de candidatos con su federación y sus tres Elo; se elige el suyo y se
+  rellenan nombre, FIDE ID y clásico/rápido/blitz. Sigue estando la búsqueda por número.
+- Esa identidad es la que firma los PGN y la que acompaña al progreso.
+
+**EBANELO**
+- Puntuación propia del club. Empieza en 800 y se mueve con lo que haces:
+  - ejercicio resuelto: **+8** (+4 con pista, +2 si es mate en 1 o 2); fallado: **−3**
+  - partida ganada: **+15 y el nivel del rival**; tablas: **+5**; perdida: **−5 y poco más**
+  - final jugado: **una vez y media** lo de una partida
+  - análisis de una partida: **+5**
+- Nunca baja de cero. Se guarda el máximo alcanzado.
+
+**Peones, caballo y estrella**
+- Cada día se pueden ganar **3 peones**: jugar una partida, resolver 5 ejercicios y analizar una
+  partida.
+- Los tres peones del día dan el **caballo del día** (+10).
+- **Tres días seguidos** con caballo dan una **estrella** (+50). La racha se ve en la portada.
+
+**Una hora y basta**
+- La app cuenta el tiempo que está abierta. Al llegar a **60 minutos** sale una pantalla que invita a
+  parar («levántate, mira por la ventana, deja el móvil»), con **Descansar** (cierra) o **cinco
+  minutos más**, dos veces como mucho.
+- Se reinicia cada día.
+
+**Pantalla de progreso**
+- EBANELO grande, máximo, estrellas, peones de hoy, racha, tiempo con la app, la tabla de cómo se
+  gana y los últimos días apuntados.
+
+## 0.27.0 — Ejercicios solo desde la biblioteca
+
+- Fuera los paquetes de ejercicios que viajaban en el APK: todo sale de la biblioteca (387.000).
+- Las tandas de 40 ya no se acaban: al llegar al final se piden más sin repetir los vistos.
+- Si falta la biblioteca, la pantalla de Ejercicios ofrece descargarla.
+
+## 0.26.1 — Arreglo de los ejercicios
+
+- La posición se montaba una jugada antes cuando la biblioteca venía del CSV. La bombilla y la
+  solución vuelven a funcionar.
+
+## 0.26.0 — Aprende con packs
+
+- 7 packs de estudios en castellano (270 capítulos), con tablero, navegación y comentario del autor.
+- Botón para añadir PGN propios; mantener pulsado para quitarlos.
+
+## 0.25.0 — Instalación automática
+
+- Al abrir la app por primera vez se descarga sola: Maia, red de Stockfish y biblioteca.
+- El CSV de la biblioteca se convierte en SQLite dentro del teléfono.
+
+## 0.24.0 — Ejercicios por tipo
+
+- Lista por tipos: Mate en 1 a 5, patrones de mate, táctica y finales, todos los temas en castellano.
+
+## 0.23.0 — Aprende por packs
+
+- Aprende en la portada; los ejercicios recuperan su menú de siempre.
+
+## 0.22.0 — Ajustes y ficha FIDE
+
+- Ajustes con nombre, FIDE ID y Elo (búsqueda en la ficha oficial), sonidos y descarga de todo.
+
+## 0.21.0 — Oponente, variantes y mezcla
+
+- Cambiar entre Maia y Stockfish en cualquier momento; variantes moviendo las piezas en el análisis.
+
+## 0.20.0 — Finales de listudy
+
+- 87 finales verificados con Stockfish, en árbol por categorías.
+
+## 0.19.0 — Ejercicios con motor
+
+- Flechas de la mejor jugada, análisis del ejercicio, sonido de captura arreglado.
+
+## 0.18.0 — Editor de posición
+
+- Paleta con dibujos de piezas, tocar cambia el color, arrastrar mueve.
+
+## 0.17.0 — Practicar posiciones
+
+- Tablero virtual y finales típicos desde el editor.
+
+## 0.14.0 — Explicar
+
+- Comentario de cada jugada con hechos medidos (material, piezas colgadas, jaques, enroques).
+
+## 0.10.0 — Pistas y ejercicios
+
+- Pista en dos toques (aro y flecha), contador de jugadas, tablero girado según el color.
+
+## 0.6.0 — Análisis
+
+- Stockfish compilado para Android (1,4 MB sin la red) y análisis con informe en castellano.
+
+## 0.5.0 — Maia
+
+- Maia 23M en ONNX dentro del móvil, con ritmo humano (1,5 s + azar).
+
+## 0.4.0 — Árbol de variantes
+
+- Modelo de partida en árbol, navegación y variantes estilo Lichess.
+
+## 0.1.0 — Primera app
+
+- Tablero con reglas completas, arrastre, coordenadas y PGN.
