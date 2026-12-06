@@ -11,8 +11,8 @@ android {
         applicationId = "es.ebano.training"
         minSdk = 24
         targetSdk = 34
-        versionCode = 38
-        versionName = "0.50.1"
+        versionCode = 39
+        versionName = "0.50.2"
         resourceConfigurations += listOf("es")
     }
 

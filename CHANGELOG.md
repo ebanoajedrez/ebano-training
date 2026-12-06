@@ -3,6 +3,11 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.50.2 — 6 de diciembre de 2026 · La barra se mueve al volver
+
+- La barra y el tanto por ciento de cada tipo se actualizan **al volver de hacer ejercicios**. Antes se
+  calculaban solo al abrir la pantalla, así que parecía que no se movían aunque el avance sí se guardaba.
+
 ## 0.50.1 — 6 de diciembre de 2026 · La coronación, como en Lichess
 
 - Al coronar ya no sale una ventana con una lista: las **cuatro piezas aparecen en el tablero**, sobre la

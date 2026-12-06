@@ -22,6 +22,27 @@ class EjerciciosActivity : Activity() {
     private lateinit var contenedor: LinearLayout
     private lateinit var cuenta: TextView
 
+    /** Barra y textos de cada tipo, para actualizarlos al volver de un ejercicio. */
+    private class Fila(
+        val barra: android.widget.ProgressBar,
+        val porcentaje: TextView,
+        val vueltas: TextView
+    )
+
+    private val filas = HashMap<String, Fila>()
+
+    override fun onResume() {
+        super.onResume()
+        // al volver de hacer ejercicios, la barra y el tanto por ciento se ponen al día
+        filas.forEach { (tema, f) ->
+            f.barra.progress = Recorrido.porcentaje(this, tema, "todas")
+            f.porcentaje.text = Recorrido.textoPorcentaje(this, tema, "todas")
+            val v = Recorrido.vueltas(this, tema, "todas")
+            f.vueltas.text = "×${v + 1}"
+            f.vueltas.visibility = if (v > 0) View.VISIBLE else View.GONE
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_ejercicios)
@@ -100,7 +121,8 @@ class EjerciciosActivity : Activity() {
             titulo, pie,
             progreso = Recorrido.porcentaje(this, tema, "todas"),
             porcentaje = Recorrido.textoPorcentaje(this, tema, "todas"),
-            vueltas = Recorrido.vueltas(this, tema, "todas")
+            vueltas = Recorrido.vueltas(this, tema, "todas"),
+            tema = tema
         ) { elegirNivel(tema, titulo) }
     }
 
@@ -110,6 +132,7 @@ class EjerciciosActivity : Activity() {
         progreso: Int = -1,
         porcentaje: String = "",
         vueltas: Int = 0,
+        tema: String? = null,
         alTocar: () -> Unit
     ) {
         val caja = LinearLayout(this)
@@ -133,27 +156,28 @@ class EjerciciosActivity : Activity() {
         caja.addView(textos)
 
         if (progreso >= 0) {
-            if (vueltas > 0) {
-                caja.addView(TextView(this).apply {
-                    text = "×${vueltas + 1}"
-                    setTextColor(getColor(R.color.acento))
-                    textSize = 12f
-                    setPadding(0, 0, dp(6), 0)
-                })
+            val marcaVueltas = TextView(this).apply {
+                text = "×${vueltas + 1}"
+                setTextColor(getColor(R.color.acento))
+                textSize = 12f
+                setPadding(0, 0, dp(6), 0)
+                visibility = if (vueltas > 0) View.VISIBLE else View.GONE
             }
+            caja.addView(marcaVueltas)
             // encima de la barra, el tanto por ciento con dos decimales (0,34 %)
             val columna = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = android.view.Gravity.CENTER_HORIZONTAL
                 layoutParams = LinearLayout.LayoutParams(dp(96), LinearLayout.LayoutParams.WRAP_CONTENT)
             }
-            columna.addView(TextView(this).apply {
+            val textoPorcentaje = TextView(this).apply {
                 text = porcentaje
                 setTextColor(getColor(R.color.texto_suave))
                 textSize = 10f
                 gravity = android.view.Gravity.CENTER
-            })
-            columna.addView(android.widget.ProgressBar(
+            }
+            columna.addView(textoPorcentaje)
+            val barra = android.widget.ProgressBar(
                 this, null, android.R.attr.progressBarStyleHorizontal
             ).apply {
                 max = 100
@@ -167,8 +191,10 @@ class EjerciciosActivity : Activity() {
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.MATCH_PARENT, dp(10)
                 )
-            })
+            }
+            columna.addView(barra)
             caja.addView(columna)
+            if (tema != null) filas[tema] = Fila(barra, textoPorcentaje, marcaVueltas)
             caja.addView(TextView(this).apply {
                 text = "  "
                 textSize = 4f
