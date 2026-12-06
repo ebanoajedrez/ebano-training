@@ -21,7 +21,8 @@ De arriba abajo: **⚙** (ajustes, arriba a la derecha), **Jugar contra Maia**, 
 - Se mueve tocando origen y destino, o arrastrando. La jugada previa queda sombreada.
 - **⏮ ◀ ▶ ⏭** para ir al principio, atrás, adelante y al final; la lista de jugadas de abajo es
   tocable y salta a esa jugada.
-- Cuando un peón llega a la última fila sale la ventana para elegir **Dama, Torre, Alfil o Caballo**.
+- Cuando un peón llega a la última fila aparecen **las cuatro piezas en el tablero**, como en Lichess: se
+  toca la que quieras (dama arriba, luego caballo, torre y alfil) y la jugada se hace.
 - **Analizar** abre el análisis de la partida; **Compartir** genera el PGN y lo manda a donde elijas.
 
 ## Ejercicios

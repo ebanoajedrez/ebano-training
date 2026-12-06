@@ -42,6 +42,35 @@ class BoardView @JvmOverloads constructor(
 
     /** Se llama cuando el usuario ha marcado un destino legal. */
     var alPedirJugada: ((Square, Square) -> Unit)? = null
+
+    /** La coronación en el tablero, como en Lichess: cuatro piezas encima de la columna de destino. */
+    data class Promocion(val desde: Square, val hasta: Square, val lado: com.github.bhlangonijr.chesslib.Side)
+
+    var promocion: Promocion? = null
+        set(valor) {
+            field = valor
+            invalidate()
+        }
+
+    /** Se elige la pieza tocando su círculo: llega (desde, hasta, pieza). */
+    var alElegirCorona: ((Square, Square, Piece) -> Unit)? = null
+
+    private fun piezasDeCorona(): List<Pair<Piece, Square>> {
+        val pr = promocion ?: return emptyList()
+        val fila = pr.hasta.file
+        val blancas = pr.lado == com.github.bhlangonijr.chesslib.Side.WHITE
+        val piezas = if (blancas) listOf(
+            Piece.WHITE_QUEEN, Piece.WHITE_KNIGHT, Piece.WHITE_ROOK, Piece.WHITE_BISHOP
+        ) else listOf(
+            Piece.BLACK_QUEEN, Piece.BLACK_KNIGHT, Piece.BLACK_ROOK, Piece.BLACK_BISHOP
+        )
+        // desde la última fila hacia el centro, como Lichess
+        val base = if (blancas) 7 else 0
+        val paso = if (blancas) -1 else 1
+        return piezas.mapIndexed { i, pieza ->
+            pieza to Square.encode(Rank.allRanks[(base + paso * i).coerceIn(0, 7)], fila)
+        }
+    }
     /** Se llama tras cambiar la selección (para repintar el estado de la app). */
     var alCambiarSeleccion: (() -> Unit)? = null
 
@@ -188,6 +217,26 @@ class BoardView @JvmOverloads constructor(
             }
         }
 
+        // coronación: los cuatro círculos con la pieza, encima de la columna de destino
+        if (promocion != null) {
+            for ((pieza, casilla) in piezasDeCorona()) {
+                val c = centro(casilla, celda)
+                pMarca.color = 0xEEF0F0F0.toInt()
+                canvas.drawCircle(c.x, c.y, celda * 0.44f, pMarca)
+                dibujable(pieza)?.let { d ->
+                    val ancho = celda * 0.82f
+                    caja.set(
+                        (c.x - ancho / 2).toInt(), (c.y - ancho / 2).toInt(),
+                        (c.x + ancho / 2).toInt(), (c.y + ancho / 2).toInt()
+                    )
+                    d.bounds = caja
+                    d.draw(canvas)
+                }
+            }
+            // la casilla elegida no se resalta con el sombreado de destinos
+            destinos = emptySet()
+        }
+
         // pieza que se está arrastrando: se dibuja bajo el dedo
         if (arrastreEnCurso) {
             val origen = arrastreDesde ?: edicionDesde
@@ -302,6 +351,21 @@ class BoardView @JvmOverloads constructor(
         if (lado <= 0f) return true
         val celda = lado / 8f
         val fuera = event.x > lado || event.y > lado
+
+        // eligiendo pieza de coronación: el toque va a los cuatro círculos y nada más
+        if (promocion != null) {
+            if (event.action == MotionEvent.ACTION_DOWN) {
+                val pr = promocion
+                val sq = if (fuera) null else casillaDe(event.x, event.y, celda)
+                val elegida = piezasDeCorona().firstOrNull { it.second == sq }
+                promocion = null
+                if (pr != null && elegida != null) {
+                    alElegirCorona?.invoke(pr.desde, pr.hasta, elegida.first)
+                }
+            }
+            invalidate()
+            return true
+        }
 
         when (event.action) {
             MotionEvent.ACTION_DOWN -> {

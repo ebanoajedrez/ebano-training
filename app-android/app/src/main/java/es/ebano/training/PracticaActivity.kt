@@ -66,7 +66,8 @@ class PracticaActivity : Activity() {
             estado.text = "No hay ejercicios cargados"
             return
         }
-        tablero.alPedirJugada = { desde, hasta -> jugadaHumana(desde, hasta) }
+        tablero.alPedirJugada = { d, h -> jugadaHumana(d, h) }
+        tablero.alElegirCorona = { d, h, pieza -> jugarConCorona(d, h, pieza) }
         findViewById<Button>(R.id.btnPista).setOnClickListener { darPista() }
         findViewById<Button>(R.id.btnFlechas).setOnClickListener {
             flechas = !flechas
@@ -122,7 +123,8 @@ class PracticaActivity : Activity() {
     private fun jugadaHumana(desde: Square, hasta: Square) {
         if (bloqueado || resuelto) return
         if (partida.necesitaPromocion(desde, hasta)) {
-            Promocion.preguntar(this, partida.turno) { pieza -> jugarConCorona(desde, hasta, pieza) }
+            // como en Lichess: las cuatro piezas salen en el tablero
+            tablero.promocion = BoardView.Promocion(desde, hasta, partida.turno)
             return
         }
         jugarConCorona(desde, hasta, null)

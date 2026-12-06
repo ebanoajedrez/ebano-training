@@ -48,7 +48,8 @@ class AnalisisActivity : Activity() {
         prepararLista()
         barra.sinDatos = true
         // puedes mover las piezas: se crea una variante y el motor la evalúa al momento
-        tablero.alPedirJugada = { desde, hasta -> jugarLibre(desde, hasta) }
+        tablero.alPedirJugada = { d, h -> jugarLibre(d, h) }
+        tablero.alElegirCorona = { d, h, pieza -> jugarLibreCon(d, h, pieza) }
 
         val pgn = intent.getStringExtra("pgn") ?: run {
             Toast.makeText(this, "No hay partida que analizar", Toast.LENGTH_SHORT).show()
@@ -134,7 +135,7 @@ class AnalisisActivity : Activity() {
     /** El alumno mueve en el tablero: se crea una variante y se evalúa. */
     private fun jugarLibre(desde: com.github.bhlangonijr.chesslib.Square, hasta: com.github.bhlangonijr.chesslib.Square) {
         if (partida.necesitaPromocion(desde, hasta)) {
-            Promocion.preguntar(this, partida.turno) { pieza -> jugarLibreCon(desde, hasta, pieza) }
+            tablero.promocion = BoardView.Promocion(desde, hasta, partida.turno)
             return
         }
         jugarLibreCon(desde, hasta, null)

@@ -48,7 +48,8 @@ class JugarActivity : Activity() {
         jugadasVista = findViewById(R.id.jugadas)
 
         tablero.sesion = partida
-        tablero.alPedirJugada = { desde, hasta -> jugadaHumana(desde, hasta) }
+        tablero.alPedirJugada = { d, h -> jugadaHumana(d, h) }
+        tablero.alElegirCorona = { d, h, pieza -> jugarConCorona(d, h, pieza) }
 
         findViewById<Button>(R.id.btnNueva).setOnClickListener { nuevaPartida() }
         findViewById<Button>(R.id.btnNivel).setOnClickListener { elegirNivel() }
@@ -175,7 +176,7 @@ class JugarActivity : Activity() {
         if (pensando) return
         if (partida.turno != ladoHumano) return
         if (partida.necesitaPromocion(desde, hasta)) {
-            Promocion.preguntar(this, partida.turno) { pieza -> jugarConCorona(desde, hasta, pieza) }
+            tablero.promocion = BoardView.Promocion(desde, hasta, partida.turno)
             return
         }
         jugarConCorona(desde, hasta, null)

@@ -3,6 +3,13 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.50.1 — 6 de diciembre de 2026 · La coronación, como en Lichess
+
+- Al coronar ya no sale una ventana con una lista: las **cuatro piezas aparecen en el tablero**, sobre la
+  columna de destino (dama, caballo, torre y alfil desde la última fila hacia el centro), y se elige
+  tocando el dibujo. Vale en Práctica, Jugar, Análisis y el registro de partidas.
+- Si se toca fuera de los círculos, la jugada se cancela y no se corona nada.
+
 ## 0.50.0 — 6 de diciembre de 2026 · Los fallos del informe, arreglados
 
 Esta versión cierra el informe de revisión que trajo un probador. Los cuatro bloques que se acordaron:

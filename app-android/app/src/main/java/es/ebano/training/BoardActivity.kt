@@ -57,6 +57,7 @@ class BoardActivity : Activity() {
 
         tablero.sesion = partida
         tablero.alPedirJugada = { desde, hasta -> pedirJugada(desde, hasta) }
+        tablero.alElegirCorona = { desde, hasta, pieza -> aplicar(desde, hasta, pieza) }
 
         findViewById<Button>(R.id.btnInicio).setOnClickListener { partida.irARaiz(); refrescar() }
         findViewById<Button>(R.id.btnAtras).setOnClickListener {
@@ -179,21 +180,7 @@ class BoardActivity : Activity() {
 
     private fun pedirJugada(desde: Square, hasta: Square) {
         if (partida.necesitaPromocion(desde, hasta)) {
-            val piezas = arrayOf("Dama", "Torre", "Alfil", "Caballo")
-            val valores = arrayOf(Piece.WHITE_QUEEN, Piece.WHITE_ROOK, Piece.WHITE_BISHOP, Piece.WHITE_KNIGHT)
-            AlertDialog.Builder(this)
-                .setTitle(R.string.promocion)
-                .setItems(piezas) { _, i ->
-                    val corona = if (partida.turno == Side.WHITE) valores[i]
-                    else when (valores[i]) {
-                        Piece.WHITE_QUEEN -> Piece.BLACK_QUEEN
-                        Piece.WHITE_ROOK -> Piece.BLACK_ROOK
-                        Piece.WHITE_BISHOP -> Piece.BLACK_BISHOP
-                        else -> Piece.BLACK_KNIGHT
-                    }
-                    aplicar(desde, hasta, corona)
-                }
-                .show()
+            tablero.promocion = BoardView.Promocion(desde, hasta, partida.turno)
             return
         }
         aplicar(desde, hasta, null)
