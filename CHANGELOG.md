@@ -3,6 +3,12 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.50.3 — 6 de diciembre de 2026 · Pasar de ejercicio solo cuenta si estaba resuelto
+
+- El botón **Siguiente** ya no apunta el avance por el mero hecho de pasar: la barra y el tanto por
+  ciento solo suben cuando el ejercicio estaba **resuelto** (con la jugada buena o viendo la solución).
+  Igual que fallar no suma para el peón del día, saltarse uno sin hacerlo no suma para la barra.
+
 ## 0.50.2 — 6 de diciembre de 2026 · La barra se mueve al volver
 
 - La barra y el tanto por ciento de cada tipo se actualizan **al volver de hacer ejercicios**. Antes se

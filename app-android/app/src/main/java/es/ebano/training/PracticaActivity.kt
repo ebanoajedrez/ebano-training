@@ -104,8 +104,16 @@ class PracticaActivity : Activity() {
         pista.text = textoInicial(p)
         tablero.invalidate()
         refrescarFlechas()
-        // se apunta por dónde vas, para volver aquí la próxima vez
-        if (dbTema != null) Recorrido.guardarHechas(this, dbTema!!, dbDif, desde + indice + 1)
+    }
+
+    /**
+     * Apunta el avance solo si el ejercicio estaba resuelto: pasar con «Siguiente» uno sin resolver no
+     * cuenta para la barra (igual que fallar no cuenta para el peón del día).
+     */
+    private fun apuntarAvance() {
+        if (dbTema != null && resuelto) {
+            Recorrido.guardarHechas(this, dbTema!!, dbDif, desde + indice + 1)
+        }
     }
 
     private fun textoInicial(p: Ejercicios.Puzzle): String = buildString {
@@ -191,6 +199,7 @@ class PracticaActivity : Activity() {
 
     private fun terminar() {
         resuelto = true
+        apuntarAvance()
         bloqueado = false
         resueltos++
         Premios.mostrar(this, Progreso.ejercicioResuelto(this, pistas > 0, puzzles[indice].distancia))
@@ -276,6 +285,7 @@ class PracticaActivity : Activity() {
 
     private fun siguiente() {
         handler.removeCallbacksAndMessages(null)
+        apuntarAvance()
         // de la biblioteca se piden tandas nuevas: no se acaba nunca
         if (indice + 1 >= puzzles.size && dbTema != null) {
             pedirMas(despuesAvanzar = true)
