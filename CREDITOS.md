@@ -6,8 +6,9 @@
 pruebas en el emulador y la corrección del rumbo. El club presta su nombre y su escudo.
 
 **Desarrollo asistido por IA**: [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous
-Research), que escribe el código, compila, prueba en el emulador y saca capturas a partir de lo que se
-le pide en castellano. Sin un agente así esto no existiría: el autor no programa.
+Research) con el modelo **DeepSeek Flash**, que escribe el código, compila, prueba en el emulador y
+saca capturas a partir de lo que se le pide en castellano. Sin un agente así esto no existiría: el
+autor no programa.
 
 Los aciertos son de las herramientas. **Los fallos de criterio son del autor**: cuando algo se
 publicó mal (el sonido de captura que no sonaba, los ejercicios que se jugaban desde la posición

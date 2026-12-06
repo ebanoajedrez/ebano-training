@@ -51,7 +51,10 @@ class JugarActivity : Activity() {
         findViewById<Button>(R.id.btnNueva).setOnClickListener { nuevaPartida() }
         findViewById<Button>(R.id.btnNivel).setOnClickListener { elegirNivel() }
         detalle.setOnClickListener { elegirRetardo() }
-        findViewById<Button>(R.id.btnDeshacer).setOnClickListener { deshacer() }
+        findViewById<Button>(R.id.btnInicio).setOnClickListener { irA(0) }
+        findViewById<Button>(R.id.btnAtras).setOnClickListener { irA(partida.profundidad - 1) }
+        findViewById<Button>(R.id.btnAdelante).setOnClickListener { irA(partida.profundidad + 1) }
+        findViewById<Button>(R.id.btnFin).setOnClickListener { irA(Int.MAX_VALUE) }
         findViewById<Button>(R.id.btnCompartir).setOnClickListener { compartir() }
         findViewById<Button>(R.id.btnAnalizarMaia).setOnClickListener { analizar() }
         findViewById<Button>(R.id.btnOponente).setOnClickListener { elegirOponente() }
@@ -231,20 +234,51 @@ class JugarActivity : Activity() {
         }
 
     private fun nuevaPartida() {
-        if (partida.profundidad > 0) guardar()
-        partida = Partida(fenInicial)
-        tablero.sesion = partida
-        pensando = false
-        yaOfrecido = false
-        ladoHumano = partida.turno
-        tablero.girado = ladoHumano == Side.BLACK
-        refrescar()
+        // primera jugada: se elige color; si ya hay jugadas, se pregunta antes de empezar otra
+        elegirColor { color ->
+            if (partida.profundidad > 0) guardar()
+            partida = Partida(fenInicial)
+            tablero.sesion = partida
+            pensando = false
+            yaOfrecido = false
+            ladoHumano = color
+            tablero.girado = color == Side.BLACK
+            refrescar()
+            if (partida.turno != ladoHumano) responder()
+        }
     }
 
-    private fun deshacer() {
+    /** Blancas o negras. */
+    private fun elegirColor(alElegir: (Side) -> Unit) {
+        AlertDialog.Builder(this)
+            .setTitle("¿Con qué color juegas?")
+            .setItems(arrayOf("Blancas", "Negras")) { _, i ->
+                alElegir(if (i == 0) Side.WHITE else Side.BLACK)
+            }
+            .setNegativeButton("Cancelar", null)
+            .show()
+    }
+
+    /** El material capturado, como en Lichess: arriba el del rival, abajo el tuyo. */
+    private fun pintarMaterial() {
+        val b = Material.calcular(partida.inicio, partida.board)
+        val blancasArriba = tablero.girado   // con el tablero girado, las blancas quedan arriba
+        val arriba = findViewById<android.widget.TextView>(R.id.materialArriba)
+        val abajo = findViewById<android.widget.TextView>(R.id.materialAbajo)
+        val deArriba = if (blancasArriba) b.comidasPorBlancas else b.comidasPorNegras
+        val deAbajo = if (blancasArriba) b.comidasPorNegras else b.comidasPorBlancas
+        val ventajaArriba = if (blancasArriba) b.ventaja else -b.ventaja
+        arriba.text = deArriba + if (ventajaArriba > 0) "  +$ventajaArriba" else ""
+        abajo.text = deAbajo + if (ventajaArriba < 0) "  +${-ventajaArriba}" else ""
+    }
+
+    /** Los cuatro botones de navegación: principio, atrás, adelante y final. */
+    private fun irA(profundidad: Int) {
         if (pensando) return
-        partida.atras()
-        if (partida.profundidad > 0 && partida.turno != ladoHumano) partida.atras()
+        val total = partida.camino().size
+        val destino = profundidad.coerceIn(0, total)
+        val nodo = partida.camino().getOrNull(destino) ?: return
+        partida.irA(nodo)
         refrescar()
     }
 
@@ -287,9 +321,10 @@ class JugarActivity : Activity() {
         if (partida.acabada && partida.profundidad > 0 && !yaOfrecido) {
             yaOfrecido = true
             // la partida cuenta para el EBANELO y para el peón del día
-            Progreso.partidaTerminada(
+            val premio = Progreso.partidaTerminada(
                 this, partida.resultado(), elo, intent.getStringExtra("fen") != null
             )
+            Premios.mostrar(this, premio)
             AlertDialog.Builder(this)
                 .setTitle("${getString(R.string.partida_terminada)} · ${partida.estadoTexto()}")
                 .setMessage(R.string.ver_analisis)
@@ -297,6 +332,7 @@ class JugarActivity : Activity() {
                 .setNegativeButton("Ahora no", null)
                 .show()
         }
+        pintarMaterial()
         estado.text = when {
             partida.acabada -> partida.estadoTexto()
             pensando -> if (oponente == "stockfish") "Stockfish piensa…" else "Maia piensa…"

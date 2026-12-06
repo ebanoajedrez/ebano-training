@@ -95,10 +95,21 @@ class EjerciciosActivity : Activity() {
     }
 
     private fun fila(titulo: String, pie: String, tema: String) {
-        filaAccion(titulo, pie) { elegirNivel(tema, titulo) }
+        // la barra enseña lo que llevas hecho de este tipo y las vueltas que has dado
+        filaAccion(
+            titulo, pie,
+            progreso = Recorrido.porcentaje(this, tema, "todas"),
+            vueltas = Recorrido.vueltas(this, tema, "todas")
+        ) { elegirNivel(tema, titulo) }
     }
 
-    private fun filaAccion(titulo: String, pie: String, alTocar: () -> Unit) {
+    private fun filaAccion(
+        titulo: String,
+        pie: String,
+        progreso: Int = -1,
+        vueltas: Int = 0,
+        alTocar: () -> Unit
+    ) {
         val caja = LinearLayout(this)
         caja.orientation = LinearLayout.HORIZONTAL
         caja.setPadding(dp(10), dp(12), dp(10), dp(12))
@@ -118,6 +129,37 @@ class EjerciciosActivity : Activity() {
             textSize = 11f
         })
         caja.addView(textos)
+
+        if (progreso >= 0) {
+            if (vueltas > 0) {
+                caja.addView(TextView(this).apply {
+                    text = "×${vueltas + 1}"
+                    setTextColor(getColor(R.color.acento))
+                    textSize = 12f
+                    setPadding(0, 0, dp(6), 0)
+                })
+            }
+            caja.addView(android.widget.ProgressBar(
+                this, null, android.R.attr.progressBarStyleHorizontal
+            ).apply {
+                max = 100
+                progress = progreso
+                progressTintList = android.content.res.ColorStateList.valueOf(
+                    android.graphics.Color.parseColor("#4CAF50")
+                )
+                backgroundTintList = android.content.res.ColorStateList.valueOf(
+                    getColor(R.color.borde)
+                )
+                layoutParams = LinearLayout.LayoutParams(dp(64), dp(6)).apply {
+                    gravity = android.view.Gravity.CENTER_VERTICAL
+                }
+            })
+            caja.addView(TextView(this).apply {
+                text = "  "
+                textSize = 4f
+            })
+        }
+
         caja.addView(TextView(this).apply {
             text = "›"
             setTextColor(getColor(R.color.acento))

@@ -27,6 +27,8 @@ class Analisis(private val partida: Partida, private val motor: MotorStockfish) 
         val mejor: String?,
         val cpAntes: Int,
         val cpDespues: Int,
+        /** Jugadas para el mate (negativo si es mate contra quien mueve); null si no hay mate. */
+        val mate: Int? = null,
         val motivo: String?,
         /** Marca de Lichess: ??, ?, ?!, !, !! (vacío si es una jugada normal). */
         val marca: String = "",
@@ -64,6 +66,8 @@ class Analisis(private val partida: Partida, private val motor: MotorStockfish) 
             val cpDespues = -cpDespuesRival
             // evaluación después de la jugada, desde el punto de vista de las blancas
             evaluaciones.add(if (nodo.color == Side.WHITE) cpDespues else -cpDespues)
+            // la distancia de mate, vista desde las blancas
+            val mateBlancas = despues.mate?.let { if (nodo.color == Side.WHITE) it + 1 else -it }
 
             val ganAntes = ganancia(cpAntes)
             val ganDespues = ganancia(cpDespues)
@@ -91,6 +95,7 @@ class Analisis(private val partida: Partida, private val motor: MotorStockfish) 
                     mejor = mejor,
                     cpAntes = cpAntes,
                     cpDespues = cpDespues,
+                    mate = mateBlancas,
                     motivo = motivo,
                     marca = marcaDe(clasificacion, mejor, nodo.san, ganAntes, ganDespues),
                     detalle = detalle

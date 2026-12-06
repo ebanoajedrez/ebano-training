@@ -114,7 +114,7 @@ repositorio: pesan cientos de MB y se descargan desde la app o desde *Releases*.
 | Finales | [listudy.org](https://listudy.org/es/endgames) | AGPL-3.0 |
 | Estudios comentados | Sus autores en Lichess (enlazados en cada pack) | Contenido de sus autores |
 | Piezas del tablero y sonidos | Lichess (cburnett, celtic) | CC BY-SA 3.0 / GPLv2+ / AGPL-3.0 |
-| Desarrollo asistido por IA | [Hermes Agent](https://hermes-agent.nousresearch.com/), Nous Research | — |
+| Desarrollo asistido por IA | [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous Research), con el modelo **DeepSeek Flash** | — |
 
 Los créditos completos están en [CREDITOS.md](CREDITOS.md). Todo lo que ha cambiado versión a
 versión está en [CHANGELOG.md](CHANGELOG.md).

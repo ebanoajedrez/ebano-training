@@ -236,6 +236,23 @@
             android:text="@string/descargar_todo_ahora"
             android:textSize="15sp" />
 
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/hecho_con_largo"
+            android:textColor="@color/texto_suave"
+            android:textSize="11sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/hecho_con"
+            android:textColor="@color/acento"
+            android:textSize="11sp" />
+
         <Button
             android:id="@+id/btnGuardar"
             style="@style/BotonPrincipal"

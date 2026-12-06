@@ -116,7 +116,7 @@ class AnalisisActivity : Activity() {
                         partida = nueva
                         resultado = r
                         informe = texto
-                        Progreso.analisisTerminado(this)
+                        Premios.mostrar(this, Progreso.analisisTerminado(this))
                         tablero.sesion = partida
                         partida.irARaiz()
                         barra.sinDatos = false
@@ -218,8 +218,10 @@ class AnalisisActivity : Activity() {
         }
 
         val cp = if (k == 0) r.evalInicial else r.evaluaciones.getOrElse(k - 1) { r.evalInicial }
+        // el «#-3» del mate, si esa jugada termina en mate forzado
+        val mate = r.jugadas.getOrNull(k - 1)?.mate
         barra.cp = cp
-        valor.text = evalTexto(cp)
+        valor.text = evalTexto(cp, mate)
         lista.text = ListaJugadas.construir(partida)
         progreso.text = "Jugada $k de $total · usa los momentos para ir a lo importante"
 
@@ -273,9 +275,10 @@ class AnalisisActivity : Activity() {
     }
 
     /** El número exacto que va con la barra: +5.3, −4.5 o el mate. */
-    private fun evalTexto(cp: Int): String = when {
-        cp >= 9000 -> "Mate"
-        cp <= -9000 -> "-Mate"
+    private fun evalTexto(cp: Int, mate: Int? = null): String = when {
+        mate != null -> if (mate > 0) "#-$mate" else "#+${-mate}"
+        cp >= 9000 -> "#-"
+        cp <= -9000 -> "#+"
         else -> {
             val p = cp / 100.0
             val signo = if (p > 0) "+" else if (p < 0) "-" else ""

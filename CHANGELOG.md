@@ -3,6 +3,24 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.40.0 — 6 de diciembre de 2026 · Jugar con negras, material, barras de progreso y premios
+
+- **Jugar contra Maia con blancas o negras**: al empezar una partida se elige el color; si eliges
+  negras, el tablero se gira y Maia mueve la primera.
+- **Navegación en la partida**: botones ⏮ ◀ ▶ ⏭ como en el análisis. Fuera el botón «Deshacer», que
+  hacía lo mismo.
+- **Material capturado** en las dos franjas del tablero, como en Lichess: las piezas que te han comido
+  arriba y las que has comido abajo, con la diferencia de puntos al lado de quien va por delante.
+- **Barra de progreso por tipo de ejercicio**: una barra verde fina a la derecha de cada tema, con lo
+  que llevas hecho; se guarda por dónde vas y al volver se empieza ahí. Al terminar todos, se vuelve
+  al principio, la barra se pone a cero y aparece **×2**, **×3**… según las vueltas.
+- **Todos los ejercicios de cada tipo**: ahora se recorren en orden y por páginas, así que se llega a
+  los 23.298 de «Mate en 1» en vez de quedarse dando vueltas a los mismos 40.
+- **La barra de evaluación** ya no dice «Mate»: muestra **#-1**, **#-2**, según las jugadas que faltan.
+- **Ventanas de premio**: al ganar un peón, el caballo del día o una estrella sale un aviso con el
+  dibujo, lo que llevas y una frase para seguir.
+- En Ajustes se dice con qué está hecho: **Hermes Agent (Nous Research) con el modelo DeepSeek Flash**.
+
 ## 0.31.0 — 5 de diciembre de 2026 · Puntos más contenidos y con tope diario
 
 Los números de la 0.30.0 eran demasiado generosos: en media hora se subía un curso entero. Ahora:

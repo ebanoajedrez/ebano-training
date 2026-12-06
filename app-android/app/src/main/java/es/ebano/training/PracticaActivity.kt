@@ -37,6 +37,7 @@ class PracticaActivity : Activity() {
     private var dbTema: String? = null        // si viene de la biblioteca, se piden más tandas
     private var dbDif: String? = null
     private var cargando = false
+    private var desde = 0            // por dónde va la página de la biblioteca
     private val io = java.util.concurrent.Executors.newSingleThreadExecutor()
     private val handler = Handler(Looper.getMainLooper())
 
@@ -53,7 +54,11 @@ class PracticaActivity : Activity() {
         dbDif = intent.getStringExtra("dbDif")
         val paquete = intent.getStringExtra("paquete") ?: ""
         puzzles = when {
-            dbTema != null -> Biblioteca.ejercicios(this, dbTema!!, dbDif, TANDA)
+            dbTema != null -> {
+                // se empieza por donde lo dejaste la última vez
+                desde = Recorrido.hechas(this, dbTema!!, dbDif)
+                Biblioteca.ejercicios(this, dbTema!!, dbDif, TANDA, desde)
+            }
             paquete.isNotEmpty() -> Ejercicios.puzzles(this, paquete)
             else -> emptyList()
         }
@@ -98,6 +103,8 @@ class PracticaActivity : Activity() {
         pista.text = textoInicial(p)
         tablero.invalidate()
         refrescarFlechas()
+        // se apunta por dónde vas, para volver aquí la próxima vez
+        if (dbTema != null) Recorrido.guardarHechas(this, dbTema!!, dbDif, desde + indice + 1)
     }
 
     private fun textoInicial(p: Ejercicios.Puzzle): String = buildString {
@@ -172,7 +179,7 @@ class PracticaActivity : Activity() {
         resuelto = true
         bloqueado = false
         resueltos++
-        Progreso.ejercicioResuelto(this, pistas > 0, puzzles[indice].distancia)
+        Premios.mostrar(this, Progreso.ejercicioResuelto(this, pistas > 0, puzzles[indice].distancia))
         detalle.text = "${indice + 1} de ${puzzles.size} · $resueltos bien"
         pista.text = if (puzzles[indice].distancia > 0) "¡Mate! Pulsa «Siguiente»."
         else "¡Ganado! Pulsa «Siguiente»."
@@ -273,23 +280,32 @@ class PracticaActivity : Activity() {
         cargando = true
         pista.text = "Buscando más ejercicios…"
         io.execute {
-            val vistos = puzzles.map { it.id }.toHashSet()
-            val nuevos = ArrayList<Ejercicios.Puzzle>()
-            var intentos = 0
-            while (nuevos.isEmpty() && intentos < 4) {
-                Biblioteca.ejercicios(this, tema, dbDif, TANDA)
-                    .filter { it.id.isEmpty() || it.id !in vistos }
-                    .forEach { nuevos.add(it) }
-                intentos++
+            val siguiente = desde + puzzles.size
+            var nuevos = Biblioteca.ejercicios(this, tema, dbDif, TANDA, siguiente)
+            var vuelta = false
+            if (nuevos.isEmpty()) {
+                // se han visto todos los del tipo: se empieza otra vez (×2, ×3…)
+                vuelta = true
+                nuevos = Biblioteca.ejercicios(this, tema, dbDif, TANDA, 0)
             }
             runOnUiThread {
                 cargando = false
                 if (nuevos.isEmpty()) {
-                    pista.text = "No quedan más de este tipo."
+                    pista.text = "No hay más ejercicios de este tipo."
                     return@runOnUiThread
                 }
-                puzzles = puzzles + nuevos
-                if (despuesAvanzar) mostrar(indice + 1) else pista.text = textoInicial(puzzles[indice])
+                if (vuelta) {
+                    Recorrido.sumarVuelta(this, tema, dbDif)
+                    desde = 0
+                    puzzles = nuevos
+                    indice = -1
+                    val v = Recorrido.vueltas(this, tema, dbDif)
+                    pista.text = "¡Has terminado todos! Empiezas otra vez (×${v + 1})."
+                } else {
+                    puzzles = puzzles + nuevos
+                    pista.text = textoInicial(puzzles[indice])
+                }
+                if (despuesAvanzar) mostrar(indice + 1)
             }
         }
     }

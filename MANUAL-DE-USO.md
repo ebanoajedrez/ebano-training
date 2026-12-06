@@ -12,10 +12,15 @@ De arriba abajo: **⚙** (ajustes, arriba a la derecha), **Jugar contra Maia**, 
 
 - Eliges nivel con el botón **Nivel** (600 a 2400). Maia piensa ~1,5 s y a veces duda medio segundo
   más, para que no parezca una máquina.
+- **Nueva partida** pregunta con qué color juegas: **blancas o negras**. Si eliges negras, el tablero
+  se gira y Maia mueve la primera.
+- Arriba y abajo del tablero se ve el **material capturado**, como en Lichess: las piezas que te han
+  comido y las que has comido, con la diferencia de puntos (+3, −1…) al lado de quien va por delante.
 - El botón **⚙ Oponente** cambia en cualquier momento entre **Maia** (ritmo humano) y **Stockfish**
   (juego exacto).
 - Se mueve tocando origen y destino, o arrastrando. La jugada previa queda sombreada.
-- **⏮ ◀ ▶ ⏭** para repasar la partida; la lista de jugadas de abajo es tocable y salta a esa jugada.
+- **⏮ ◀ ▶ ⏭** para ir al principio, atrás, adelante y al final; la lista de jugadas de abajo es
+  tocable y salta a esa jugada.
 - **Analizar** abre el análisis de la partida; **Compartir** genera el PGN y lo manda a donde elijas.
 
 ## Ejercicios
@@ -26,6 +31,11 @@ La pantalla es una lista por tipos, con el número de posiciones al lado:
 - **PATRONES DE MATE**: Anastasia, Boden, la coz, cola de milano, charreteras, pasillo…
 - **TÁCTICA**: horquilla, clavada, rayos X, desvío, pieza atrapada, zugzwang…
 - **FINALES EN EJERCICIO** y **FINALES DE VERDAD**.
+
+Cada tipo lleva a su derecha una **barra verde** con lo que llevas hecho y, si ya has dado una vuelta
+completa, un **×2**, **×3**… Cuando terminas todas las posiciones de un tipo, se vuelve al principio con
+la barra a cero y el contador de vueltas sube. Se guarda por dónde vas: al volver, sigues donde lo
+dejaste.
 
 Al tocar un tipo pregunta la dificultad: todas, fácil (menos de 1200), medio (1200-1900) o difícil
 (más de 1900). Dentro del ejercicio:
@@ -67,7 +77,7 @@ Cada **pack** es un archivo PGN; dentro están todos sus capítulos.
 
 ## Análisis
 
-- Arriba la **barra de evaluación** con el número exacto (+0.4, −2.1, mate en 5).
+- Arriba la **barra de evaluación** con el número exacto (+0.4, −2.1) o **#-3** cuando hay mate en 3.
 - **Lista de jugadas** tocable; los errores van marcados con los símbolos de Lichess (?!, ?, ??).
 - **Comentario** de la jugada: qué pasó, con hechos medidos (material, piezas colgadas, jaques).
 - Puedes **mover las piezas**: se crea una variante y Stockfish la evalúa al momento, con barra,
@@ -89,6 +99,8 @@ días.
 - **Análisis**: +3.
 - **Peones del día** (3 como mucho): jugar una partida, resolver 5 ejercicios y analizar una partida.
 - **Caballo del día**: los tres peones (+5). **Estrella**: tres días seguidos con caballo (+25).
+- Cuando ganas un peón, el caballo o una estrella sale una **ventana** con el dibujo y lo que te queda
+  para el siguiente premio.
 - **Una hora y basta**: al llegar a 60 minutos con la app abierta sale una pantalla que invita a
   parar, con **Descansar** (cierra) o **cinco minutos más** (dos veces como mucho). El contador se
   reinicia cada día.

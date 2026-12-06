@@ -41,11 +41,29 @@
             android:textSize="11sp" />
     </LinearLayout>
 
+    <TextView
+        android:id="@+id/materialArriba"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:paddingRight="8dp"
+        android:textColor="@color/texto_suave"
+        android:textSize="15sp" />
+
     <es.ebano.training.BoardView
         android:id="@+id/tablero"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/materialAbajo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:paddingRight="8dp"
+        android:textColor="@color/texto_suave"
+        android:textSize="15sp" />
 
     <TextView
         android:id="@+id/jugadas"
@@ -90,17 +108,50 @@
             android:textSize="12sp" />
 
         <Button
-            android:id="@+id/btnDeshacer"
+            android:id="@+id/btnInicio"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="⏮"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnAtras"
             style="@style/BotonEbano"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="4dp"
-            android:layout_marginEnd="4dp"
             android:layout_weight="1"
-            android:paddingLeft="2dp"
-            android:paddingRight="2dp"
-            android:text="@string/deshacer"
-            android:textSize="12sp" />
+            android:text="◀"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnAdelante"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="▶"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnFin"
+            style="@style/BotonEbano"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="⏭"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
 
         <Button
             android:id="@+id/btnAnalizarMaia"

@@ -213,19 +213,26 @@ object Biblioteca {
     }
 
     /** Posiciones de un tema (y nivel), al azar. */
-    fun ejercicios(contexto: Context, tema: String, dificultad: String?, cuantos: Int = 25): List<Ejercicios.Puzzle> {
+    fun ejercicios(
+        contexto: Context,
+        tema: String,
+        dificultad: String?,
+        cuantos: Int = 25,
+        desplazamiento: Int = 0
+    ): List<Ejercicios.Puzzle> {
         val salida = ArrayList<Ejercicios.Puzzle>()
         val conDif = dificultad != null && dificultad != "todas"
+        // en orden fijo y por páginas: así se recorren TODOS los del tema, sin repetir
         val sql = buildString {
             append("SELECT fen, fen_antes, previa, moves, rating, themes, id, url FROM puzzles ")
             append("WHERE themes LIKE ? ")
             if (conDif) append("AND dif = ? ")
-            append("ORDER BY RANDOM() LIMIT ?")
+            append("ORDER BY rating, id LIMIT ? OFFSET ?")
         }
         try {
             abrir(contexto).use { db ->
-                val args = if (conDif) arrayOf("% $tema %", dificultad!!, cuantos.toString())
-                else arrayOf("% $tema %", cuantos.toString())
+                val args = if (conDif) arrayOf("% $tema %", dificultad!!, cuantos.toString(), desplazamiento.toString())
+                else arrayOf("% $tema %", cuantos.toString(), desplazamiento.toString())
                 db.rawQuery(sql, args).use { c ->
                     while (c.moveToNext()) {
                         val p = leerFila(c) ?: continue
@@ -239,6 +246,17 @@ object Biblioteca {
         } catch (e: Exception) {
         }
         return salida
+    }
+
+    /** Cuántas posiciones tiene un tema. */
+    fun cuantasDe(contexto: Context, tema: String): Int = try {
+        abrir(contexto).use { db ->
+            db.rawQuery("SELECT cuantos FROM temas WHERE tema = ?", arrayOf(tema)).use { c ->
+                if (c.moveToFirst()) c.getInt(0) else 0
+            }
+        }
+    } catch (e: Exception) {
+        0
     }
 
     /** Nombre en castellano de un tema de Lichess. */

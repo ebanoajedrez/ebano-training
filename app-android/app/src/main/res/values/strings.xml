@@ -57,6 +57,8 @@
     <string name="preparando">Preparando ÉbanoTraining</string>
     <string name="anadir_pgn">Añadir un PGN propio</string>
     <string name="progreso">Tu progreso</string>
+    <string name="hecho_con">Hecho con Hermes Agent (Nous Research) · modelo DeepSeek Flash</string>
+    <string name="hecho_con_largo">ÉbanoTraining está hecho por el Club de Ajedrez Ébano. El desarrollo se hace con Hermes Agent, de Nous Research, usando el modelo DeepSeek Flash: el club dice qué quiere y qué falla, y el agente escribe el código y lo prueba.</string>
     <string name="ebanelo">EBANELO</string>
     <string name="hoy">Hoy</string>
     <string name="como_sube">Cómo se gana</string>

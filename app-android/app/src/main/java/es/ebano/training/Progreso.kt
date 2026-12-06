@@ -28,6 +28,9 @@ object Progreso {
 
     private const val FICHERO = "progreso"
 
+    /** Lo que se puede ganar en un día. */
+    enum class Premio { PEON, CABALLO, ESTRELLA }
+
     /** Lo que ha pasado hoy. */
     data class Dia(
         val fecha: String,
@@ -84,14 +87,14 @@ object Progreso {
     // ------------------------------------------------------------------ eventos
 
     /** Un ejercicio resuelto: 2 puntos, o 1 si has usado la pista. Con tope diario. */
-    fun ejercicioResuelto(c: Context, conPista: Boolean, distancia: Int) {
+    fun ejercicioResuelto(c: Context, conPista: Boolean, distancia: Int): Premio? {
         val base = if (conPista) 1 else 2
         sumarConTope(c, base, "puntos_ejercicios_hoy", MAX_EJERCICIOS_DIA, "ejercicio resuelto")
         val p = prefs(c).edit()
         p.putInt("total_ejercicios", totalEjercicios(c) + 1)
         p.putInt("aciertos_hoy", hoy(c).aciertos + 1)
         p.apply()
-        avanzarEjerciciosDelDia(c)
+        return avanzarEjerciciosDelDia(c)
     }
 
     /** Ejercicio fallado: resta poco, para que se pueda seguir entrenando. */
@@ -105,7 +108,7 @@ object Progreso {
      * Partida terminada. El alumno juega con blancas en esta app, así que «1-0» es victoria,
      * «0-1» derrota (resta poco) y las tablas suman un poco. Los finales valen más.
      */
-    fun partidaTerminada(c: Context, resultado: String, eloRival: Int, esFinal: Boolean) {
+    fun partidaTerminada(c: Context, resultado: String, eloRival: Int, esFinal: Boolean): Premio? {
         // ganar vale 4 puntos, o 5 si el rival es de 1800 para arriba
         val puntos = when {
             resultado.startsWith("1/2") -> 2
@@ -118,13 +121,13 @@ object Progreso {
             sumarConTope(c, ajuste, "puntos_partidas_hoy", MAX_PARTIDAS_DIA, "partida")
         }
         prefs(c).edit().putInt("total_partidas", totalPartidas(c) + 1).apply()
-        darPeon(c, 1)   // jugar una partida ya cuenta como actividad del día
+        return darPeon(c, 1)   // jugar una partida ya cuenta como actividad del día
     }
 
     /** Análisis de una partida terminado. */
-    fun analisisTerminado(c: Context) {
+    fun analisisTerminado(c: Context): Premio? {
         sumarConTope(c, 3, "puntos_ejercicios_hoy", MAX_EJERCICIOS_DIA, "análisis")
-        darPeon(c, 3)
+        return darPeon(c, 3)
     }
 
     /**
@@ -166,32 +169,33 @@ object Progreso {
      * Da el peón del día `cual` (1 partida, 2 ejercicios, 3 análisis) si aún no estaba.
      * Con los tres sale el caballo, y con tres días seguidos de caballo, la estrella.
      */
-    fun darPeon(c: Context, cual: Int) {
+    fun darPeon(c: Context, cual: Int): Premio? {
         val p = prefs(c).edit()
         val clave = "peon_$cual"
-        if (prefs(c).getBoolean(clave, false)) return
+        if (prefs(c).getBoolean(clave, false)) return null
         val hoy = hoy(c)
-        var peones = hoy.peones + 1
+        val peones = hoy.peones + 1
         p.putBoolean(clave, true)
         p.putInt("peones", peones)
         p.apply()
 
         if (peones >= 3 && !hoy.caballo) {
-            p.putBoolean("caballo", true).apply()
+            prefs(c).edit().putBoolean("caballo", true).apply()
             sumar(c, 5, "caballo del día")
-            cerrarRacha(c)
+            return cerrarRacha(c) ?: Premio.CABALLO
         }
+        return Premio.PEON
     }
 
-    private fun avanzarEjerciciosDelDia(c: Context) {
+    private fun avanzarEjerciciosDelDia(c: Context): Premio? {
         val p = prefs(c).edit()
         val hoy = hoy(c)
         p.putInt("ejercicios_hoy", hoy.ejercicios + 1).apply()
-        if (hoy.ejercicios + 1 >= 5) darPeon(c, 2)
+        return if (hoy.ejercicios + 1 >= 5) darPeon(c, 2) else null
     }
 
     /** Cierra el día: apunta si hubo caballo y calcula la racha y la estrella. */
-    private fun cerrarRacha(c: Context) {
+    private fun cerrarRacha(c: Context): Premio? {
         val p = prefs(c).edit()
         val ayer = ayerTexto()
         val ultimo = prefs(c).getString("ultimo_dia", "") ?: ""
@@ -202,10 +206,11 @@ object Progreso {
             p.putBoolean("estrella_hoy", true)
             p.apply()
             sumar(c, 25, "estrella: 3 días seguidos")
-            p.putInt("estrellas", estrellas(c) + 1).apply()
-        } else {
-            p.apply()
+            prefs(c).edit().putInt("estrellas", estrellas(c) + 1).apply()
+            return Premio.ESTRELLA
         }
+        p.apply()
+        return null
     }
 
     // ------------------------------------------------------------------ tiempo de uso
