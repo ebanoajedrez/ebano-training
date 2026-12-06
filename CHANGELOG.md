@@ -3,6 +3,29 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.40.1 — 6 de diciembre de 2026 · Arreglados los tipos de mate que no cargaban
+
+El fallo estaba en la consulta, no en la biblioteca. Los temas se buscaban con `themes LIKE '% tema %'`,
+que solo encuentra el tema si va **en medio** de la lista de etiquetas. En los mates de patrón la etiqueta
+suele ir al principio o al final («balestraMate …», «… anastasiaMate»), así que la consulta devolvía uno
+o ningún ejercicio aunque la tabla dijera 106 o 143. Ahora se rodea la lista de espacios
+(`' ' || themes || ' '`) y salen todos:
+
+| Tipo | Antes | Ahora |
+|---|---|---|
+| Mate de balestra | 2 | 106 |
+| Mate de Anastasia | 1 | 143 |
+| Mate de Boden | 0 | 53 |
+| Mate de Vukovic | 0 | 1.084 |
+| Mate de cola de milano | 37 | 288 |
+| Mate árabe | 2 | 257 |
+| Mate de la coz | 45 | 3.775 |
+| Horquilla (táctica) | 22.469 | 23.919 |
+
+También se ha quitado una consulta que contaba 387.000 filas por cada tema y dejaba la pantalla de
+ejercicios colgada (ANR), y el ejercicio ahora dice el tipo por el que has entrado («Tema: Mate de
+Vukovic») en vez de una etiqueta sacada del montón.
+
 ## 0.40.0 — 6 de diciembre de 2026 · Jugar con negras, material, barras de progreso y premios
 
 - **Jugar contra Maia con blancas o negras**: al empezar una partida se elige el color; si eliges

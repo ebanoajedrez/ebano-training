@@ -225,7 +225,8 @@ object Biblioteca {
         // en orden fijo y por páginas: así se recorren TODOS los del tema, sin repetir
         val sql = buildString {
             append("SELECT fen, fen_antes, previa, moves, rating, themes, id, url FROM puzzles ")
-            append("WHERE themes LIKE ? ")
+            // se rodea de espacios: si el tema va al principio o al final de la lista, «% tema %» fallaba
+            append("WHERE (' ' || themes || ' ') LIKE ? ")
             if (conDif) append("AND dif = ? ")
             append("ORDER BY rating, id LIMIT ? OFFSET ?")
         }
@@ -257,6 +258,21 @@ object Biblioteca {
         }
     } catch (e: Exception) {
         0
+    }
+
+    /** Cuántas hay de un tema con una dificultad concreta (o todas). */
+    fun cuantasDe(contexto: Context, tema: String, dificultad: String?): Int {
+        val conDif = dificultad != null && dificultad != "todas"
+        val sql = "SELECT COUNT(*) FROM puzzles WHERE (' ' || themes || ' ') LIKE ?" +
+            if (conDif) " AND dif = ?" else ""
+        return try {
+            abrir(contexto).use { db ->
+                val args = if (conDif) arrayOf("% $tema %", dificultad!!) else arrayOf("% $tema %")
+                db.rawQuery(sql, args).use { c -> if (c.moveToFirst()) c.getInt(0) else 0 }
+            }
+        } catch (e: Exception) {
+            0
+        }
     }
 
     /** Nombre en castellano de un tema de Lichess. */

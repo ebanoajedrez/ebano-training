@@ -35,13 +35,12 @@ object Recorrido {
     }
 
     /** El total del tema, para la barra. */
-    fun total(c: Context, tema: String, dif: String?): Int {
-        val todas = Biblioteca.cuantasDe(c, tema)
-        return when (dif) {
-            "facil", "medio", "dificil" -> todas / 3   // aproximado; el exacto no hace falta para la barra
-            else -> todas
-        }
-    }
+    // el total sale de la tabla de temas (una lectura barata): contar por LIKE en 387.000 filas
+    // tardaba tanto que la pantalla de ejercicios se quedaba colgada
+    private val totales = HashMap<String, Int>()
+
+    fun total(c: Context, tema: String, dif: String?): Int =
+        totales.getOrPut(tema) { Biblioteca.cuantasDe(c, tema) }
 
     /** Del 0 al 100, para pintar la barra. */
     fun porcentaje(c: Context, tema: String, dif: String?): Int {

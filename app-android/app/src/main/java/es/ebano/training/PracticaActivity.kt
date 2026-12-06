@@ -112,7 +112,9 @@ class PracticaActivity : Activity() {
         if (p.distancia == 1) append(" Da mate en una.")
         else if (p.distancia > 1) append(" Da mate en ${p.distancia}: la app contesta y sigues tú.")
         else append(" Hay una jugada que gana: búscala.")
-        if (p.tipo.isNotEmpty()) append("\n${if (p.distancia > 0) "Patrón" else "Tema"}: ${p.tipo}.")
+        // si se ha entrado por un tipo concreto, se dice ese (el de la fila que has tocado)
+        val etiqueta = dbTema?.let { Biblioteca.nombre(it) } ?: p.tipo
+        if (etiqueta.isNotEmpty()) append("\n${if (p.distancia > 0) "Patrón" else "Tema"}: $etiqueta.")
         val tuyas = (linea.size + 1) / 2
         if (tuyas > 1) append("\nTe toca a ti ${paso / 2 + 1} de $tuyas.")
     }
@@ -171,7 +173,8 @@ class PracticaActivity : Activity() {
         val tuyas = (linea.size + 1) / 2
         pista.text = buildString {
             append("Sigue: te toca ${paso / 2 + 1} de $tuyas.")
-            if (p.tipo.isNotEmpty()) append("\n${if (p.distancia > 0) "Patrón" else "Tema"}: ${p.tipo}.")
+            val etiqueta = dbTema?.let { Biblioteca.nombre(it) } ?: p.tipo
+            if (etiqueta.isNotEmpty()) append("\n${if (p.distancia > 0) "Patrón" else "Tema"}: $etiqueta.")
         }
     }
 
