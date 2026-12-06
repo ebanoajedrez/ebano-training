@@ -132,6 +132,11 @@
     <string name="ir_a_jugada">Ir a esta jugada</string>
     <string name="subir_principal">Subir a línea principal</string>
     <string name="fusionar_jugada">Fusionar: quitar solo esta jugada</string>
+    <string name="peon_en_ultima_fila">Un peón no puede estar en la primera ni en la última fila</string>
+    <string name="bando_en_jaque">Esa posición es imposible: el bando que no mueve está en jaque</string>
+    <string name="posicion_ilegal">Esa posición no es legal</string>
+    <string name="borrar_jugada">Borrar desde esta jugada</string>
+    <string name="elegir_partida">El archivo tiene %1$d partidas. ¿Cuál abres?</string>
     <string name="borrar_desde_aqui">Borrar desde aquí</string>
     <string name="hecha_principal">Ahora esa línea es la principal</string>
     <string name="fusionadas">Jugada quitada y %1$d continuación(es) empalmadas</string>

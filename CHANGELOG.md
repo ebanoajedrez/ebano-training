@@ -3,6 +3,48 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.50.0 — 6 de diciembre de 2026 · Los fallos del informe, arreglados
+
+Esta versión cierra el informe de revisión que trajo un probador. Los cuatro bloques que se acordaron:
+
+**Lo que nota el alumno**
+- **Coronar a pieza menor**: al llegar un peón a la última fila sale la ventana con Dama, Torre, Alfil
+  o Caballo en Práctica, Jugar y Análisis. Antes siempre coronaba dama, y los 209 ejercicios de
+  «Coronar a pieza menor» no se podían resolver.
+- **Puntuación con negras**: el resultado se lee desde el lado del alumno. Jugando con negras, ganar
+  suma 4 (o 5 contra 1800+) y perder resta 2, como con blancas. El PGN pone al alumno en su color y el
+  informe de análisis ya sabe con qué lado jugaste (antes te atribuía las jugadas del rival).
+- **Contadores del día**: «partidas de hoy» cuenta de verdad (siempre marcaba 0); **fallar un ejercicio
+  ya no cuenta** como ejercicio hecho, así que el peón de «5 ejercicios» no se consigue fallando cinco
+  veces el mismo; y si cambia el día con la app abierta se cierran los contadores de ayer (antes
+  arrastraba peones, caballo, estrella y topes de puntos).
+- **Mis partidas sin copias**: la partida se guarda siempre en el mismo archivo. Antes, cada vez que la
+  pantalla pasaba a segundo plano (por ejemplo al abrir el análisis) se creaba una partida nueva.
+
+**Motor y descarga**
+- **Jugada del motor que llega tarde**: si empiezas otra partida o cambias de rival mientras piensa, su
+  jugada se descarta. Antes se aplicaba a la partida nueva y podía dejar el tablero roto.
+- **Descarga de Maia**: la huella SHA-256 de 92 MB se calcula fuera del hilo de la interfaz (congelaba
+  la app y Android podía cerrarla) y la primera descarga automática ya comprueba la huella.
+
+**Editor, PGN y análisis**
+- **El editor comprueba la posición**: peones en la primera o última fila, bando que no mueve en jaque
+  y posiciones ilegales se rechazan con un aviso (Stockfish podía colgarse con ellas).
+- **El editor guarda los enroques** en el FEN: si reyes y torres están en su sitio, la posición sale
+  con KQkq en vez de «-».
+- **PGN con varias partidas**: al importar un archivo con varias, sale la lista para elegir una. Antes
+  se mezclaban todas las cabeceras y todas las jugadas.
+- **Barra de evaluación en variantes**: se gira cuando mueven negras (salía al revés).
+- **Fuera «Fusionar»**: dejaba posiciones ilegales (tras quitar 1.e4 la línea empezaba por 1...e5). Se
+  queda «Borrar desde esta jugada», que es lo que hace falta de verdad.
+- **El análisis tarda la mitad**: no repite la evaluación de cada posición (la de después de una jugada
+  es la de antes de la siguiente).
+
+**Pruebas**: 28 tests en verde, con cinco nuevos de puntuación (blancas, negras, tablas, finales, 1800+)
+y dos de partida (coronar a caballo y PGN de varias partidas). Comprobado en el emulador: jugar con
+negras, empezar partida nueva mientras Maia piensa y coronar a caballo en un ejercicio de coronar a
+pieza menor.
+
 ## 0.40.2 — 6 de diciembre de 2026 · Barras más grandes y con el tanto por ciento
 
 - La barra de cada tipo de ejercicio pasa de 64×6 a 96×10 puntos: se ve de un vistazo.

@@ -21,6 +21,7 @@ De arriba abajo: **⚙** (ajustes, arriba a la derecha), **Jugar contra Maia**, 
 - Se mueve tocando origen y destino, o arrastrando. La jugada previa queda sombreada.
 - **⏮ ◀ ▶ ⏭** para ir al principio, atrás, adelante y al final; la lista de jugadas de abajo es
   tocable y salta a esa jugada.
+- Cuando un peón llega a la última fila sale la ventana para elegir **Dama, Torre, Alfil o Caballo**.
 - **Analizar** abre el análisis de la partida; **Compartir** genera el PGN y lo manda a donde elijas.
 
 ## Ejercicios
@@ -38,7 +39,7 @@ la barra a cero y el contador de vueltas sube. Se guarda por dónde vas: al volv
 dejaste.
 
 Al tocar un tipo pregunta la dificultad: todas, fácil (menos de 1200), medio (1200-1900) o difícil
-(más de 1900). Dentro del ejercicio:
+(más de 1900). Dentro del ejercicio, si el peón corona, elige la pieza en la ventana que sale:
 
 | Botón | Qué hace |
 |---|---|
@@ -93,9 +94,10 @@ días.
 
 - **EBANELO** empieza en 800 y nunca baja de cero.
 - **Ejercicios**: **+2** cada uno (**+1** si usas la pista) y **−2** al fallar. Ejercicios y análisis
-  juntos no pasan de **25 puntos al día**.
+  juntos no pasan de **25 puntos al día**. Un ejercicio fallado **no cuenta** como ejercicio hecho.
 - **Partidas**: ganar **+4**, o **+5** si el rival es de 1800 para arriba; tablas +2; perder −2. Los
-  finales valen una vez y media. Partidas y finales juntos no pasan de **50 puntos al día**.
+  finales valen una vez y media. Partidas y finales juntos no pasan de **50 puntos al día**. Da igual el
+  color con el que juegues: ganar suma, también con negras.
 - **Análisis**: +3.
 - **Peones del día** (3 como mucho): jugar una partida, resolver 5 ejercicios y analizar una partida.
 - **Caballo del día**: los tres peones (+5). **Estrella**: tres días seguidos con caballo (+25).

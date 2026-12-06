@@ -172,20 +172,20 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
     }
 
     /**
-     * Quita solo esta jugada y engancha sus continuaciones al padre (como empalmar la escalera):
-     * sirve para corregir una jugada mal metida sin perder lo que venía después.
+     * Quita la jugada actual y todo lo que venía detrás. Antes había un «fusionar» que enganchaba
+     * las continuaciones al padre sin mirar de quién era cada jugada: dejaba posiciones ilegales
+     * (tras quitar 1.e4, la línea empezaba por 1...e5).
      */
-    fun fusionarActual(): Int {
+    fun quitarActual(): Int {
         val nodo = actual
         if (nodo.esRaiz) return 0
         val padre = nodo.padre!!
-        val indice = padre.hijos.indexOf(nodo)
-        val continuaciones = ArrayList(nodo.hijos)
-        padre.hijos.removeAt(indice)
-        continuaciones.forEach { it.padre = padre }
-        padre.hijos.addAll(indice, continuaciones)
-        irA(if (continuaciones.isNotEmpty()) continuaciones.first() else padre)
-        return continuaciones.size
+        var quitadas = 0
+        fun contar(n: Nodo) { quitadas++; n.hijos.forEach { contar(it) } }
+        contar(nodo)
+        padre.hijos.remove(nodo)
+        irA(padre)
+        return quitadas
     }
 
     /** Convierte esta variante en la línea principal (sube al primer puesto de su padre). */

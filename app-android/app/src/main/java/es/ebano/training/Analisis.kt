@@ -51,17 +51,22 @@ class Analisis(private val partida: Partida, private val motor: MotorStockfish) 
         val evaluaciones = ArrayList<Int>()
         var evalInicial = 0
 
+        // la evaluación de después de una jugada es la de antes de la siguiente: se guarda y se
+        // reutiliza, así el análisis tarda la mitad
+        var anterior: MotorStockfish.Evaluacion? = null
         for ((i, nodo) in linea.withIndex()) {
             progreso(i, total)
             val tablero = tableroAntes(nodo)
             val fen = tablero.fen
-            val antes = motor.evaluar(fen)
+            val antes = anterior ?: motor.evaluar(fen)
+            anterior = null
             val cpAntes = antes.cp ?: 0
             if (i == 0) evalInicial = if (tablero.sideToMove == Side.WHITE) cpAntes else -cpAntes
 
             val antesBoard = Board().apply { loadFromFen(fen) }
             tablero.doMove(nodo.jugada!!)
             val despues = motor.evaluar(tablero.fen)
+            anterior = despues
             val cpDespuesRival = despues.cp ?: 0
             val cpDespues = -cpDespuesRival
             // evaluación después de la jugada, desde el punto de vista de las blancas

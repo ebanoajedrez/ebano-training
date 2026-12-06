@@ -133,7 +133,19 @@ class AnalisisActivity : Activity() {
 
     /** El alumno mueve en el tablero: se crea una variante y se evalúa. */
     private fun jugarLibre(desde: com.github.bhlangonijr.chesslib.Square, hasta: com.github.bhlangonijr.chesslib.Square) {
-        val nodo = partida.jugarDesdeHasta(desde, hasta) ?: return
+        if (partida.necesitaPromocion(desde, hasta)) {
+            Promocion.preguntar(this, partida.turno) { pieza -> jugarLibreCon(desde, hasta, pieza) }
+            return
+        }
+        jugarLibreCon(desde, hasta, null)
+    }
+
+    private fun jugarLibreCon(
+        desde: com.github.bhlangonijr.chesslib.Square,
+        hasta: com.github.bhlangonijr.chesslib.Square,
+        corona: com.github.bhlangonijr.chesslib.Piece?
+    ) {
+        val nodo = partida.jugarDesdeHasta(desde, hasta, corona) ?: return
         Sonidos.jugada(partida.board, nodo.san, nodo.jugada)
         cpLibre = null
         mejorLibre = null
@@ -155,7 +167,8 @@ class AnalisisActivity : Activity() {
                 runOnUiThread {
                     pensandoLibre = false
                     if (partida.fen == fen) {       // si no te has movido entretanto
-                        cpLibre = ev.cp
+                        // el motor da la nota desde el lado que mueve: con negras hay que girarla
+                        cpLibre = if (partida.turno == Side.WHITE) ev.cp else ev.cp?.let { -it }
                         mejorLibre = ev.mejor
                         refrescar()
                     }

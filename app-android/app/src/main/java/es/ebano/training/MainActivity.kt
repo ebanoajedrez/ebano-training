@@ -165,6 +165,9 @@ class MainActivity : Activity() {
                 },
                 cancelado = { cancelar }
             )
+            // la huella de 92 MB se calcula aquí, en segundo plano; en el hilo de la interfaz
+            // dejaba la app congelada unos segundos (y Android podía cerrarla)
+            val huella = fichero?.let { Descargas.sha256(it) } ?: ""
             runOnUiThread {
                 descargando = false
                 dialogo.dismiss()
@@ -175,7 +178,6 @@ class MainActivity : Activity() {
                     ).show()
                     return@runOnUiThread
                 }
-                val huella = Descargas.sha256(fichero)
                 if (remoto.sha256.isNotEmpty() && huella.isNotEmpty() && huella != remoto.sha256) {
                     fichero.delete()
                     android.widget.Toast.makeText(

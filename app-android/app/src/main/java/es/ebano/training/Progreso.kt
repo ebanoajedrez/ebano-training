@@ -64,7 +64,7 @@ object Progreso {
             fecha = delDia,
             peones = if (mismoDia) p.getInt("peones", 0) else 0,
             caballo = mismoDia && p.getBoolean("caballo", false),
-            estrella = p.getBoolean("estrella_hoy", false),
+            estrella = mismoDia && p.getBoolean("estrella_hoy", false),
             minutos = if (mismoDia) p.getInt("minutos", 0) else 0,
             extras = if (mismoDia) p.getInt("extras", 0) else 0,
             partidas = if (mismoDia) p.getInt("partidas_hoy", 0) else 0,
@@ -97,30 +97,59 @@ object Progreso {
         return avanzarEjerciciosDelDia(c)
     }
 
-    /** Ejercicio fallado: resta poco, para que se pueda seguir entrenando. */
+    /**
+     * Ejercicio fallado: resta poco, para que se pueda seguir entrenando, y NO cuenta como ejercicio
+     * hecho (si no, el peón de «5 ejercicios» se consigue fallando cinco veces el mismo).
+     */
     fun ejercicioFallado(c: Context) {
         sumar(c, -2, "ejercicio fallado")
         prefs(c).edit().putInt("total_ejercicios", totalEjercicios(c) + 1).apply()
-        avanzarEjerciciosDelDia(c)
     }
 
     /**
      * Partida terminada. El alumno juega con blancas en esta app, así que «1-0» es victoria,
      * «0-1» derrota (resta poco) y las tablas suman un poco. Los finales valen más.
      */
-    fun partidaTerminada(c: Context, resultado: String, eloRival: Int, esFinal: Boolean): Premio? {
-        // ganar vale 4 puntos, o 5 si el rival es de 1800 para arriba
+    /**
+     * Los puntos de una partida, vistos desde el lado del alumno: con negras, ganar es «0-1».
+     * Ganar vale 4, o 5 si el rival es de 1800 para arriba; tablas 2; perder resta 2. Los finales
+     * valen una vez y media.
+     */
+    fun puntosDePartida(
+        resultado: String,
+        ladoAlumno: com.github.bhlangonijr.chesslib.Side,
+        eloRival: Int,
+        esFinal: Boolean
+    ): Int {
+        val gano = (resultado.startsWith("1-0") && ladoAlumno == com.github.bhlangonijr.chesslib.Side.WHITE) ||
+            (resultado.startsWith("0-1") && ladoAlumno == com.github.bhlangonijr.chesslib.Side.BLACK)
+        val perdio = (resultado.startsWith("0-1") && ladoAlumno == com.github.bhlangonijr.chesslib.Side.WHITE) ||
+            (resultado.startsWith("1-0") && ladoAlumno == com.github.bhlangonijr.chesslib.Side.BLACK)
         val puntos = when {
             resultado.startsWith("1/2") -> 2
-            resultado.startsWith("1-0") -> if (eloRival >= 1800) 5 else 4
-            resultado.startsWith("0-1") -> -2
+            gano -> if (eloRival >= 1800) 5 else 4
+            perdio -> -2
             else -> 0
         }
-        val ajuste = if (esFinal) puntos * 3 / 2 else puntos
+        return if (esFinal) puntos * 3 / 2 else puntos
+    }
+
+    fun partidaTerminada(
+        c: Context,
+        resultado: String,
+        eloRival: Int,
+        esFinal: Boolean,
+        ladoAlumno: com.github.bhlangonijr.chesslib.Side =
+            com.github.bhlangonijr.chesslib.Side.WHITE
+    ): Premio? {
+        val ajuste = puntosDePartida(resultado, ladoAlumno, eloRival, esFinal)
         if (ajuste != 0) {
             sumarConTope(c, ajuste, "puntos_partidas_hoy", MAX_PARTIDAS_DIA, "partida")
         }
-        prefs(c).edit().putInt("total_partidas", totalPartidas(c) + 1).apply()
+        prefs(c).edit()
+            .putInt("total_partidas", totalPartidas(c) + 1)
+            .putInt("partidas_hoy", hoy(c).partidas + 1)   // «partidas de hoy» se quedaba en 0
+            .apply()
         return darPeon(c, 1)   // jugar una partida ya cuenta como actividad del día
     }
 
@@ -218,6 +247,8 @@ object Progreso {
     fun minutosHoy(c: Context): Int = hoy(c).minutos
 
     fun sumarMinuto(c: Context) {
+        // si ha cambiado el día con la app abierta, primero se cierra el día anterior
+        empezarDia(c)
         val p = prefs(c).edit()
         val hoy = hoy(c)
         p.putInt("minutos", hoy.minutos + 1)

@@ -31,6 +31,8 @@ class JugarActivity : Activity() {
     private var modelo: File? = null
     private var elo = 1500
     private var pensando = false
+    private var archivoPartida: java.io.File? = null   // la partida se guarda siempre en el mismo fichero
+    private var generacion = 0                        // sube al empezar partida: descarta jugadas viejas
     private var retardoMs = 1500L     // pausa "humana" antes de mover
     private val io = Executors.newSingleThreadExecutor()
     private val store by lazy { GameStore(this) }
@@ -172,7 +174,15 @@ class JugarActivity : Activity() {
     private fun jugadaHumana(desde: Square, hasta: Square) {
         if (pensando) return
         if (partida.turno != ladoHumano) return
-        val nodo = partida.jugarDesdeHasta(desde, hasta) ?: return
+        if (partida.necesitaPromocion(desde, hasta)) {
+            Promocion.preguntar(this, partida.turno) { pieza -> jugarConCorona(desde, hasta, pieza) }
+            return
+        }
+        jugarConCorona(desde, hasta, null)
+    }
+
+    private fun jugarConCorona(desde: Square, hasta: Square, corona: com.github.bhlangonijr.chesslib.Piece?) {
+        val nodo = partida.jugarDesdeHasta(desde, hasta, corona) ?: return
         Sonidos.jugada(partida.board, nodo.san, nodo.jugada)
         refrescar()
         responder()
@@ -186,6 +196,8 @@ class JugarActivity : Activity() {
         if (esSF && exacto == null) return
         if (!esSF && m == null) return
         pensando = true
+        val miGeneracion = generacion
+        val tableroDeEsta = partida
         estado.text = if (esSF) "Stockfish piensa…" else "Maia piensa…"
         val inicio = System.currentTimeMillis()
         // Maia espera como un humano; Stockfish, solo un instante
@@ -208,6 +220,8 @@ class JugarActivity : Activity() {
             val falta = espera - transcurrido
             if (falta > 0) Thread.sleep(falta)
             runOnUiThread {
+                // si mientras pensaba se ha empezado otra partida o cambiado de rival, se tira
+                if (miGeneracion != generacion || tableroDeEsta !== partida) return@runOnUiThread
                 pensando = false
                 if (movida != null) {
                     // el SAN hay que calcularlo ANTES de mover, o el sonido sale mal
@@ -237,9 +251,11 @@ class JugarActivity : Activity() {
         // primera jugada: se elige color; si ya hay jugadas, se pregunta antes de empezar otra
         elegirColor { color ->
             if (partida.profundidad > 0) guardar()
+            generacion++                 // lo que estuviera pensando el motor ya no vale
+            pensando = false
+            archivoPartida = null
             partida = Partida(fenInicial)
             tablero.sesion = partida
-            pensando = false
             yaOfrecido = false
             ladoHumano = color
             tablero.girado = color == Side.BLACK
@@ -322,7 +338,7 @@ class JugarActivity : Activity() {
             yaOfrecido = true
             // la partida cuenta para el EBANELO y para el peón del día
             val premio = Progreso.partidaTerminada(
-                this, partida.resultado(), elo, intent.getStringExtra("fen") != null
+                this, partida.resultado(), elo, intent.getStringExtra("fen") != null, ladoHumano
             )
             Premios.mostrar(this, premio)
             AlertDialog.Builder(this)
@@ -354,12 +370,26 @@ class JugarActivity : Activity() {
         title = titulo ?: "${nombreOponente()} $elo"
     }
 
-    private fun guardar() {
-        val cab = linkedMapOf(
-            "White" to Perfil.nombreOAlumno(this), "Black" to "${nombreOponente()} $elo", "Event" to "Entrenamiento"
+    /** Cabeceras del PGN con el alumno en el color que le toca. */
+    private fun cabeceras(): LinkedHashMap<String, String> {
+        val yo = Perfil.nombreOAlumno(this)
+        val rival = "${nombreOponente()} $elo"
+        return linkedMapOf(
+            "White" to (if (ladoHumano == Side.WHITE) yo else rival),
+            "Black" to (if (ladoHumano == Side.WHITE) rival else yo),
+            "Event" to "Entrenamiento"
         )
-        val pgn = Pgn.construir(partida, cab)
-        store.guardar(store.nombreNuevo(Perfil.nombreOAlumno(this), "${nombreOponente()} $elo"), pgn)
+    }
+
+    /** Guarda la partida. Siempre en el mismo archivo: antes, cada vez que la pantalla pasaba a
+     *  segundo plano se creaba un fichero nuevo y «Mis partidas» se llenaba de copias. */
+    private fun guardar() {
+        val pgn = Pgn.construir(partida, cabeceras())
+        val fichero = archivoPartida
+        if (fichero != null && fichero.exists()) fichero.writeText(pgn)
+        else archivoPartida = store.guardar(
+            store.nombreNuevo(Perfil.nombreOAlumno(this), "${nombreOponente()} $elo"), pgn
+        )
     }
 
     private fun analizar() {
@@ -367,18 +397,18 @@ class JugarActivity : Activity() {
             aviso("Todavía no hay jugadas")
             return
         }
-        val cab = linkedMapOf("White" to Perfil.nombreOAlumno(this), "Black" to "${nombreOponente()} $elo", "Event" to "Entrenamiento")
         val i = Intent(this, AnalisisActivity::class.java)
-        i.putExtra("pgn", Pgn.construir(partida, cab))
+        i.putExtra("pgn", Pgn.construir(partida, cabeceras()))
+        // el informe tiene que saber con qué color jugaste, o te atribuye las jugadas del rival
+        i.putExtra("jugador", if (ladoHumano == Side.BLACK) "black" else "white")
         startActivity(i)
     }
 
     private fun compartir() {
         if (partida.lineaPrincipal.isEmpty()) return
-        val cab = linkedMapOf("White" to Perfil.nombreOAlumno(this), "Black" to "${nombreOponente()} $elo", "Event" to "Entrenamiento")
         val i = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
-            putExtra(Intent.EXTRA_TEXT, Pgn.construir(partida, cab))
+            putExtra(Intent.EXTRA_TEXT, Pgn.construir(partida, cabeceras()))
         }
         startActivity(Intent.createChooser(i, "Compartir PGN con…"))
     }

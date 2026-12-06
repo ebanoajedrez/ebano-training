@@ -112,14 +112,14 @@ class PartidaTest {
     }
 
     @Test
-    fun `fusionar quita la jugada y empalma lo que venia detras`() {
+    fun `quitar una jugada borra lo que venia detras y deja la linea legal`() {
         val p = con(Square.E2 to Square.E4, Square.E7 to Square.E5, Square.G1 to Square.F3)
         p.irARaiz()
         p.adelante()                                  // situados en 1.e4
         assertEquals("e4", p.actual.san)
-        assertEquals(1, p.fusionarActual())           // e4 desaparece, e5 sube a su sitio
-        assertEquals(listOf("e5", "Nf3"), p.lineaPrincipal.map { it.san })
-        assertEquals("e5", p.actual.san)
+        assertEquals(3, p.quitarActual())             // e4, e5 y Nf3
+        assertTrue(p.lineaPrincipal.isEmpty())        // se queda en la posición inicial
+        assertTrue(p.board.legalMoves().isNotEmpty()) // el tablero sigue siendo legal
     }
 
     @Test
@@ -185,5 +185,42 @@ class PartidaTest {
         ).forEach { (d, h) -> assertNotNull(p.jugarDesdeHasta(d, h)) }
         assertTrue(p.acabada)
         assertEquals("1-0", p.resultado())
+    }
+
+    @Test
+    fun `se puede coronar a caballo y no siempre sale dama`() {
+        // rey blanco, peón a punto de coronar, rey negro lejos
+        val p = Partida("8/4P3/8/8/8/8/8/K6k w - - 0 1")
+        assertTrue(p.necesitaPromocion(Square.E7, Square.E8))
+        val nodo = p.jugarDesdeHasta(Square.E7, Square.E8, Piece.WHITE_KNIGHT)
+        assertNotNull(nodo)
+        assertEquals("e8=N", nodo!!.san)
+        // sin decir la pieza, se corona dama (comportamiento de siempre)
+        val p2 = Partida("8/4P3/8/8/8/8/8/K6k w - - 0 1")
+        assertEquals("e8=Q", p2.jugarDesdeHasta(Square.E7, Square.E8)!!.san)
+    }
+
+    @Test
+    fun `un PGN con dos partidas se puede leer por separado`() {
+        val texto = """
+            [Event "Primera"]
+            [White "Ana"]
+            [Black "Luis"]
+
+            1. e4 e5 2. Nf3 1-0
+
+            [Event "Segunda"]
+            [White "Marta"]
+            [Black "Paco"]
+
+            1. d4 d5 1/2-1/2
+        """.trimIndent()
+        val partidas = Pgn.leerTodas(texto)
+        assertEquals(2, partidas.size)
+        assertEquals("Ana", partidas[0].cabeceras["White"])
+        assertEquals("Marta", partidas[1].cabeceras["White"])
+        assertEquals(listOf("e4", "e5", "Nf3"), partidas[0].tokens)
+        assertEquals(listOf("d4", "d5"), partidas[1].tokens)
+        assertEquals("1/2-1/2", partidas[1].resultado)
     }
 }

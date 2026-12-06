@@ -120,7 +120,6 @@ class BoardActivity : Activity() {
         if (nodo.padre != null && nodo.padre!!.hijos.firstOrNull() !== nodo) {
             opciones.add(getString(R.string.subir_principal))
         }
-        if (nodo.hijos.isNotEmpty()) opciones.add(getString(R.string.fusionar_jugada))
         opciones.add(getString(R.string.borrar_desde_aqui))
 
         AlertDialog.Builder(this)
@@ -136,12 +135,6 @@ class BoardActivity : Activity() {
                         refrescar()
                         aviso(getString(R.string.hecha_principal))
                     }
-                    getString(R.string.fusionar_jugada) -> {
-                        partida.irA(nodo)
-                        val n = partida.fusionarActual()
-                        refrescar()
-                        aviso(getString(R.string.fusionadas, n))
-                    }
                     else -> confirmarBorradoEn(nodo)
                 }
             }
@@ -149,10 +142,29 @@ class BoardActivity : Activity() {
     }
 
     private fun importarTexto(texto: String) {
-        val leido = Pgn.leer(texto) ?: run {
+        val partidas = Pgn.leerTodas(texto)
+        if (partidas.isEmpty()) {
             aviso("Ese archivo no parece un PGN")
             return
         }
+        if (partidas.size == 1) {
+            abrir(partidas[0])
+            return
+        }
+        // varias partidas en el mismo archivo: se elige una (antes se mezclaban todas)
+        val titulos = partidas.mapIndexed { i, p ->
+            val b = p.cabeceras["White"].orEmpty().ifBlank { "?" }
+            val n = p.cabeceras["Black"].orEmpty().ifBlank { "?" }
+            "${i + 1}. $b – $n"
+        }.toTypedArray()
+        AlertDialog.Builder(this)
+            .setTitle(getString(R.string.elegir_partida, partidas.size))
+            .setItems(titulos) { _, i -> abrir(partidas[i]) }
+            .setNegativeButton("Cancelar", null)
+            .show()
+    }
+
+    private fun abrir(leido: Pgn.Leido) {
         cabeceras.putAll(leido.cabeceras)
         // si el PGN empieza en una posición montada (FEN), se respeta
         leido.cabeceras["FEN"]?.let { fen ->

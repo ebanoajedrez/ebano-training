@@ -64,6 +64,22 @@ object Pgn {
         return sb.toString()
     }
 
+    /** Un PGN puede traer varias partidas: se separan por la cabecera [Event]. */
+    fun leerTodas(texto: String): List<Leido> {
+        val trozos = ArrayList<String>()
+        val sb = StringBuilder()
+        for (linea in texto.lines()) {
+            if (linea.trimStart().startsWith("[Event ") && sb.isNotBlank()) {
+                trozos.add(sb.toString())
+                sb.setLength(0)
+            }
+            sb.append(linea).append('\n')
+        }
+        if (sb.isNotBlank()) trozos.add(sb.toString())
+        val salida = trozos.mapNotNull { leer(it) }
+        return if (salida.isEmpty()) listOfNotNull(leer(texto)) else salida
+    }
+
     fun leer(texto: String): Leido? {
         val cabeceras = LinkedHashMap<String, String>()
         CABECERA.findAll(texto).forEach { cabeceras[it.groupValues[1]] = it.groupValues[2] }

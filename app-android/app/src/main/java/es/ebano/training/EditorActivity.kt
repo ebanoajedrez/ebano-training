@@ -152,6 +152,11 @@ class EditorActivity : Activity() {
             Toast.makeText(this, getString(R.string.faltan_reyes), Toast.LENGTH_LONG).show()
             return
         }
+        // Stockfish puede colgarse con posiciones imposibles: se comprueban antes de empezar
+        problemaDeLaPosicion(fenActual())?.let { motivo ->
+            Toast.makeText(this, motivo, Toast.LENGTH_LONG).show()
+            return
+        }
         val i = Intent(this, JugarActivity::class.java)
         i.putExtra("fen", fenActual())
         i.putExtra("titulo", "Posición propia")
@@ -179,8 +184,48 @@ class EditorActivity : Activity() {
             if (fila > 0) sb.append('/')
         }
         sb.append(if (blancasMueven) " w " else " b ")
-        sb.append("- - 0 1")
+        sb.append(enroques()).append(" - 0 1")
         return sb.toString()
+    }
+
+    /** Derechos de enroque según dónde estén reyes y torres (antes salía siempre «-»). */
+    private fun enroques(): String {
+        val sb = StringBuilder()
+        val reyBlanco = piezas.entries.firstOrNull {
+            it.value == Piece.WHITE_KING
+        }?.key
+        if (reyBlanco == Square.E1) {
+            if (piezas[Square.H1] == Piece.WHITE_ROOK) sb.append('K')
+            if (piezas[Square.A1] == Piece.WHITE_ROOK) sb.append('Q')
+        }
+        val reyNegro = piezas.entries.firstOrNull { it.value == Piece.BLACK_KING }?.key
+        if (reyNegro == Square.E8) {
+            if (piezas[Square.H8] == Piece.BLACK_ROOK) sb.append('k')
+            if (piezas[Square.A8] == Piece.BLACK_ROOK) sb.append('q')
+        }
+        return if (sb.isEmpty()) "-" else sb.toString()
+    }
+
+    /** Null si la posición es válida; si no, el motivo para el aviso. */
+    private fun problemaDeLaPosicion(fen: String): String? {
+        // peones en la primera o en la última fila
+        for ((sq, p) in piezas) {
+            if (p.pieceType == PieceType.PAWN && (sq.rank == com.github.bhlangonijr.chesslib.Rank.RANK_1 ||
+                    sq.rank == com.github.bhlangonijr.chesslib.Rank.RANK_8)
+            ) {
+                return getString(R.string.peon_en_ultima_fila)
+            }
+        }
+        // el bando que no mueve no puede estar en jaque
+        val campos = fen.split(" ").toMutableList()
+        campos[1] = if (campos[1] == "w") "b" else "w"
+        val girada = campos.joinToString(" ")
+        return try {
+            val b = com.github.bhlangonijr.chesslib.Board().apply { loadFromFen(girada) }
+            if (b.isKingAttacked) getString(R.string.bando_en_jaque) else null
+        } catch (e: Exception) {
+            getString(R.string.posicion_ilegal)
+        }
     }
 
     private fun letra(p: Piece): Char {

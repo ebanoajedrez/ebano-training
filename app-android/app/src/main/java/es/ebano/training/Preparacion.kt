@@ -37,6 +37,18 @@ object Preparacion {
      * Descarga seguida de lo que falte. `progreso` recibe el texto de la tarea y el avance;
      * `fin` recibe cuántas fallaron. Se llama desde un hilo de fondo.
      */
+    /** Comprueba la huella SHA-256 del archivo descargado (antes no se miraba en la primera vez). */
+    private fun comprobado(remoto: Modelos.Remoto, f: java.io.File?): Boolean {
+        if (f == null) return false
+        if (remoto.sha256.isEmpty()) return true
+        val huella = Descargas.sha256(f)
+        if (huella.isNotEmpty() && huella != remoto.sha256) {
+            f.delete()
+            return false
+        }
+        return true
+    }
+
     fun ejecutar(
         context: Context,
         progreso: (texto: String, hecho: Long, total: Long) -> Unit,
@@ -51,7 +63,7 @@ object Preparacion {
                 remoto.url, destino, remoto.bytes,
                 progreso = { h, t -> progreso("Maia 23M", h, t) }
             )
-            if (f == null) fallos++
+            if (!comprobado(remoto, f)) fallos++
         }
 
         if (Modelos.red(context) == null) {
@@ -61,7 +73,7 @@ object Preparacion {
                 remoto.url, destino, remoto.bytes,
                 progreso = { h, t -> progreso("Análisis (Stockfish)", h, t) }
             )
-            if (f == null) fallos++
+            if (!comprobado(remoto, f)) fallos++
         }
 
         if (!Biblioteca.existe(context)) {

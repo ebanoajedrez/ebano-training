@@ -121,8 +121,17 @@ class PracticaActivity : Activity() {
 
     private fun jugadaHumana(desde: Square, hasta: Square) {
         if (bloqueado || resuelto) return
+        if (partida.necesitaPromocion(desde, hasta)) {
+            Promocion.preguntar(this, partida.turno) { pieza -> jugarConCorona(desde, hasta, pieza) }
+            return
+        }
+        jugarConCorona(desde, hasta, null)
+    }
+
+    private fun jugarConCorona(desde: Square, hasta: Square, corona: com.github.bhlangonijr.chesslib.Piece?) {
+        if (bloqueado || resuelto) return
         val antes = partida.fen
-        val nodo = partida.jugarDesdeHasta(desde, hasta) ?: return
+        val nodo = partida.jugarDesdeHasta(desde, hasta, corona) ?: return
         tablero.limpiarFlechas()
         tablero.pista = null
         tablero.invalidate()
