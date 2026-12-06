@@ -3,6 +3,13 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.50.4 — 6 de diciembre de 2026 · El color se pregunta al entrar
+
+- Al entrar en **Jugar con Maia** sale directamente el recuadro «¿Con qué color juegas?» con blancas o
+  negras. Antes solo salía al pulsar «Nueva partida».
+- Si se entra desde un ejercicio, un final o una posición montada, no pregunta: el color lo manda la
+  posición.
+
 ## 0.50.3 — 6 de diciembre de 2026 · Pasar de ejercicio solo cuenta si estaba resuelto
 
 - El botón **Siguiente** ya no apunta el avance por el mero hecho de pasar: la barra y el tanto por

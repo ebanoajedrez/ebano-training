@@ -86,6 +86,22 @@ class JugarActivity : Activity() {
         }
         cargarMotor()
         refrescar()
+
+        // al entrar a jugar se pregunta el color: blancas o negras (si no venimos de una posición montada)
+        if (intent.getStringExtra("fen") == null) {
+            window.decorView.postDelayed({ if (!isFinishing) pedirColorAlEntrar() }, 350)
+        }
+    }
+
+    /** El recuadro de blancas o negras al empezar. */
+    private fun pedirColorAlEntrar() {
+        if (partida.profundidad > 0 || pensando) return
+        elegirColor { color ->
+            ladoHumano = color
+            tablero.girado = color == Side.BLACK
+            refrescar()
+            if (partida.turno != ladoHumano) responder()
+        }
     }
 
     private fun cargarMotor() {
