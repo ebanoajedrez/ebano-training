@@ -48,4 +48,15 @@ object Recorrido {
         if (t <= 0) return 0
         return (100 * hechas(c, tema, dif) / t).coerceIn(0, 100)
     }
+
+    /** El tanto por ciento con decimales (0,34), para escribirlo encima de la barra. */
+    fun porcentajeFino(c: Context, tema: String, dif: String?): Double {
+        val t = total(c, tema, dif)
+        if (t <= 0) return 0.0
+        return 100.0 * hechas(c, tema, dif) / t
+    }
+
+    /** «0,34 %» con coma decimal, como se escribe en castellano. */
+    fun textoPorcentaje(c: Context, tema: String, dif: String?): String =
+        String.format(java.util.Locale("es", "ES"), "%.2f %%", porcentajeFino(c, tema, dif))
 }

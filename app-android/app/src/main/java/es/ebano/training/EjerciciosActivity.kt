@@ -99,6 +99,7 @@ class EjerciciosActivity : Activity() {
         filaAccion(
             titulo, pie,
             progreso = Recorrido.porcentaje(this, tema, "todas"),
+            porcentaje = Recorrido.textoPorcentaje(this, tema, "todas"),
             vueltas = Recorrido.vueltas(this, tema, "todas")
         ) { elegirNivel(tema, titulo) }
     }
@@ -107,6 +108,7 @@ class EjerciciosActivity : Activity() {
         titulo: String,
         pie: String,
         progreso: Int = -1,
+        porcentaje: String = "",
         vueltas: Int = 0,
         alTocar: () -> Unit
     ) {
@@ -139,7 +141,19 @@ class EjerciciosActivity : Activity() {
                     setPadding(0, 0, dp(6), 0)
                 })
             }
-            caja.addView(android.widget.ProgressBar(
+            // encima de la barra, el tanto por ciento con dos decimales (0,34 %)
+            val columna = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                gravity = android.view.Gravity.CENTER_HORIZONTAL
+                layoutParams = LinearLayout.LayoutParams(dp(96), LinearLayout.LayoutParams.WRAP_CONTENT)
+            }
+            columna.addView(TextView(this).apply {
+                text = porcentaje
+                setTextColor(getColor(R.color.texto_suave))
+                textSize = 10f
+                gravity = android.view.Gravity.CENTER
+            })
+            columna.addView(android.widget.ProgressBar(
                 this, null, android.R.attr.progressBarStyleHorizontal
             ).apply {
                 max = 100
@@ -150,10 +164,11 @@ class EjerciciosActivity : Activity() {
                 backgroundTintList = android.content.res.ColorStateList.valueOf(
                     getColor(R.color.borde)
                 )
-                layoutParams = LinearLayout.LayoutParams(dp(64), dp(6)).apply {
-                    gravity = android.view.Gravity.CENTER_VERTICAL
-                }
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT, dp(10)
+                )
             })
+            caja.addView(columna)
             caja.addView(TextView(this).apply {
                 text = "  "
                 textSize = 4f

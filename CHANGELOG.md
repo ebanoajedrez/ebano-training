@@ -3,6 +3,12 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.40.2 — 6 de diciembre de 2026 · Barras más grandes y con el tanto por ciento
+
+- La barra de cada tipo de ejercicio pasa de 64×6 a 96×10 puntos: se ve de un vistazo.
+- Encima de la barra, el **tanto por ciento hecho con dos decimales** y coma castellana: «0,34 %»,
+  «33,96 %». Así se nota el avance incluso en los tipos grandes (Mate de Vukovic, 1.084 posiciones).
+
 ## 0.40.1 — 6 de diciembre de 2026 · Arreglados los tipos de mate que no cargaban
 
 El fallo estaba en la consulta, no en la biblioteca. Los temas se buscaban con `themes LIKE '% tema %'`,
