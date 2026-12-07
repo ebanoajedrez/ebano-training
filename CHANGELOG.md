@@ -3,6 +3,37 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.61.0 — 7 de diciembre de 2026 · Datos en GitHub, descarga reanudable y catálogo del club
+
+**Los 300 MB salen de Drive**
+- Los modelos de Maia (23M y 5M), la red de Stockfish y la biblioteca de ejercicios están publicados
+  como adjuntos del release **`datos-v1`** del repositorio: hasta 2 GB por fichero y sin cuotas ni
+  límites por IP. La app los pide a
+  `https://github.com/ebanoajedrez/ebano-training/releases/download/datos-v1/<archivo>`.
+- La biblioteca deja de depender de un enlace de Google Drive que se cerraba solo.
+
+**Descarga pensada para el móvil del club**
+- Se comprueba el **espacio libre** antes de empezar (con un 10 % de margen).
+- Se baja sobre `<archivo>.part` y, si se corta el wifi, **se reanuda con la cabecera Range** donde se
+  quedó; si el servidor no admite rangos, se empieza de cero sin dejar basura.
+- Se verifica el **SHA-256 antes de renombrar**: si no cuadra, no queda un archivo malo con nombre bueno.
+- Tres tests nuevos con un servidor local: descarga entera, reanudación desde medio archivo y huella
+  incorrecta.
+
+**Catálogo vivo del club**
+- Carpeta `catalogo-club/aprende/` y script `tools/actualizar_catalogo.py`, que genera
+  `catalogo-club/catalogo.json` (id, título, versión, bytes, sha256 y URL en raw.githubusercontent).
+- En Aprende, botón **«Buscar nuevos del club ↻»**: compara versión con lo que ya hay en el teléfono y
+  se baja solo lo nuevo o actualizado, sin publicar APK.
+- Probado en el emulador: el pack de ejemplo «Mates básicos del club» (2 capítulos) entró a la lista en
+  un toque.
+
+**Repositorio**
+- GitHub Actions: `./gradlew :app:testDebugUnitTest` en cada push y regeneración del catálogo cuando
+  cambian los PGN del club.
+- Comprobado que el APK `arm64` no lleva ninguna librería `x86_64` dentro (los splits por ABI ya lo
+  hacían; 0 ficheros de emulador en el APK de móvil).
+
 ## 0.60.0 — 6 de diciembre de 2026 · EBANELO sobre el Elo FIDE, rangos, medallas y escudo
 
 **Base del EBANELO**

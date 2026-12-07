@@ -126,6 +126,16 @@ Hay una guía para quien va a testearla, con la lista de lo que conviene probar 
 fallos: **[PROBADORES.md](PROBADORES.md)**. Para repartirla en el club, el QR y el cartel están en
 `difusion/`.
 
+## Ficheros grandes y catálogo del club
+
+Los ~300 MB que necesita la app (Maia 23M y 5M, red de Stockfish y la biblioteca de 387.000 ejercicios)
+están como adjuntos del release **`datos-v1`** de este repositorio. La app los baja sola la primera vez,
+reanudando si se corta la conexión y comprobando el SHA-256 antes de dar el archivo por bueno.
+
+Los estudios que el club quiera añadir sin publicar una versión nueva van en `catalogo-club/aprende/`
+(un `.pgn` por pack). `tools/actualizar_catalogo.py` genera `catalogo-club/catalogo.json` (lo hace solo
+GitHub Actions al subir un PGN) y la app los encuentra con **Aprende → Buscar nuevos del club ↻**.
+
 ## Licencia
 
 [GNU Affero General Public License v3.0](LICENSE). Puedes usarla, copiarla, modificarla y
