@@ -93,15 +93,23 @@ La tarjeta de la portada (justo debajo del título) enseña tu **EBANELO** y los
 tocarla se abre *Tu progreso*, con el máximo, las estrellas, la racha, el tiempo de hoy y los últimos
 días.
 
-- **EBANELO** empieza en 800 y nunca baja de cero.
+- **EBANELO** empieza en **1000**, o en tu **Elo FIDE** si lo pones en Ajustes (clásico; si no,
+  rápido; si no, blitz). Nunca baja de cero, y gana **rango**: Canterano → Tercera → Segunda →
+  Primera → Preferente → Maestro Ébano.
 - **Ejercicios**: **+2** cada uno (**+1** si usas la pista) y **−2** al fallar. Ejercicios y análisis
   juntos no pasan de **25 puntos al día**. Un ejercicio fallado **no cuenta** como ejercicio hecho.
+  Si el ejercicio es **mucho más fácil que tu nivel** cuenta la mitad o nada: para subir hay que
+  resolver cosas de tu altura.
 - **Partidas**: ganar **+4**, o **+5** si el rival es de 1800 para arriba; tablas +2; perder −2. Los
   finales valen una vez y media. Partidas y finales juntos no pasan de **50 puntos al día**. Da igual el
   color con el que juegues: ganar suma, también con negras.
 - **Análisis**: +3.
 - **Peones del día** (3 como mucho): jugar una partida, resolver 5 ejercicios y analizar una partida.
 - **Caballo del día**: los tres peones (+5). **Estrella**: tres días seguidos con caballo (+25).
+- **Escudo de torneo** 🛡: analizar una partida tuya da un escudo que protege la racha del día que no
+  puedas entrenar (los sábados de competición). Se ve en «Tu progreso».
+- **Medallas**: *Cero colgadas*, *Maestro de torres* (10 finales) y *Autocrítica* (analizar una
+  derrota). Salen en «Tu progreso».
 - Cuando ganas un peón, el caballo o una estrella sale una **ventana** con el dibujo y lo que te queda
   para el siguiente premio.
 - **Una hora y basta**: al llegar a 60 minutos con la app abierta sale una pantalla que invita a

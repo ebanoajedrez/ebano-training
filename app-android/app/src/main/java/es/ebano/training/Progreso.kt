@@ -19,7 +19,7 @@ import java.util.Locale
  */
 object Progreso {
 
-    const val EBANELO_INICIAL = 800
+    const val EBANELO_INICIAL = 1000
     const val MAX_EJERCICIOS_DIA = 25      // tope de puntos por ejercicios y análisis
     const val MAX_PARTIDAS_DIA = 50        // tope de puntos por partidas y finales
     const val MINUTOS_LIMITE = 60
@@ -48,7 +48,96 @@ object Progreso {
 
     private fun prefs(c: Context) = c.getSharedPreferences(FICHERO, Context.MODE_PRIVATE)
 
-    fun ebanelo(c: Context): Int = prefs(c).getInt("ebanelo", EBANELO_INICIAL)
+    /**
+     * La base del EBANELO: el Elo FIDE del alumno si lo hay (clásico; si no, rápido; si no, blitz) y
+     * 1000 si no tiene ficha o no tiene Elo publicado.
+     */
+    fun baseDesdeFide(clasico: Int, rapido: Int, blitz: Int): Int = when {
+        clasico > 0 -> clasico
+        rapido > 0 -> rapido
+        blitz > 0 -> blitz
+        else -> EBANELO_INICIAL
+    }
+
+    fun baseFide(c: Context): Int {
+        val p = Perfil.leer(c)
+        return baseDesdeFide(p.clasico, p.rapido, p.blitz)
+    }
+
+    /** EBANELO actual. La primera vez se pone solo: el Elo FIDE si lo hay, 1000 si no. */
+    fun ebanelo(c: Context): Int {
+        val guardado = prefs(c).getInt("ebanelo", -1)
+        if (guardado >= 0) return guardado
+        val base = baseFide(c)
+        prefs(c).edit().putInt("ebanelo", base).putInt("ebanelo_max", base).apply()
+        return base
+    }
+
+    fun ponerEbanelo(c: Context, valor: Int) {
+        prefs(c).edit()
+            .putInt("ebanelo", valor)
+            .putInt("ebanelo_max", maxOf(valor, ebaneloMaximo(c)))
+            .apply()
+    }
+
+    // ------------------------------------------------------------------ medallas y escudo
+
+    private val NOMBRES_MEDALLA = mapOf(
+        "cero_colgadas" to "Cero colgadas",
+        "maestro_torres" to "Maestro de torres",
+        "autocritica" to "Autocrítica"
+    )
+
+    /** Apunta una medalla ganada (solo la primera vez). Devuelve true si es nueva. */
+    fun medalla(c: Context, clave: String): Boolean {
+        val p = prefs(c)
+        if (p.getBoolean("medalla_$clave", false)) return false
+        p.edit().putBoolean("medalla_$clave", true).putString("medalla_${clave}_dia", hoyTexto()).apply()
+        return true
+    }
+
+    fun medallas(c: Context): List<String> =
+        NOMBRES_MEDALLA.filterKeys { prefs(c).getBoolean("medalla_$it", false) }.values.toList()
+
+    fun nombreMedalla(clave: String): String = NOMBRES_MEDALLA[clave] ?: clave
+
+    /** El escudo de torneo protege la racha del día que no se pueda entrenar (competición). */
+    fun darEscudo(c: Context) {
+        prefs(c).edit().putString("escudo_dia", hoyTexto()).apply()
+    }
+
+    fun escudoHoy(c: Context): Boolean = prefs(c).getString("escudo_dia", "") == hoyTexto()
+
+    fun finalesJugados(c: Context): Int = prefs(c).getInt("finales_jugados", 0)
+
+    /** ¿Ha hecho ya algo? Sirve para decidir si al vincular el FIDE se cambia la base sin preguntar. */
+    fun tieneActividad(c: Context): Boolean =
+        totalPartidas(c) + totalEjercicios(c) > 0
+
+    /**
+     * Cuánto cuenta un ejercicio o una partida según lo difícil que sea para ti: a tu nivel o más
+     * difícil cuenta entero; algo fácil la mitad; mucho más fácil, nada.
+     */
+    fun factorDificultad(dificultad: Int, ebanelo: Int): Double {
+        val d = dificultad - ebanelo
+        return when {
+            d >= -100 -> 1.0
+            d >= -300 -> 0.5
+            else -> 0.0
+        }
+    }
+
+    /** El rango del club, para que se vea por dónde va. */
+    fun rango(ebanelo: Int): String = when {
+        ebanelo < 1000 -> "Canterano"
+        ebanelo < 1300 -> "Tercera"
+        ebanelo < 1600 -> "Segunda"
+        ebanelo < 1900 -> "Primera"
+        ebanelo < 2200 -> "Preferente"
+        else -> "Maestro Ébano"
+    }
+
+    fun rango(c: Context): String = rango(ebanelo(c))
     fun ebaneloMaximo(c: Context): Int = prefs(c).getInt("ebanelo_max", ebanelo(c))
     fun totalEjercicios(c: Context): Int = prefs(c).getInt("total_ejercicios", 0)
     fun totalPartidas(c: Context): Int = prefs(c).getInt("total_partidas", 0)
@@ -86,10 +175,17 @@ object Progreso {
 
     // ------------------------------------------------------------------ eventos
 
-    /** Un ejercicio resuelto: 2 puntos, o 1 si has usado la pista. Con tope diario. */
-    fun ejercicioResuelto(c: Context, conPista: Boolean, distancia: Int): Premio? {
+    /**
+     * Un ejercicio resuelto: 2 puntos, o 1 si has usado la pista, con tope diario. Si el ejercicio es
+     * mucho más fácil que el alumno, cuenta la mitad o nada: así no se sube resolviendo problemas de 700.
+     */
+    fun ejercicioResuelto(c: Context, conPista: Boolean, distancia: Int, rating: Int = 0): Premio? {
         val base = if (conPista) 1 else 2
-        sumarConTope(c, base, "puntos_ejercicios_hoy", MAX_EJERCICIOS_DIA, "ejercicio resuelto")
+        val factor = if (rating > 0) factorDificultad(rating, ebanelo(c)) else 1.0
+        val puntos = Math.round(base * factor).toInt()
+        if (puntos > 0) {
+            sumarConTope(c, puntos, "puntos_ejercicios_hoy", MAX_EJERCICIOS_DIA, "ejercicio resuelto")
+        }
         val p = prefs(c).edit()
         p.putInt("total_ejercicios", totalEjercicios(c) + 1)
         p.putInt("aciertos_hoy", hoy(c).aciertos + 1)
@@ -142,7 +238,15 @@ object Progreso {
         ladoAlumno: com.github.bhlangonijr.chesslib.Side =
             com.github.bhlangonijr.chesslib.Side.WHITE
     ): Premio? {
-        val ajuste = puntosDePartida(resultado, ladoAlumno, eloRival, esFinal)
+        // la misma idea que en los ejercicios: ganar a alguien mucho más flojo cuenta poco o nada
+        val factor = factorDificultad(eloRival, ebanelo(c))
+        val base = puntosDePartida(resultado, ladoAlumno, eloRival, esFinal)
+        val ajuste = if (base > 0) Math.round(base * factor).toInt() else base
+        if (esFinal) {
+            val jugados = prefs(c).getInt("finales_jugados", 0) + 1
+            prefs(c).edit().putInt("finales_jugados", jugados).apply()
+            if (jugados >= 10) medalla(c, "maestro_torres")
+        }
         if (ajuste != 0) {
             sumarConTope(c, ajuste, "puntos_partidas_hoy", MAX_PARTIDAS_DIA, "partida")
         }
@@ -228,7 +332,9 @@ object Progreso {
         val p = prefs(c).edit()
         val ayer = ayerTexto()
         val ultimo = prefs(c).getString("ultimo_dia", "") ?: ""
-        val rachaActual = if (ultimo == ayer) racha(c) + 1 else 1
+        // el escudo de torneo cubre el día que no se pudo entrenar por la competición
+        val cubierto = prefs(c).getString("escudo_dia", "") == ayer
+        val rachaActual = if (ultimo == ayer || cubierto) racha(c) + 1 else 1
         p.putInt("racha", rachaActual)
         p.putString("ultimo_dia", hoyTexto())
         if (rachaActual >= 3) {

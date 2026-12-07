@@ -202,7 +202,12 @@ class PracticaActivity : Activity() {
         apuntarAvance()
         bloqueado = false
         resueltos++
-        Premios.mostrar(this, Progreso.ejercicioResuelto(this, pistas > 0, puzzles[indice].distancia))
+        Premios.mostrar(
+            this,
+            Progreso.ejercicioResuelto(
+                this, pistas > 0, puzzles[indice].distancia, puzzles[indice].rating
+            )
+        )
         detalle.text = "${indice + 1} de ${puzzles.size} · $resueltos bien"
         pista.text = if (puzzles[indice].distancia > 0) "¡Mate! Pulsa «Siguiente»."
         else "¡Ganado! Pulsa «Siguiente»."

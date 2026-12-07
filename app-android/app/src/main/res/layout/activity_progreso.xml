@@ -47,9 +47,27 @@
             android:textStyle="bold" />
 
         <TextView
+            android:id="@+id/rango"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/acento"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
             android:id="@+id/ebaneloDetalle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/texto_suave"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/medallas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
             android:gravity="center"
             android:textColor="@color/texto_suave"
             android:textSize="12sp" />

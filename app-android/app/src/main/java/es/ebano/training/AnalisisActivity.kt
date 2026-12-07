@@ -118,6 +118,15 @@ class AnalisisActivity : Activity() {
                         resultado = r
                         informe = texto
                         Premios.mostrar(this, Progreso.analisisTerminado(this))
+                        // analizar una partida propia da el escudo de torneo y, si no hubo ni un
+                        // error grave del alumno, la medalla «Cero colgadas»
+                        Progreso.darEscudo(this)
+                        val graves = r.jugadas.count {
+                            it.color == jugador && it.clasificacion == "error grave"
+                        }
+                        if (r.jugadas.size >= 10 && graves == 0 && Progreso.medalla(this, "cero_colgadas")) {
+                            Toast.makeText(this, "Medalla: Cero colgadas", Toast.LENGTH_LONG).show()
+                        }
                         tablero.sesion = partida
                         partida.irARaiz()
                         barra.sinDatos = false

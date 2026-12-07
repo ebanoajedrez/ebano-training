@@ -28,11 +28,19 @@ class ProgresoActivity : Activity() {
 
         val ebanelo = Progreso.ebanelo(this)
         findViewById<TextView>(R.id.ebanelo).text = ebanelo.toString()
+        findViewById<TextView>(R.id.rango).text =
+            "▪ ${Progreso.rango(ebanelo)}" + if (Progreso.escudoHoy(this)) "   🛡 escudo de torneo hoy" else ""
         val maximo = Progreso.ebaneloMaximo(this)
         val estrellas = Progreso.estrellas(this)
         findViewById<TextView>(R.id.ebaneloDetalle).text =
             "máximo $maximo · $estrellas estrellas · " +
                 "${Progreso.totalEjercicios(this)} ejercicios y ${Progreso.totalPartidas(this)} partidas"
+        val medallas = Progreso.medallas(this)
+        findViewById<TextView>(R.id.medallas).text = if (medallas.isEmpty()) {
+            "Medallas: ninguna todavía (cero colgadas, maestro de torres, autocrítica)"
+        } else {
+            "Medallas: " + medallas.joinToString(" · ")
+        }
 
         val hoy = Progreso.hoy(this)
         val peones = buildString {

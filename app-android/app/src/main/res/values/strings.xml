@@ -62,7 +62,7 @@
     <string name="ebanelo">EBANELO</string>
     <string name="hoy">Hoy</string>
     <string name="como_sube">Cómo se gana</string>
-    <string name="como_sube_texto">Cada ejercicio resuelto suma 2 (1 si usas la pista) y fallar resta 2. Los ejercicios y los análisis no pasan de 25 puntos al día.\n\nGanar una partida suma 4, o 5 si el rival es de 1800 para arriba; las tablas 2 y perder resta 2. Los finales valen una vez y media y las partidas no pasan de 50 puntos al día.\n\nTres peones al día dan el caballo del día (+5). Tres días seguidos con caballo dan una estrella (+25).</string>
+    <string name="como_sube_texto">Empiezas en 1000 EBANELO, o en tu Elo FIDE si lo tienes (clásico; si no, rápido; si no, blitz).\n\nCada ejercicio resuelto suma 2 (1 si usas la pista) y fallar resta 2. Un ejercicio mucho más fácil que tu nivel cuenta la mitad o nada. Los ejercicios y los análisis no pasan de 25 puntos al día.\n\nGanar una partida suma 4, o 5 si el rival es de 1800 para arriba; las tablas 2 y perder resta 2. Contra un rival muy flojo cuenta menos. Los finales valen una vez y media y las partidas no pasan de 50 puntos al día.\n\nTres peones al día dan el caballo del día (+5). Tres días seguidos con caballo dan una estrella (+25).\n\nRangos del club: Canterano, Tercera, Segunda, Primera, Preferente y Maestro Ébano.</string>
     <string name="tus_dias">Tus últimos días</string>
     <string name="limite_titulo">Has entrenado una hora</string>
     <string name="limite_texto">Ya está bien por hoy. Levántate, mira por la ventana, bebe agua y deja el móvil un rato. El ajedrez se aprende mejor con la cabeza descansada: seguir ahora no te va a hacer mejor.</string>

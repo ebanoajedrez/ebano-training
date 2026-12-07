@@ -3,6 +3,35 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.60.0 — 6 de diciembre de 2026 · EBANELO sobre el Elo FIDE, rangos, medallas y escudo
+
+**Base del EBANELO**
+- Todo perfil nuevo empieza en **1000** (antes 800).
+- Si el alumno vincula su **ficha FIDE** en Ajustes, la base es su **Elo FIDE**: clásico; si no tiene,
+  rápido; si no, blitz; y si no hay ninguno, 1000.
+- Al vincular la ficha: si todavía no había hecho nada, se pone la base sin preguntar; si ya tenía
+  partidas o ejercicios, sale el aviso «Tu Elo FIDE es XXXX. ¿Quieres actualizar tu EBANELO actual a
+  XXXX?» y decide él.
+
+**Que el progreso dure toda la temporada**
+- **Ganancia ponderada por dificultad**: un ejercicio a tu nivel o más difícil cuenta entero; uno algo
+  fácil, la mitad; uno mucho más fácil, nada. Con 1300 EBANELO, resolver problemas de 700 no suma.
+  Igual en las partidas: ganar a un rival muy flojo cuenta menos.
+- **Rangos del club** a la vista: Canterano → Tercera → Segunda → Primera → Preferente → Maestro Ébano.
+- **Medallas pedagógicas**: *Cero colgadas* (analizar una partida de 10 jugadas o más sin ningún error
+  grave tuyo), *Maestro de torres* (10 finales jugados) y *Autocrítica* (analizar una partida que has
+  perdido). Se ven en «Tu progreso».
+- **Escudo de torneo**: terminar el análisis de una partida propia da un escudo que protege la racha
+  del día que no puedas entrenar (los sábados de competición). En «Tu progreso» sale 🛡 cuando lo
+  tienes.
+
+**Pruebas**: 31 tests en verde, con tres nuevos (base FIDE con prioridad, ponderación por dificultad
+y rangos). Comprobado en el emulador: perfil sin FIDE arranca en 1000 y «Tu progreso» enseña el rango
+Tercera y la línea de medallas.
+
+**Pendiente para la siguiente** (es un bloque aparte, toca todo el almacenamiento): multiperfil local
+para hermanos y la tarjeta semanal con QR para el monitor.
+
 ## 0.50.4 — 6 de diciembre de 2026 · El color se pregunta al entrar
 
 - Al entrar en **Jugar con Maia** sale directamente el recuadro «¿Con qué color juegas?» con blancas o

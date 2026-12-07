@@ -39,7 +39,8 @@ herramientas; los fallos de criterio son míos.**
 7. **Tu ficha FIDE, por número o por nombre**: escribes tus apellidos y nombre como los escribe la
    federación («APELLIDOS, NOMBRE») y sale la lista de candidatos con su federación y sus tres Elo;
    eliges el tuyo y ya está. Ese nombre firma los PGN y acompaña al progreso.
-8. **EBANELO y gamificación**: puntuación propia del club (empieza en 800) que sube resolviendo
+8. **EBANELO y gamificación**: puntuación propia del club (empieza en 1000, o en tu **Elo FIDE** si lo
+   vinculas en Ajustes) que sube resolviendo
    ejercicios, ganando partidas y jugando finales, y baja poco cuando las cosas salen mal. Cada día
    se ganan **3 peones** (una partida, 5 ejercicios, un análisis); los tres dan el **caballo del día**,
    y tres días seguidos con caballo, una **estrella**. Y a la hora de uso, la app invita a parar.

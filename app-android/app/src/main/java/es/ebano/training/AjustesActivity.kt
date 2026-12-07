@@ -131,6 +131,31 @@ class AjustesActivity : Activity() {
         getSharedPreferences("ajustes", MODE_PRIVATE).edit()
             .putBoolean("sonidos", findViewById<CheckBox>(R.id.sonidos).isChecked)
             .apply()
+
+        // el EBANELO se apoya en el Elo FIDE: se ajusta al vincular la ficha
+        val base = Progreso.baseDesdeFide(datos.clasico, datos.rapido, datos.blitz)
+        val actual = Progreso.ebanelo(this)
+        if (base != actual && datos.fide.isNotBlank()) {
+            if (!Progreso.tieneActividad(this)) {
+                // todavía no ha hecho nada: se pone sin preguntar
+                Progreso.ponerEbanelo(this, base)
+                Toast.makeText(this, "EBANELO inicial: $base", Toast.LENGTH_LONG).show()
+                finish()
+                return
+            }
+            AlertDialog.Builder(this)
+                .setTitle("Tu Elo FIDE")
+                .setMessage("Tu Elo FIDE es $base. ¿Quieres actualizar tu EBANELO actual a $base?")
+                .setPositiveButton("Sí") { _, _ ->
+                    Progreso.ponerEbanelo(this, base)
+                    Toast.makeText(this, "EBANELO: $base", Toast.LENGTH_SHORT).show()
+                    finish()
+                }
+                .setNegativeButton("No") { _, _ -> finish() }
+                .setCancelable(false)
+                .show()
+            return
+        }
         Toast.makeText(this, "Guardado", Toast.LENGTH_SHORT).show()
         finish()
     }

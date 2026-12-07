@@ -414,6 +414,12 @@ class JugarActivity : Activity() {
             aviso("Todavía no hay jugadas")
             return
         }
+        // medalla «Autocrítica»: analizar una partida que has perdido
+        val perdi = (partida.resultado().startsWith("0-1") && ladoHumano == Side.WHITE) ||
+            (partida.resultado().startsWith("1-0") && ladoHumano == Side.BLACK)
+        if (perdi && Progreso.medalla(this, "autocritica")) {
+            Toast.makeText(this, "Medalla: Autocrítica", Toast.LENGTH_LONG).show()
+        }
         val i = Intent(this, AnalisisActivity::class.java)
         i.putExtra("pgn", Pgn.construir(partida, cabeceras()))
         // el informe tiene que saber con qué color jugaste, o te atribuye las jugadas del rival
