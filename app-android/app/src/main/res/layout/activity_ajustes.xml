@@ -209,6 +209,16 @@
             android:textColor="@color/texto"
             android:textSize="15sp" />
 
+        <CheckBox
+            android:id="@+id/clubAuto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:checked="true"
+            android:text="@string/club_auto"
+            android:textColor="@color/texto"
+            android:textSize="15sp" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

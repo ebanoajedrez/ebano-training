@@ -3,6 +3,16 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.61.1 — 7 de diciembre de 2026 · Limpieza del repositorio y catálogo automático
+
+- **Capturas en .webp y a la mitad de tamaño**: 13 MB → 2,5 MB. Las 12 más recientes se quedan en
+  `capturas/`; el resto pasa a `capturas/historico/`. Referencias del README actualizadas.
+- **`identidad/`**: los logos e iconos que estaban sueltos en la raíz (7 PNG y 5 SVG) se agrupan ahí.
+- **Ajustes**: interruptor «Mirar los PGN nuevos del club al abrir Aprende (3 s como mucho)». Si está
+  activado, la pantalla de Aprende consulta el catálogo al abrirse y se baja sola lo nuevo; si no hay
+  red o tarda más de 3 segundos, se queda con lo que ya tiene.
+- Comprobado en el emulador: borrado el pack descargado, al abrir Aprende volvió solo.
+
 ## 0.61.0 — 7 de diciembre de 2026 · Datos en GitHub, descarga reanudable y catálogo del club
 
 **Los 300 MB salen de Drive**

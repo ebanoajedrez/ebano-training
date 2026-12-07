@@ -42,6 +42,8 @@ class AjustesActivity : Activity() {
         blitz = findViewById(R.id.eloBlitz)
         estadoFide = findViewById(R.id.estadoFide)
         estadoDescargas = findViewById(R.id.estadoDescargas)
+        findViewById<CheckBox>(R.id.clubAuto).isChecked =
+            getSharedPreferences("ajustes", MODE_PRIVATE).getBoolean("club_auto", true)
         findViewById<CheckBox>(R.id.sonidos).isChecked =
             getSharedPreferences("ajustes", MODE_PRIVATE).getBoolean("sonidos", true)
 
@@ -130,6 +132,7 @@ class AjustesActivity : Activity() {
         Perfil.guardar(this, datos)
         getSharedPreferences("ajustes", MODE_PRIVATE).edit()
             .putBoolean("sonidos", findViewById<CheckBox>(R.id.sonidos).isChecked)
+            .putBoolean("club_auto", findViewById<CheckBox>(R.id.clubAuto).isChecked)
             .apply()
 
         // el EBANELO se apoya en el Elo FIDE: se ajusta al vincular la ficha

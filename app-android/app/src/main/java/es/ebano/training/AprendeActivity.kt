@@ -29,6 +29,17 @@ class AprendeActivity : Activity() {
         findViewById<Button>(R.id.btnAnadir).setOnClickListener { elegirPgn() }
         findViewById<Button>(R.id.btnClub).setOnClickListener { buscarDelClub() }
         pintar()
+        // si está activado en Ajustes, se mira el catálogo al abrir, con 3 s de tope
+        if (getSharedPreferences("ajustes", MODE_PRIVATE).getBoolean("club_auto", true)) {
+            Thread {
+                val packs = Club.catalogo(3000) ?: return@Thread
+                val nuevos = Club.actualizar(this, packs)
+                if (nuevos > 0) runOnUiThread {
+                    pintar()
+                    Toast.makeText(this, "$nuevos pack(s) nuevos del club", Toast.LENGTH_SHORT).show()
+                }
+            }.start()
+        }
     }
 
     /** Mira el catálogo del repositorio y se baja lo que falte o haya cambiado. */

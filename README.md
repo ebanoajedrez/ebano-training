@@ -7,7 +7,7 @@ en el propio teléfono, resuelves ejercicios de la base pública de Lichess y es
 estudios comentados en castellano. Nada de cuentas, nada de suscripciones y nada de enviar partidas a
 ningún servidor.
 
-![Pantalla de inicio](capturas/60-menu-con-aprende.png)
+![Pantalla de inicio](capturas/historico/60-menu-con-aprende.webp)
 
 ## De dónde sale esto
 
