@@ -55,6 +55,7 @@
     <string name="guardar_ajustes">Guardar</string>
     <string name="aprende">Aprende</string>
     <string name="preparando">Preparando ÉbanoTraining</string>
+    <string name="buscar_club">Buscar nuevos del club ↻</string>
     <string name="anadir_pgn">Añadir un PGN propio</string>
     <string name="progreso">Tu progreso</string>
     <string name="hecho_con">Hecho con Hermes Agent (Nous Research) · modelo DeepSeek Flash</string>

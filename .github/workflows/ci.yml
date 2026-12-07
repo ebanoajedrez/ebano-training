@@ -1,0 +1,55 @@
+name: Pruebas y catálogo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pruebas:
+    name: Tests de la app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Compilar y pasar los tests
+        working-directory: app-android
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:testDebugUnitTest --console=plain
+      - name: Guardar el informe si algo falla
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-tests
+          path: app-android/app/build/reports/tests/
+
+  catalogo:
+    name: Regenerar el catálogo del club
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generar catalogo-club/catalogo.json
+        run: python tools/actualizar_catalogo.py
+      - name: Commit si ha cambiado
+        run: |
+          git config user.name "Club de Ajedrez Ébano"
+          git config user.email "clubajedreze@gmail.com"
+          git add catalogo-club/catalogo.json
+          if git diff --staged --quiet; then
+            echo "El catálogo no ha cambiado"
+          else
+            git commit -m "catálogo: regenerado desde los PGN del club"
+            git push
+          fi

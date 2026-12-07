@@ -27,7 +27,35 @@ class AprendeActivity : Activity() {
         setContentView(R.layout.activity_aprende)
         contenedor = findViewById(R.id.lista)
         findViewById<Button>(R.id.btnAnadir).setOnClickListener { elegirPgn() }
+        findViewById<Button>(R.id.btnClub).setOnClickListener { buscarDelClub() }
         pintar()
+    }
+
+    /** Mira el catálogo del repositorio y se baja lo que falte o haya cambiado. */
+    private fun buscarDelClub() {
+        val boton = findViewById<Button>(R.id.btnClub)
+        boton.isEnabled = false
+        boton.text = "Mirando el catálogo del club…"
+        Thread {
+            val packs = Club.catalogo()
+            val nuevos = if (packs != null) Club.actualizar(this, packs) else 0
+            runOnUiThread {
+                boton.isEnabled = true
+                boton.text = getString(R.string.buscar_club)
+                when {
+                    packs == null -> Toast.makeText(
+                        this, "No hay conexión (o el catálogo no responde)", Toast.LENGTH_LONG
+                    ).show()
+                    nuevos == 0 -> Toast.makeText(
+                        this, "No hay nada nuevo del club", Toast.LENGTH_SHORT
+                    ).show()
+                    else -> {
+                        Toast.makeText(this, "$nuevos pack(s) nuevos del club", Toast.LENGTH_SHORT).show()
+                        pintar()
+                    }
+                }
+            }
+        }.start()
     }
 
     private fun pintar() {

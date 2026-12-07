@@ -11,7 +11,11 @@ object Preparacion {
 
     /** El paquete de ejercicios del club, en Drive. */
     const val BIBLIOTECA_URL =
-        "https://drive.usercontent.google.com/download?id=1aZwKjd2GBlZNtMNQrN8gLpLUlk1-OJ3L&export=download&confirm=t"
+        "https://github.com/ebanoajedrez/ebano-training/releases/download/datos-v1/biblioteca.db"
+
+    /** Huella de la biblioteca publicada (387.000 ejercicios). */
+    const val BIBLIOTECA_SHA256 =
+        "6b3e8ce01fefcbe785216c1867696d95428b6e01cd2f30bbda389facb5448f5b"
 
     data class Estado(val maia: Boolean, val red: Boolean, val biblioteca: Boolean) {
         val completa: Boolean get() = maia && red && biblioteca
@@ -37,17 +41,8 @@ object Preparacion {
      * Descarga seguida de lo que falte. `progreso` recibe el texto de la tarea y el avance;
      * `fin` recibe cuántas fallaron. Se llama desde un hilo de fondo.
      */
-    /** Comprueba la huella SHA-256 del archivo descargado (antes no se miraba en la primera vez). */
-    private fun comprobado(remoto: Modelos.Remoto, f: java.io.File?): Boolean {
-        if (f == null) return false
-        if (remoto.sha256.isEmpty()) return true
-        val huella = Descargas.sha256(f)
-        if (huella.isNotEmpty() && huella != remoto.sha256) {
-            f.delete()
-            return false
-        }
-        return true
-    }
+    /** La descarga ya comprueba tamaño y huella antes de renombrar: aquí solo se mira si vino. */
+    private fun comprobado(remoto: Modelos.Remoto, f: java.io.File?): Boolean = f != null
 
     fun ejecutar(
         context: Context,
@@ -61,7 +56,8 @@ object Preparacion {
             val destino = File(Modelos.carpeta(context), remoto.archivo)
             val f = Descargas.descargar(
                 remoto.url, destino, remoto.bytes,
-                progreso = { h, t -> progreso("Maia 23M", h, t) }
+                progreso = { h, t -> progreso("Maia 23M", h, t) },
+                sha256Esperado = remoto.sha256
             )
             if (!comprobado(remoto, f)) fallos++
         }
@@ -71,7 +67,8 @@ object Preparacion {
             val destino = File(Modelos.carpeta(context), remoto.archivo)
             val f = Descargas.descargar(
                 remoto.url, destino, remoto.bytes,
-                progreso = { h, t -> progreso("Análisis (Stockfish)", h, t) }
+                progreso = { h, t -> progreso("Análisis (Stockfish)", h, t) },
+                sha256Esperado = remoto.sha256
             )
             if (!comprobado(remoto, f)) fallos++
         }
@@ -80,7 +77,8 @@ object Preparacion {
             val temporal = File(context.cacheDir, "biblioteca.descarga")
             val f = Descargas.descargar(
                 BIBLIOTECA_URL, temporal, 0L,
-                progreso = { h, t -> progreso("Ejercicios", h, t) }
+                progreso = { h, t -> progreso("Ejercicios", h, t) },
+                sha256Esperado = BIBLIOTECA_SHA256
             )
             if (f == null) {
                 fallos++

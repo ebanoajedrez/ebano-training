@@ -5,36 +5,70 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.security.MessageDigest
 
-/** Descarga de modelos: solo cuando el usuario lo pide, con progreso y comprobación de tamaño. */
+/**
+ * Descarga de los ficheros grandes (modelos, red de análisis y biblioteca) con lo necesario para una
+ * conexión móvil inestable: se comprueba el espacio libre, se baja sobre un `.part` y, si se corta,
+ * se reanuda con la cabecera Range; la huella SHA-256 se comprueba antes de dar el archivo por bueno.
+ */
 object Descargas {
 
-    /** Copia `url` en `destino`; devuelve el fichero o null si falla o se cancela. */
+    /**
+     * Copia `url` en `destino`; devuelve el fichero o null si falla o se cancela.
+     *
+     * @param tamanoEsperado bytes que debe tener (0 si no se sabe).
+     * @param sha256Esperado huella SHA-256 (vacío si no se quiere comprobar).
+     */
     fun descargar(
         url: String,
         destino: File,
         tamanoEsperado: Long = 0,
         progreso: (hecho: Long, total: Long) -> Unit = { _, _ -> },
-        cancelado: () -> Boolean = { false }
+        cancelado: () -> Boolean = { false },
+        sha256Esperado: String = ""
     ): File? {
+        val carpeta = destino.parentFile ?: return null
+        carpeta.mkdirs()
+        val temporal = File(carpeta, destino.name + ".part")
+
+        // 1) espacio libre: hace falta el archivo entero y un poco de margen
+        if (tamanoEsperado > 0) {
+            val libre = carpeta.usableSpace
+            if (libre in 1 until (tamanoEsperado * 11 / 10)) {
+                temporal.delete()
+                return null
+            }
+        }
+
         var conexion: HttpURLConnection? = null
-        val temporal = File(destino.parentFile, destino.name + ".parcial")
         try {
+            // 2) si hay un .part a medias, se sigue desde donde se quedó
+            var desde = if (temporal.exists()) temporal.length() else 0L
             conexion = (URL(url).openConnection() as HttpURLConnection).apply {
                 instanceFollowRedirects = true
                 connectTimeout = 20000
                 readTimeout = 30000
                 setRequestProperty("User-Agent", "EbanoTraining")
+                if (desde > 0) setRequestProperty("Range", "bytes=$desde-")
             }
-            if (conexion.responseCode !in 200..299) return null
-            val total = if (conexion.contentLengthLong > 0) conexion.contentLengthLong else tamanoEsperado
+            val codigo = conexion.responseCode
+            if (codigo !in 200..299) return null
+
+            if (desde > 0 && codigo == HttpURLConnection.HTTP_OK) {
+                // el servidor no admite reanudar: se empieza de cero
+                desde = 0
+                temporal.delete()
+            }
+            val total = if (conexion.contentLengthLong > 0) conexion.contentLengthLong + desde
+            else tamanoEsperado
+
             conexion.inputStream.use { entrada ->
-                temporal.outputStream().use { salida ->
+                java.io.FileOutputStream(temporal, desde > 0).use { salida ->
                     val buffer = ByteArray(64 * 1024)
-                    var hecho = 0L
+                    var hecho = desde
+                    progreso(hecho, total)
                     while (true) {
                         if (cancelado()) {
-                            salida.close()
-                            temporal.delete()
+                            // se deja el .part para poder reanudar la próxima vez
                             return null
                         }
                         val leidos = entrada.read(buffer)
@@ -45,15 +79,20 @@ object Descargas {
                     }
                 }
             }
-            if (total > 0 && temporal.length() != total) {
-                temporal.delete()
-                return null
+
+            // 3) tamaño y huella antes de renombrar: si algo no cuadra, no se toca el bueno
+            if (total > 0 && temporal.length() != total) return null
+            if (sha256Esperado.isNotEmpty()) {
+                val huella = sha256(temporal)
+                if (huella.isEmpty() || huella != sha256Esperado) {
+                    temporal.delete()
+                    return null
+                }
             }
-            destino.parentFile?.mkdirs()
             if (destino.exists()) destino.delete()
             return if (temporal.renameTo(destino)) destino else null
         } catch (e: Exception) {
-            temporal.delete()
+            // se conserva el .part: al reintentar se reanuda
             return null
         } finally {
             conexion?.disconnect()

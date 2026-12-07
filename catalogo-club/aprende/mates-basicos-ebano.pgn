@@ -1,0 +1,24 @@
+[Event "Mates básicos del club"]
+[Site "Club de Ajedrez Ébano"]
+[Date "2026.12.07"]
+[Round "?"]
+[White "Estudio del club"]
+[Black "-"]
+[Result "*"]
+[FEN "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1"]
+[SetUp "1"]
+
+1. Rd8# { La torre entra en la última fila y el rey negro no tiene escapatoria: los peones de f7, g7 y h7 le cierran la puerta. Este es el mate de torre más sencillo. } *
+
+[Event "Mates básicos del club"]
+[Site "Club de Ajedrez Ébano"]
+[Date "2026.12.07"]
+[Round "?"]
+[White "Estudio del club"]
+[Black "-"]
+[Result "*"]
+[FEN "6k1/5ppp/8/8/8/8/5PPP/3Q2K1 w - - 0 1"]
+[SetUp "1"]
+
+1. Qd8# { La dama hace lo mismo que la torre, pero desde más lejos: controla toda la octava fila y el rey queda sin casillas. Fíjate en que los peones propios son los que le quitan la fuga al rey. } *
+

@@ -61,26 +61,26 @@ object Modelos {
     }
 
     /**
-     * De dónde se descargan los modelos. Ahora mismo el sitio público donde están publicados
-     * (Hugging Face, sin registro). Cuando el proyecto se publique en GitHub, basta cambiar BASE
-     * por la dirección de la release: https://github.com/<usuario>/ebonotraining/releases/download/...
+     * Los ficheros grandes están publicados como adjuntos del release «datos-v1» del repositorio:
+     * 2 GB por fichero y sin cuotas ni límites por IP, que es lo que hace falta en un club.
      */
-    private const val BASE = "https://huggingface.co/cstr/maia3-onnx-int32/resolve/main/"
+    private const val BASE =
+        "https://github.com/ebanoajedrez/ebano-training/releases/download/datos-v1/"
 
     /** La red de Stockfish, para el análisis. Se descarga aparte, como los modelos. */
     val RED = Remoto(
         "Red de Stockfish (análisis)", "nn-1a298aa575a0.nnue",
-        "https://data.stockfishchess.org/nn/nn-1a298aa575a0.nnue",
+        BASE + "nn-1a298aa575a0.nnue",
         98511183L, "1a298aa575a085434d29027978dc36867fe9c5bcea9376654b7a8eba1e52dfc2"
     )
 
     val CATALOGO = listOf(
         Remoto(
-            "Maia 23M (recomendado)", "maia3_23m.onnx", BASE + "maia3_23m_int32.onnx",
+            "Maia 23M (recomendado)", "maia3_23m.onnx", BASE + "maia3_23m.onnx",
             92501472L, "6d4c5fca95570c0100aa76e615538218cb2214d40ce375bf85b3c5825100441d"
         ),
         Remoto(
-            "Maia 5M (ligero, para móviles modestos)", "maia3_5m.onnx", BASE + "maia3_5m_int32.onnx",
+            "Maia 5M (ligero, para móviles modestos)", "maia3_5m.onnx", BASE + "maia3_5m.onnx",
             22423285L, "f7734c6f6e88821b1373225102e2f6063f86223f064978a30630a592e2af3e87"
         )
     )

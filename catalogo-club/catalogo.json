@@ -1,0 +1,14 @@
+{
+  "actualizado": "2026-12-07",
+  "packs": [
+    {
+      "id": "mates-basicos-ebano",
+      "modulo": "aprende",
+      "titulo": "Mates básicos del club",
+      "version": 1,
+      "bytes": 796,
+      "sha256": "5103c1387a21ed201228ba0c2cb06ff3643d07b35e7d8202e6bfbcb2e0737afd",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/mates-basicos-ebano.pgn"
+    }
+  ]
+}

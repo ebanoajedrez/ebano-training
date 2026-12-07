@@ -163,25 +163,16 @@ class MainActivity : Activity() {
                         texto.text = "$pct % · ${hecho / (1024 * 1024)} de ${total / (1024 * 1024)} MB"
                     }
                 },
-                cancelado = { cancelar }
+                cancelado = { cancelar },
+                sha256Esperado = remoto.sha256
             )
-            // la huella de 92 MB se calcula aquí, en segundo plano; en el hilo de la interfaz
-            // dejaba la app congelada unos segundos (y Android podía cerrarla)
-            val huella = fichero?.let { Descargas.sha256(it) } ?: ""
+            // la comprobación de la huella la hace Descargas, en este mismo hilo de fondo
             runOnUiThread {
                 descargando = false
                 dialogo.dismiss()
                 if (fichero == null) {
                     android.widget.Toast.makeText(
                         this, "No se pudo descargar. Comprueba la conexión.",
-                        android.widget.Toast.LENGTH_LONG
-                    ).show()
-                    return@runOnUiThread
-                }
-                if (remoto.sha256.isNotEmpty() && huella.isNotEmpty() && huella != remoto.sha256) {
-                    fichero.delete()
-                    android.widget.Toast.makeText(
-                        this, "El archivo llegó dañado; vuelve a intentarlo.",
                         android.widget.Toast.LENGTH_LONG
                     ).show()
                     return@runOnUiThread
