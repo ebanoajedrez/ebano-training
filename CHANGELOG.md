@@ -3,6 +3,26 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.4 — 8 de diciembre de 2026 · Estudios del club, sin nombres de autor
+
+- **Seis estudios nuevos** con nombres del club, sacados de los que pediste (los públicos):
+  | Pack | Capítulos |
+  |---|---|
+  | Apertura: cómo jugarla con criterio | 53 |
+  | Estrategia de medio juego | 11 |
+  | Finales de peones: los básicos | 12 |
+  | Finales de peones: casillas y oposición | 61 |
+  | Finales de torre: Philidor y Lucena | 64 |
+  | Mates típicos: los patrones de siempre | 28 |
+- **Sin nombres de autor ni marcas**: `tools/preparar_estudios.py` descarga de Lichess y limpia
+  `[Annotator]`, `[Event]`, `[StudyName]` y las menciones en los comentarios («Rey Enigma»,
+  «pikopetar», «de la Villa», «chess.com», «hackatón»…). La fuente queda en `[Source]` para que se
+  sepa de dónde viene, sin nombres a la vista.
+- **Los packs viejos se borran solos**: al abrir Aprende, la app quita del teléfono los estudios del
+  catálogo que ya no están (antes se quedaban mezclados con los nuevos).
+- Los dos estudios «100 TIPS» que proponías están privados en Lichess y no se pueden exportar; se
+  cubren con los de apertura y estrategia que sí están abiertos.
+
 ## 0.62.3 — 8 de diciembre de 2026 · El selector de color, pequeño y como Lichess
 
 - Ya no sale una ventana con título ni texto: es una **tira pequeña, redondeada y translúcida** con tres

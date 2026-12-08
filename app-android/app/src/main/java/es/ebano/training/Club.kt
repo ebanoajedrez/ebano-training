@@ -82,6 +82,20 @@ object Club {
             prefs(c).edit().putInt("v_${p.id}", p.version).apply()
             nuevos++
         }
+        // los packs que se bajaron del club y ya no están en el catálogo se borran del teléfono:
+        // así no se quedan los estudios viejos mezclados con los nuevos
+        val enCatalogo = packs.map { it.id }.toSet()
+        val instalados = prefs(c).getStringSet("instalados", emptySet()) ?: emptySet()
+        val sobran = instalados - enCatalogo
+        // se borra recorriendo la carpeta: así no depende de cómo esté montada
+        carpeta.listFiles()?.forEach { f ->
+            val id = f.name.removeSuffix(".pgn")
+            if (f.isFile && f.name.endsWith(".pgn") && id in sobran) {
+                f.delete()
+                prefs(c).edit().remove("v_$id").apply()
+            }
+        }
+        prefs(c).edit().putStringSet("instalados", (instalados - sobran) + enCatalogo).apply()
         return nuevos
     }
 }
