@@ -3,6 +3,22 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.9 — 8 de diciembre de 2026 · Todo se mira desde tu lado de la mesa
+
+- **Con negras, el tablero del análisis va girado** y la barra y el número se leen desde tus negras:
+  si vas ganando sale en positivo a tu favor, no a favor de las blancas.
+- **El informe tiene los números en bloque**, sin columnas: «Tú · 24 jugadas · precisión 26 %» y debajo
+  «Maia 1500 · 24 jugadas · precisión 74 %». Ya no se desalinea aunque los nombres midan distinto.
+- **Orden del informe**: los números, los momentos que más costaron, **las que llevan marca** (!!, !,
+  !?), **las correctas** (hasta diez, con su jugada) y el patrón de error.
+- **Patrón de error con reparto por fase**: cuántos fallos en apertura, medio juego y final, además del
+  tipo (piezas sin defensa, capturas a mano, material, rey, técnica).
+- **Fuera los relojes del plan**: ya no dice «15+10»; ahora pide una partida al día contra Maia **sin
+  reloj**, pensando cada jugada.
+- **La ventaja en peones se cuenta desde tu lado**: si juegas negras y vas perdiendo, el número sale en
+  negativo, como debe ser.
+- Un resultado vacío ya no sale como «*»: pone «partida sin terminar».
+
 ## 0.62.8 — 8 de diciembre de 2026 · Los botones ⏮ ◀ ▶ ⏭ ya funcionan contra Maia
 
 - **Arreglado**: en la partida contra Maia los botones de navegación no hacían nada. Se calculaban mal

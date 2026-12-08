@@ -35,7 +35,10 @@ object Informe {
         sb.appendLine("# Informe: $blancas – $negras")
         sb.appendLine()
         sb.appendLine("**${cabeceras["Event"] ?: "Partida"}** · ${cabeceras["Date"] ?: ""}  ")
-        sb.appendLine("**Resultado:** $resultado")
+        sb.appendLine("**Resultado:** " + when (resultado.trim()) {
+            "", "*", "?", "-" -> "partida sin terminar"
+            else -> resultado
+        })
         sb.appendLine()
         sb.appendLine("## Cómo fue, en una frase")
         sb.appendLine()
@@ -46,36 +49,17 @@ object Informe {
         val imprecisiones = mios.count { it.clasificacion == "imprecisión" }
         // la barra y la precisión se miden en los dos lados; las notas y marcas, solo en las tuyas
         val precisionRival = if (jugador == Side.WHITE) r.precisionNegras else r.precisionBlancas
-        sb.appendLine("| | Jugadas | Precisión | Imprecisiones | Errores | Graves |")
-        sb.appendLine("|---|---|---|---|---|---|")
-        sb.appendLine("| **$yo (tú)** | ${mios.size} | **${miPrecision.toInt()} %** | $imprecisiones | " +
-            "${errores.size} | ${graves.size} |")
-        sb.appendLine("| $rival | ${suyos.size} | ${precisionRival.toInt()} % | " +
-            "${suyos.count { it.clasificacion == "imprecisión" }} | " +
-            "${suyos.count { it.clasificacion == "error" || it.clasificacion == "error grave" }} | " +
-            "${suyos.count { it.clasificacion == "error grave" }} |")
+        sb.appendLine("**$yo (tú)** · ${mios.size} jugadas · precisión **${miPrecision.toInt()} %**")
+        sb.appendLine("· $imprecisiones imprecisiones · ${errores.size} errores · ${graves.size} graves")
+        sb.appendLine()
+        sb.appendLine("**$rival** · ${suyos.size} jugadas · precisión ${precisionRival.toInt()} %")
+        sb.appendLine("· ${suyos.count { it.clasificacion == "imprecisión" }} imprecisiones · " +
+            "${suyos.count { it.clasificacion == "error" || it.clasificacion == "error grave" }} errores · " +
+            "${suyos.count { it.clasificacion == "error grave" }} graves")
         sb.appendLine()
         sb.appendLine("*Precisión con la fórmula de Lichess, para que los números te suenen. Las marcas " +
             "(!!, ?, ??) solo se ponen en tus jugadas.*")
         sb.appendLine()
-        if (brillantes + grandes + tenaces > 0) {
-            sb.appendLine("**Aciertos:** " + listOfNotNull(
-                if (brillantes > 0) "$brillantes brillante(s) !!" else null,
-                if (grandes > 0) "$grandes gran(des) jugada(s) !" else null,
-                if (tenaces > 0) "$tenaces defensa(s) tenaz(es) !?" else null
-            ).joinToString(" · "))
-            sb.appendLine()
-            mios.filter { it.marca.isNotEmpty() && it.clasificacion != "error" &&
-                it.clasificacion != "error grave" && it.clasificacion != "imprecisión" }
-                .take(6)
-                .forEach { j ->
-                    sb.appendLine("- ${j.numero}${if (j.color == Side.WHITE) "." else "..."} " +
-                        "${Simbolos.san(j.san, j.color == Side.BLACK)} **${j.marca}** · " +
-                        "${j.clasificacion} · ${"%.0f".format(j.precision)} %")
-                }
-            sb.appendLine()
-        }
-
         sb.appendLine("## Los momentos que más costaron")
         sb.appendLine()
         if (peores.isEmpty()) {
@@ -89,14 +73,14 @@ object Informe {
                 )
                 sb.appendLine()
                 // en peones, como se dice en el club: +3,2 o −1,5, no tanto por ciento
-                sb.appendLine("De ${formatear(j.cpAntes)} a ${formatear(j.cpDespues)} " +
+                sb.appendLine("De ${formatear(j.cpAntes, jugador)} a ${formatear(j.cpDespues, jugador)} " +
                     "(se pierden ${String.format("%.1f", j.pierde / 100.0)} peones).")
                 if (j.mejor != null && j.mejor != j.san && j.detalle.isEmpty()) {
                     sb.appendLine("Lo que pedía la posición era **${Simbolos.san(j.mejor, j.color == Side.BLACK)}**.")
                 }
                 if (j.detalle.isNotEmpty()) sb.appendLine("- ${j.detalle}")
                 j.motivo?.let { sb.appendLine("- ${it.replaceFirstChar { c -> c.uppercase() }}.") }
-                sb.appendLine("- Quedó en ${formatear(j.cpDespues)} para ti (${j.fase}).")
+                sb.appendLine("- Quedó en ${formatear(j.cpDespues, jugador)} para ti (${j.fase}).")
                 sb.appendLine("- Precisión de esta jugada: **${"%.0f".format(j.precision)} %**.")
                 sb.appendLine()
             }
@@ -111,6 +95,24 @@ object Informe {
                 else -> "- $buenas jugadas correctas de ${mios.size}: la base está."
             }
         )
+        val conMarca = mios.filter { it.marca.isNotEmpty() && it.clasificacion != "error" &&
+            it.clasificacion != "error grave" && it.clasificacion != "imprecisión" }
+        if (conMarca.isNotEmpty()) {
+            sb.appendLine()
+            sb.appendLine("**Las que llevan marca:**")
+            conMarca.take(8).forEach { j ->
+                sb.appendLine("- ${j.numero}${if (j.color == Side.WHITE) "." else "..."} " +
+                    "${Simbolos.san(j.san, j.color == Side.BLACK)} **${j.marca}** · " +
+                    "${j.clasificacion} · ${"%.0f".format(j.precision)} %")
+            }
+        }
+        val soloBuenas = mios.filter { it.clasificacion == "buena" && it.marca.isEmpty() }
+        if (soloBuenas.isNotEmpty()) {
+            sb.appendLine()
+            sb.appendLine("**Las correctas:** " + soloBuenas.take(10).joinToString(", ") { j ->
+                "${j.numero}${if (j.color == Side.WHITE) "." else "..."} ${Simbolos.san(j.san, j.color == Side.BLACK)}"
+            } + if (soloBuenas.size > 10) " y ${soloBuenas.size - 10} más." else ".")
+        }
         val finalLimpio = mios.any { it.fase == "final" } &&
             mios.none { it.fase == "final" && it.clasificacion != "buena" && it.pierde >= 8 }
         if (finalLimpio) sb.appendLine("- El final, limpio: ahí se nota el trabajo de técnica.")
@@ -173,10 +175,11 @@ object Informe {
             lineas.add("- **$causa** (${lista.size} ${if (lista.size == 1) "vez" else "veces"}), " +
                 "por ejemplo en la jugada ${ejemplo.numero}… ${Simbolos.san(ejemplo.san, ejemplo.color == Side.BLACK)}.")
         }
-        val porFase = mios.groupBy { it.fase }
-        val peor = porFase.entries.maxByOrNull {
-            it.value.count { j -> j.clasificacion == "error" || j.clasificacion == "error grave" }
-        }?.key ?: "medio juego"
+        val porFaseError = errores.groupBy { it.fase }
+        val reparto = porFaseError.entries.sortedByDescending { it.value.size }
+            .joinToString(" · ") { "${it.key}: ${it.value.size}" }
+        if (reparto.isNotEmpty()) lineas.add("- Dónde fallaste: $reparto.")
+        val peor = porFaseError.entries.maxByOrNull { it.value.size }?.key ?: "medio juego"
         lineas.add("- El peso se concentra en el **$peor**.")
         return lineas.joinToString("\n")
     }
@@ -196,7 +199,8 @@ object Informe {
         val peor = mios.groupBy { it.fase }.maxByOrNull { e ->
             e.value.count { it.clasificacion == "error" || it.clasificacion == "error grave" }
         }?.key ?: "medio juego"
-        tareas.add("**Partidas lentas en $peor**: 15+10 contra Maia en tu nivel, una al día.")
+        tareas.add("**Una partida al día contra Maia en tu nivel**, sin reloj: piensa cada jugada lo que " +
+            "necesites, sobre todo en el $peor.")
         if (tareas.size < 3) {
             tareas.add("**La comprobación de diez segundos** antes de cada jugada: ¿jaque?, " +
                 "¿capturas?, ¿qué amenaza el rival?")
@@ -204,7 +208,11 @@ object Informe {
         return tareas.take(4)
     }
 
-    private fun formatear(cp: Int): String = when {
+    /** Si el alumno juega negras, la ventaja se cuenta desde su lado. */
+    private fun formatear(cp: Int, jugador: Side = Side.WHITE): String =
+        formatearBase(if (jugador == Side.WHITE) cp else -cp)
+
+    private fun formatearBase(cp: Int): String = when {
         cp >= 9000 -> "mate a favor"
         cp <= -9000 -> "mate en contra"
         else -> (if (cp > 0) "+" else "") + String.format("%.1f", cp / 100.0)

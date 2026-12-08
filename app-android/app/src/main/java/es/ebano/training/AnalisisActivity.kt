@@ -188,6 +188,8 @@ class AnalisisActivity : Activity() {
                             Toast.makeText(this, "Medalla: Cero colgadas", Toast.LENGTH_LONG).show()
                         }
                         tablero.sesion = partida
+                        // con negras se mira desde abajo: el tablero va girado, como en la partida
+                        tablero.girado = jugador == Side.BLACK
                         partida.irARaiz()
                         barra.sinDatos = false
                         refrescar()
@@ -312,8 +314,10 @@ class AnalisisActivity : Activity() {
             tablero.limpiarFlechas()
             val mejor = mejorLibre?.let { movimientoUci(partida.board, it) }
             if (mejor != null) tablero.mostrarFlecha(mejor.from, mejor.to)
-            barra.cp = cpLibre ?: 0
-            valor.text = cpLibre?.let { evalTexto(it) } ?: "…"
+            // la barra se mira desde el lado del alumno: si juega negras, el tablero va girado
+            val paraMi = cpLibre?.let { if (jugador == Side.WHITE) it else -it }
+            barra.cp = paraMi ?: 0
+            valor.text = paraMi?.let { evalTexto(it) } ?: "…"
             lista.text = ListaJugadas.construir(partida, marcasPorNodo())
             progreso.text = "Variante · jugada ${partida.profundidad}" +
                 if (pensandoLibre) " · Stockfish mirando…" else ""
@@ -345,7 +349,9 @@ class AnalisisActivity : Activity() {
             if (movida != null) tablero.mostrarFlecha(movida.from, movida.to)
         }
 
-        val cp = if (k == 0) r.evalInicial else r.evaluaciones.getOrElse(k - 1) { r.evalInicial }
+        val cpBlancas = if (k == 0) r.evalInicial else r.evaluaciones.getOrElse(k - 1) { r.evalInicial }
+        // se mira desde el lado del alumno: con negras, la barra y el número van al revés
+        val cp = if (jugador == Side.WHITE) cpBlancas else -cpBlancas
         // el «#-3» del mate, si esa jugada termina en mate forzado
         val mate = r.jugadas.getOrNull(k - 1)?.mate
         barra.cp = cp
