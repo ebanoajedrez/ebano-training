@@ -1,0 +1,531 @@
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate pasillo"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "17:49:06"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ El mate del pasillo es el jaque mate dado con la torre o con la dama en la última fila } 1. Ra8# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate del gancho"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "R7/4kp2/5N2/4P3/8/8/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "17:49:43"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Como su nombre lo indica, el caballo sirve como gancho para proteger la torre que realiza el mate } 1. Re8# { Excelente trabajo sigue asi } (1. Ra7+ { [%cal Ge7f8,Ge7d8] }) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de boden"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "2k5/8/8/8/8/3B2B1/8/3RK3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "17:50:39"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Ba6# (1. Bf5+ { [%cal Gc8b7] }) (1. Rc1+ { Recuerda que el mate de Boden se da con un alfil que amenaza al rey mientras que el otro alfil le quita las casillas de escape }) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate anastacia"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "4k3/4p3/8/4N3/8/8/8/R3K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "17:51:15"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Ra8# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate árabe"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "7k/R7/5N2/8/8/8/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "17:53:24"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Rh7# (1. Ra8+ { El rey escapa } { [%csl Rh7,Rg8][%cal Gh8g7] }) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de la coz"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "6rk/6pp/8/6N1/8/8/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "17:54:10"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Nf7# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Morphy"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "7k/7p/8/6B1/8/8/8/4K1R1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "22:45:32"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Bf6# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate pillsbury"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "5rk1/5p1p/8/8/8/8/1B6/4K2R w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "22:48:25"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Rg1# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Damiano"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "1kr5/1p6/1B6/8/8/Q7/8/4K2R w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "22:49:35"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qa7# (1. Qd6+ { Se puede interponer Torre intenta nuevamente. }) (1. Qf3) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Lolli"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "6k1/5p2/5PpQ/8/8/8/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "22:52:55"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qg7# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de la opera"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "4k3/3p4/8/8/8/B7/8/3K1R2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "22:56:27"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Rf8# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Anderssen"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "1k6/1P6/2K5/8/8/8/8/Q7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "22:59:41"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qa8# (1. Qa6 { Empate por rey ahogado }) (1. Kb6 { Empate por rey ahogado }) (1. Qh8+ { El rey escapa } { [%cal Gb8a7] }) (1. Qa7+ { Cuidado la dama aquí no tiene defensa } 1... Kxa7 { Cuidado la dama aquí no tiene defensa }) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate cola de golondrina"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "8/3q1r2/4k3/8/5P2/8/1Q6/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:15:38"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qe5# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate cola de milano"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "Q7/4p3/4kp2/8/4K3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:02:13"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qd5# (1. Qe8) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de peón"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "8/8/1Q6/5k2/5P2/4PK2/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:07:52"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. e4# (1. Qd4) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de la asfixia"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "2N2nk1/5p1p/8/8/8/8/1B6/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:57:55"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Ne7# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate del Greco"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "7k/6p1/8/8/8/1B6/8/3QK3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:18:22"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qh5# { [%csl Rg8] } *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate max Lange"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "3Q4/5Bpk/7p/8/8/8/8/3K4 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:23:48"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qg8# (1. Bg8+ Kg6) (1. Qh8+ Kxh8) (1. Qf8) (1. Bg6+) (1. Qg5) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Blackburne"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "5qk1/8/8/6N1/8/8/1BB5/3K4 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:25:46"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Bh7# { [%csl Rf7,Rg7,Rh8] } *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de Reti"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "R7/1pk5/2p5/8/7B/8/8/3RK3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:27:50"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Bd8# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Legal"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "3q1b2/4kB2/3p4/4N3/4P3/2N5/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:29:57"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Nd5# { [%csl Rf6,Re6,Rd7,Re8] } (1. Ng6+ Kf6) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate del cajón"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "4k3/8/5Q2/8/8/8/8/2KR4 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:31:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Rd8# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate Vokovic"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "4k3/7R/4N3/8/7B/8/8/2K5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:59:05"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Re7# { [%csl Rd8,Rf8,Rf7,Rd7] } (1. Rd8#) (1. Rh8+) (1. Be7) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate del triángulo"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "4q3/4k3/3R4/8/8/8/8/Q1K5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:33:20"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qf6# (1. Rd8) (1. Qa8) (1. Qh8) (1. Re6+) (1. Rd7+ Kxd7) (1. Qg7+) (1. Rg6) (1. Rf6) (1. Rc6) *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate pastor"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:37:31"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Qxf7# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate del loco(tonto)"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "rnbqkbnr/pppp1ppp/4p3/8/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:38:00"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+1... Qh4# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de alfil y caballo"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "1k6/1B6/1K3N2/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:43:14"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Nd7# *
+
+
+[Event "Mates típicos: los patrones de siempre"]
+[Date "2020.09.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Mates típicos: los patrones de siempre"]
+[ChapterName "Mate de alfil y caballo"]
+[Source "https://lichess.org/study/1lEUrB3N"]
+[FEN "k7/3N4/BK6/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2020.09.03"]
+[UTCTime "23:49:55"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+1. Bb7# *
+

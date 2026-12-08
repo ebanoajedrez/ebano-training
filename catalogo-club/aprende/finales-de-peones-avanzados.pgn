@@ -1,0 +1,1245 @@
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "I̲N̲T̲R̲O̲D̲U̲C̲C̲I̲Ó̲N̲"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[UTCDate "2022.02.05"]
+[UTCTime "19:01:34"]
+[Orientation "white"]
+
+{ En el siguiente estudio se llevará a cabo el análisis del libro “Los 100 finales que hay que saber” de Jesus de un manual clásico de finales.
+El libro en PDF puede encontrarse en el siguiente enlace:
+Nota: Debido a que Lichess solo permite un máximo de 64 capítulos por estudio, se ha dividido en 2 partes. Puedes encontrar la segunda parte de este estudio en el siguiente enlace: } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "**Movimientos Las Piezas**"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[UTCDate "2022.02.05"]
+[UTCTime "19:20:53"]
+[Orientation "white"]
+
+{ La movilidad de las piezas es algo curioso que todo jugador debe conocer como fundamento estratégico del porque es tan importante controlar el centro.
+Veamos los siguientes Ejemplos } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Ej01. Movilidad de la Torre"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "R6R/8/8/3RR3/3RR3/8/8/R6R w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "19:23:18"]
+[Orientation "white"]
+
+{ Una TORRE sin importar la casilla desde la que se encuentre tiene la posibilidad de ir a
+*14 casillas diferentes* Por lo que no es de Extrañar que se suelan utilizar desde los extremos, donde son menos susceptibles a un ataque } { [%csl Gb8,Gc8,Gd8,Ge8,Gf8,Gg8,Gh8,Ga7,Ga6,Ga5,Ga4,Ga3,Ga2,Ga1,Rg1,Rf1,Re1,Rc1,Rh2,Rh4,Rh6,Rh5,Rh3,Rh7,Rb1,Rh1,Rd1,Ga8] } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Ej02. Movilidad de un Caballo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "PNBBBBNP/NBRRRRBN/BR4RB/BR4RB/BR4RB/BR4RB/NBRRRRBN/PNBBBBNP w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "19:27:18"]
+[Orientation "white"]
+
+{ Para entender el siguiente diagrama considere:
+Peon = 1 Movimiento
+Caballo = 2 Movimientos
+Alfil = 4 Movimientos
+Centro = 8 Movimientos
+A diferencia de la torre, observamos que el Caballo pierde drásticamente su capacidad de movimiento a medida que se aleja del centro del tablero.
+Siendo así el centro el mejor lugar para él } { [%csl Bc6,Bd6,Be6,Bf6,Bf5,Bf4,Bf3,Be3,Bc3,Bc4,Be4,Be5,Bc5,Bd4,Bd3,Bd5] } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Ej03. Movilidad del Alfil"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/3BB3/3BB3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "19:34:04"]
+[Orientation "white"]
+
+{ EL alfil también pierde habilidad a medida que se aleja del centro, pero la caída no es tan drástica, sino que disminuye de 2 en 2 a media que avanza en diagonal hasta el final del tablero, quedando sus movimientos de la siguiente manera:
+-13 en el centro
+-11 en el cuadrado inmediato
+- 9 en el siguiente y terminando con
+- 7 en los extremos } { [%csl Ra1,Rb1,Rc1,Rd1,Re1,Rf1,Rg1,Rh1,Rh2,Rh3,Rh4,Rh5,Rh6,Rh7,Rh8,Rg8,Rf8,Re8,Rd8,Rc8,Rb8,Ra8,Ra7,Ra6,Ra5,Ra4,Ra3,Ra2] } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Ej04. Movilidad del Rey"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7N/8/8/8/K6p/8/8/k7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "19:46:22"]
+[Orientation "white"]
+
+{ El rey tiene una forma muy extraña de comportarse.
+Mientras que el rey de a4 puede llegar hasta el peón de h4 en 7 movimientos y cuenta con ¡393 diferentes formas de hacerlo!
+El rey negro solo puede llegar al caballo de h8 en 7 movimientos de ¡una sola forma! } { [%csl Rh4,Yh8][%cal Ra4d7,Rd7e7,Re7h4,Ya1h8,Ra4d1,Rd1e1,Re1h4,Ra4h4] } 1. Kb4 Kb2 2. Kc4 { Esta característica hace muy difícil a un rey defender un peón pasado. Y por otro lado, permite ciertos temas tácticos donde, a cambio de un sacrificio de peón, el recorrido del rey hasta su objetivo es obstruido o retrasado un par de jugadas permitiendo la coronación } { [%csl Rc3][%cal Rb2c3] } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/yrQRZ6fD"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "1̲.̲C̲U̲A̲D̲R̲A̲D̲O̲ ̲D̲E̲L̲ ̲P̲E̲O̲N̲"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "6k1/8/8/8/8/8/P7/7K w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ ¿Puede el peón coronar sin la ayuda de su rey?
+
+*Regla del Cuadrado:* Si con su jugada, el rey entra en el cuadrado del peón, entonces llegará a capturarlo, si no entra, el peón coronará } { [%csl Ra2,Rf2,Rf8,Ra8] } 1. a4 { [%cal Ra4e4,Re4e8,Re8a8,Ra8a4] } 1... Kf7 2. a5 { Está claro que en este caso el rey no ha entrado en el cuadrado del peón y las blancas ganan. } { [%cal Ga5d8,Gd8d5,Gd5a5,Ga5a8,Ga8d8] } 2... Ke6 { [%cal Ga5d5,Ga5a8,Ga8d8,Gd5d8,Ga5d8] } 3. a6 Kd6 { [%cal Ga6c6,Gc6c8,Ga6a8,Ga8c8,Ga6c8] } 4. a7 Kc7 5. a8=Q $18 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/Mw9vq342"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "1.2 Interponiendo el rey y apoyando el avance"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/4k3/2K5/8/8/8/1P6/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Observemos el nuevo diagrama. El rey negro está claramente dentro del cuadrado. En este caso el peón sólo podrá coronar, si cuenta con la ayuda de su rey. La forma más fácil de ayudar a su peón es "interponerse" en el
+camino del rey rival.
+REGLA:
+Si es posible, el rey del bando fuerte impedirá a su rival colocarse delante del
+peón. Si lo consigue, el peón coronará siempre. } 1. Kc7 { Impidiendo Rc8 seguido de Rb8 colocándose en el camino del peón . Además, desde esta casilla el rey apoya el avance del peón en sus últimas 3 casillas.
+Ante la imposibil idad de situarse delante, el rey negro intenta atacar el peón antes de que llegue a la zona defendida } { [%csl Gc7][%cal Gc6c7,Ge7e6] } 1... Ke6 2. b4 Kd5 3. b5 Kc5 4. b6 Kd5 5. b7 $18 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/5Q9qsfdg"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 02.- *El Peón en Sexta*"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "5k2/8/5PK1/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ LA OPOSCIÓN
+Hemos visto lo que pasa en los dos casos más simples:
+1 ) Cuando el rey no ayuda a su peón.
+2) Cuando con su ayuda impide que el rey rival se situé delante del peón.
+Pero la situación más interesante del final de rey y peón contra rey, se plantea cuando el rey solitario logra situarse, en algún momento, camino del peón. En ese caso, todo depende de la posición relativa de los reyes. } 1. f7 { Aquí e l peón avanza y e l rey negro s e tiene que apartar, permitiendo al blanco apoyar el último paso de su peón . } 1... Ke7 2. Kg7 Kd6 3. f8=Q+ *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/eeyQj2X1"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "2. 2 El peón en sexta"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "5k2/8/5PK1/8/8/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Sin embargo el resultado cambia radicalmente si les toca jugar a las negras. El motivo es que el peón no logra coronar si en el momento de avanzar a séptima los reyes están enfrente el uno del otro. Se dice entonces que los reyes están en oposición, como sucede después de la primera jugada de las negras:
+
+En el final de rey y peón contra rey, la oposición de los reyes es decisiva con el peón en sexta.
+
+1 ) El bando fuerte no debe precipitarse en avanzar el peón.
+2) Sólo debe avanzarlo a sexta en una de estas dos situaciones:
+a) cuando su camino a la coronación esté despejado, o
+b) cuando con ello logre la oposición de los reyes, (pero esto normalmente, sólo puede conseguirse si el rey ha avanzado a sexta antes que el peón). } 1... Kg8 2. f7+ (2. Kg5 Kf7 3. Kf5 Kf8 4. Kf4 Kf7 5. Kf5 Kf8 6. Ke6 Ke8 7. f7+ Kf8 8. Kf6) 2... Kf8 3. Kf6 { 1/2-1/2 Draw by stalemate. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/KR4HoyN1"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "2.3 El peón en sexta"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "k7/8/2P5/K7/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Aunque los reyes ocupen otras posiciones iniciales, con el peón en la sexta fila, sus maniobras vienen guiadas por la oposición, como veremos en el análisis de este diagrama y el siguiente. } 1. Ka6 (1. Kb6 Kb8) 1... Kb8 2. Kb6 Kc8 (2... Ka8 3. c7 (3. Kc7 Ka7 4. Kd7 Kb8 5. c7+ Kb7 6. c8=Q+)) 3. c7 Kd7 4. Kb7 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/qxu82AeI"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "2.4 El peón en sexta."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/6k1/4P3/6K1/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ La Oposición se puede perder. } 1. Kf5 { Con esta jugada se pone al rey negro en un aprieto porque vaya donde vaya perderá la oposición. Sacamos de aquí la importante conclusión de que :
+"La oposición ya conseguida, se puede perder, si alguna de las casillas necesarias
+para mantenerla es Inaccesible." } 1... Kg8 (1... Kf8 2. Kf6) 2. Kg6 Kf8 3. Kf6 Ke8 4. e7 Kd7 5. Kf7 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "2.5 El peón de Caballo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/8/5kp1/7K/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] Veamos el diagrama : El rey blanco debe mover y no puede tomar la oposición, mientras
+que si se coloca delante del peón sabemos que se verá obligado a dejar su posición de bloqueo en la próxima jugada. Con un peón central esta posición sería perdedora, pero con el peón de caballo, aprovechando una circunstancia especial, puede salvarse. } 1. Kh1 { [%anno "alfilesdenuble", alfilesdenuble] Esta e s l a jugada correcta. Esta situación relativa de los reyes que se denomina oposición
+diagonal no suele servir de mucho, pero en esta ocasión funciona. } 1... Kf2 { [%anno "alfilesdenuble", alfilesdenuble] Esta sería la jugada que aseguraría la coronación del peón si este no fuera de caballo.
+Pero ahora el rey blanco esta ahogado y la posición es tablas. Contra otras jugadas el
+peón negro tampoco logra coronar porque el rey blanco recupera la posición de bloqueo
+inexpugnable delante del peón } (1... Kg4 2. Kg2) *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/HmVn5H1j"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 03.- *Las Casillas Críticas*"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "5k2/8/4K3/5P2/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Si el rey del bando fuerte se sitúa en una de las casillas críticas el peón corona.
+Para el peón en quinta las casillas críticas son las tres delante de él (e6, f6 y g6, las marcadas en el diagrama).
+
+Puesto que el rey ya está en una de ellas, las blancas ganan. } { [%csl Ge6,Gf6,Gg6] } 1. Kf6 Ke8 2. Kg7 Ke7 3. f6+ Ke6 4. f7 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/2TjjNOwC"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "3.2 El peón de caballo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7k/5K2/8/6P1/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Una vez más el peón de caballo plantea dificultades adicionales, pero la regla de las casillas críticas se sigue cumpliendo. Tan sólo hay que actuar con un poco más de cuidado. } 1. Kg6 (1. Kf6 Kh7 (1... Kg8 2. Kg6 Kh8 3. Kf7 Kh7 4. g6+ Kh8 5. g7+ Kh7) 2. Kf7 (2. g6+ Kh8 3. g7+ Kg8) 2... Kh8 3. Kg6) (1. g6 { ahogado }) 1... Kg8 2. Kh6 Kh8 3. g6 Kg8 4. g7 Kf7 5. Kh7 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/t7uGfZsM/ootEq8Az"]
+[Date "????.??.??"]
+[White "100 Endgames"]
+[Black "Diagram"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "3.3 El peón detrás de quinta."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "5k2/8/8/8/3PK3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Si el peón está por detrás d e la quinta fila las casillas críticas están dos filas
+por delante del peón. } { [%csl Ge6,Gd6,Gc6] } 1. Kd5 (1. Ke5 Ke7) 1... Ke7 2. Kc6 Kd8 3. Kd6 Kc8 4. Ke7 Kc7 5. d5 Kc8 6. d6 Kb7 7. d7 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "3.4 La oposición distante."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/1kp5/8/8/8/K7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] Si es el rey blanco el que avanza a la segunda, entonces el negro tomará la oposición.
+¿Cómo manejar esta situación? A veces esto puede lograrse con la denominada oposición
+a distancia. } { [%csl Gb3,Gc3,Gd3] } 1. Kb1 { [%anno "alfilesdenuble", alfilesdenuble] Cuando los reyes se sitúan en la misma columna, con un número impar (3 o 5) de casillas entre ambos se dice que están en oposición distante.
+Es un método eficaz para limitar el avance del rey rival. } 1... Kb4 2. Kb2 c4 3. Kc2 c3 4. Kc1 Kb3 5. Kb1 c2+ 6. Kc1 Kc3 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "3.5 El tiempo de reserva."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/6k1/8/6K1/8/6P1/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] Recordamos que las casillas criticas para el peón en la tercera, están dos filas por delante, y por lo tanto para este caso son f5 , g5 y h5. El rey blanco y a está en ellas y por lo tanto debe ganar, pero ¿cómo superar la oposición planteada por el rey rival para seguir avanzando?
+Precisamente puede hacerse gracias al tiempo de reserva del peón. } 1. g4 Kh7 2. Kf6 Kh6 (2... Kh8 3. Kg6 Kg8 4. g5 Kf8 5. Kh7 Ke7 6. g6 Kd6 7. g7 Kc5 8. g8=Q) 3. g5+ *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 04.- *El Peón de Torre*"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/8/6kp/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] En este diagrama no importa a quien le toque jugar, siempre es tablas. } 1. Kh1 { [%anno "alfilesdenuble", alfilesdenuble] L a s blancas pierden la oposición, pero no importa porque hay ahogado de todas formas. } 1... Kh4 2. Kg1 { [%anno "alfilesdenuble", alfilesdenuble] Conclusión : Con peón de torre, si el rey defensor se pone delante, es tablas. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "4.2. La inutilidad del número"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/7p/7p/7p/7p/6kp/7p/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] Aquí vemos que si el rey débil se pone delante, ni con 6 peones de torre se puede ganar. } 1. Kh1 Kf4 2. Kxh2 Kg4 3. Kh1 Kg3 4. Kg1 h2+ 5. Kh1 Kg4 6. Kxh2 h3 7. Kh1 Kg3 8. Kg1 h4 9. Kh1 h5 10. Kg1 h6 11. Kh1 Kf3 12. Kh2 Kg4 13. Kh1 Kg3 14. Kg1 h2+ 15. Kh1 { [%anno "alfilesdenuble", alfilesdenuble] Y de nuevo hay que perder el peón avanzado para evitar el ahogado y así hasta perderlos
+todos o no avanzarlos nunca. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 05.- *El Encierro del Rey Fuerte*"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/p7/8/1k6/3K4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] En l a posición del diagrama las negras amenazan Rb2 aclarando el camino de su peón hasta el final, pero juegan las blancas. } { [%csl Gc2,Gc1] } 1. Kc1 { [%anno "alfilesdenuble", alfilesdenuble] Impidiendo Rb2, y amenazando Rb1 . } 1... Ka2 { [%anno "alfilesdenuble", alfilesdenuble] Es la única forma de evitar que el rey blanco se coloque delante del peón, pero después de esta jugada el rey negro pierde su movilidad
+y no podrá dejar paso a su peón . } 2. Kc2 a4 (2... Ka3 3. Kb1 Kb3 4. Ka1 a4 5. Kb1 Kb4 6. Ka1 Kb3 7. Kb1 a3 8. Ka1) 3. Kc1 a3 4. Kc2 Ka1 5. Kc1 { [%anno "alfilesdenuble", alfilesdenuble] Y no hay nada que hacer. El rey no puede salir y si avanza el peón, es él el que queda ahogado.
+Conclusión : Para hacer tablas contra el peón torre, basta con poner el rey delante, pero también con ocupar una de las dos casillas de la columna alfil más próximas. En este caso c1 o c2. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/MhkEyOGi"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 06.- *Torre vs Alfil* - (Rincón Malo)"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "6k1/5R2/6K1/8/8/8/8/6b1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ La lucha de la torre contra el alfil suele terminar en tablas, pero el bando débil tiene que tener cuidado con algunas posiciones si su rey queda confinado a la banda. Especialmente peligroso es llevar el rey al rincón malo.
+En el final de torre contra alfil el rincón malo es el del color del alfil. } 1. Rf1 { el procedimiento consiste en obligar al alfil a salir de su escondite detrás del rey blanco para amenazar mate en la oct } (1. Rb7?? Kf8 { y el rey no podrá ser obligado a volver al rincón malo }) 1... Bh2 (1... Bd4 2. Rd1 Bb6 3. Rb1 Bc7 4. Rc1 { y no es posible seguir evitando el mate en la octava fila }) 2. Rh1 Bg3 3. Rg1 Bh2 4. Rg2 { la torre toma dos de las casillas seguras si : } 4... Bd6 (4... Bf4 5. Kf5+ Kf8 6. Kxf4) 5. Rd2 Be7 6. Rc2 (6. Rd7?? Kf8 { y el rey ,de nuevo ,no volverá al rincón malo }) 6... Kf8 7. Rc8+ Bd8 8. Rxd8+ { el negro recibirá mate pronto } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/Zv8fHuoo"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 07.- *Torre contra Alfil* (Rincón Bueno)"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7k/R7/7K/8/8/1b6/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ aquí la defensa es tan fácil que es perfecamente razonable dirigirse a él desde el principio ( al rincón bueno, o sea , el rincón del color diferente al alfil) } 1... Bc4 2. Ra8+ Bg8 { ahora la torre y el rey deben aflojar la presión para evitar el ahogado, } 3. Ra7 (3. Kg5 Kg7 4. Ra7+ Kh8 5. Kg6 Bc4 6. Ra3 Bd5 7. Rh3+ Kg8 8. Re3 Kh8 { es una variante similar }) 3... Bb3 4. Kg6 (4. Rh7+ Kg8 5. Rb7 Bd5 { el alfil siempre tiene suficientes casillas en la diagonal }) 4... Bc4 { la ´única precaución que debe tener el alfil, es colorcarlo a distancia suficiente para dar jaque en la diagonal b1-h7 si fuera necesario: } (4... Be6?? 5. Rh7+ Kg8 6. Re7) 5. Rh7+ Kg8 6. Rc7 Bd3+ 7. Kh6 Be4 { 1/2-1/2 } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/VLkxPxVL"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 8. Torre contra caballo rey. Rey y caballo en la banda"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/8/3k4/r7/3NK3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ En la lucha contra la torre, el caballo presenta más dificultades que el alfil, aunque la mayoría de posiciones son tablas. EN ESTE FINAL ES ALTAMENTE RECOMENDABLE MANTENER EL CABALLO CERCA DEL REY. No existe ningún peligro aunque el caballo y el rey sean rechazados a la banda del tablero. } 1. Nf2+ { la primera jugada es claramente única } 1... Ke3 2. Nd1+ Kf3 3. Nc3 (3. Kf1 Re2 4. Nc3) 3... Rc2 4. Nd1 { 1/2-1/2 } (4. Nd5?? { es un error, aunque muchas veces el proceso es tácticamente difícil( para el bando fuerte) el bando fuerte debe ir restringiendo los movimientos del caballo, pero debe aprovechar los jaques dobles y las clavadas } 4... Rc4 { evitando el regreso por b4. } 5. Nb6 (5. Nf6 Rd4 { corta casi todas las casillas del caballo } 6. Nh7 Kf4 7. Nf8 Kf5 $19 { [%csl Gd5,Gd6,Gd7,Gd8,Ge6,Gf6,Gg6] } 8. Nh7 Rd8) 5... Rb4 6. Nc8 (6. Nd5 Re4+ 7. Kf1 Rd4 8. Nc3 Rd3 $19) 6... Rb7 7. Kd2 Kf4 { el rey negro se dirige a capturarlo } 8. Ke2 Ke5 $19) 4... Re2+ 5. Kf1 Rh2 6. Ke1 Rc2 7. Kf1 $10 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/K5HBWB4V"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 9. Rey y caballo en el rincón del tablero(contra torre)"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "r7/8/8/8/8/6k1/6N1/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Pero todo cambia si el rey y el caballo están en el rincón del tablero, sin importar quien de los dos ocupe la casilla de la esquina.
+No hace falta ningún análisis la movilidad del blanco está restringida y se pierde de forma inmediata. no hace falta ningún análisis, no importa quién juegue, las blancas pierden inmediatamente el caballo.
+Conclusión en la lucha de caballo contra torre hay dos situaciones que hay que evitar :
+1) separar caballo del rey
+2) tener ambas piezas en el rincón ( incluso con el caballo en g2)
+La fase de atrapar el caballo puede llegar a ser complicada. } 1. Ne1 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "CABALLO CONTRA PEON"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ [%anno "alfilesdenuble", alfilesdenuble] 3 . Caballo contra un peón
+
+Comenzamos el trabajo suavemente. Una vez superados los más básicos, el primer grupo de finales que se debe dominar, sin tener ninguna laguna, son los que enfrentan a una pieza contra un peón. De este grupo el caso del alfil es trivial, porque basta con comprobar si el alfil puede controlar alguna de las casillas por las que pasa el peón, por el contrario el caso de la torre es el más complejo. Los casos del caballo y la dama son intermedios.
+
+Comenzamos por el caso del caballo. Podemos decir que este es el capítulo más fácil del libro. Sin embargo es tan fundamental como todos los otros. Si conocemos con precisión una serie de posiciones claves en las cuales un caballo se enfrenta a un peón, vamos o conseguir dos claros beneficios:
+1) Calcular con rapidez las liquidaciones desde un final más complicado.
+2) "Intuir" con exactitud otras posiciones más complejas, en las cuales se produce el mismo duelo de caballo contra peón pasado, pero con más piezas en el tablero. Esto sin contar con el beneficio habitual de la confianza (el estado opuesto a las dudas) que nos permite evitar muchos errores. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/FxP0BSiK"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 10. Caballo contra peón en séptima"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/K7/8/8/8/1k6/1N1p4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+1. Nd1 { jugada única. } 1... Kc2 2. Nf2 { lo más fácil es alejar el caballo del rey contrario y evitar las molestias } 2... Kc3 3. Ka6 Kd4 4. Kb5 Ke3 5. Nd1+ Ke2 6. Nb2 { 1/2-1/2
+Conclusión- Contra cualquier peón de las 4 columnas centrales en septima:
+1) si el caballo puede situarse delante del peón es tablas
+2) si no puede situarse delante entonces debe controlar la casilla de coronación " de lado" y es tablas.
+3) si no puede situarse delante y no puede controlar la casilla de coronación " de lado" desde la misma fila del peón, entonces el peón corona } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/pgBBe3VD"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 11. El peon de caballo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/4N3/1p6/7K/1k6 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ ¿Qué pasa cuando el caballo no puede situarse delante del peón, pero controla la casilla de coronación?
+Como nos demuestra el análisis, en este caso es preferible, si se puede elegir, controlar el peón desde la fila en laque está, o por decirlo de otra forma más gráfica, "controlarlo de lado" en vez de "controlarlo desde atrás". } 1... b2! { Una jugada excelente y muy fácil de realizar si se sabe que "en el caso del peón de caballo en séptima,si el caballo no logra colocarse delante del peón, entonces no puede pararlo" } (1... Kc2? 2. Nd6 b2 (2... Kd3 3. Nb5 { [%cal Gb5a3,Ga3b1] }) (2... Kc3 3. Ne4+ Kd4 (3... Kd3 4. Nc5+ Kc3 5. Nxb3) 4. Nd2 b2 5. Nb1 Kd3 6. Kg2 Kc2 7. Na3+ Kb3 8. Nb1 $10) 3. Nc4) 2. Nd2+ Kc1 3. Nb3+ Kd1 $19 { Conclusión: En el caso del peón de caballo en séptima:
+1) Si el caballo se coloca delante del peón, es tablas.
+2) Si no puede colocarse delante, el peón corona. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/LBowNrvx"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 12. El peón de torre en sexta"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/K7/4N3/8/7p/7k/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ En el caso de la lucha con el caballo, el peón de torre es el más peligroso, el motivo es que el caballo tiene m´ás dificultades para maniobrar. } { [%cal Ge5g4,Gg4e3,Ge3f1] } 1. Ng4+ (1. Nc4 { también hace tabñas, gracias a un detalle táctico, } 1... Kg2 (1... Kg1 2. Ne5 Kf1 3. Ng4 Kg2 4. Kb5 Kf3 5. Nh2+ Kg3 6. Nf1+ Kg2 7. Ne3+ Kf3 8. Nf1) 2. Ne3+ Kf2 3. Ng4+ Kg3 4. Ne3 h2 5. Nf1+ Kg2 6. Nxh2) (1. Nf3+?? Kg2 2. Nh4+ Kf2 { [%cal Gh3h1] } (2... Kg3 3. Nf5+ Kf4)) 1... Kg3 { [%cal Gb4d3] } 2. Ne3 Kf3 3. Nf1 Kf2 4. Nh2 { el caballo se mueve al rededor del circuito correcto formado por las casillas h2-f1-e3-g4 . 1/2-1/2
+CONCLUSIÓN: El caballo hace tablas contra el peón de torre en sexta si puede colocarse delante de él. Si sólo controla la casilla de avance, entonces para hacer tablas debe hacerlo desde el circuito corecto g4-e3-f1 ( para el rincón de h1) pero no desde f3 } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/SwOQCLHH"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 13. El peón de torre en séptima"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "K7/8/8/5N2/8/3k3p/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ En este caso el caballo puede ser desalojado o capturado siempre por el rey rival. Las esperanzas de tablas dependen de la ayuda del propio rey, pero son muchas más de las que parecen a primera vista. } 1. Ng3 h2 { [%csl Gf3] } 2. Kb7 { el rey negro parece estar muuy cerca, pero de pronto cuando intenta acercarse no es tan fácil, el caballo ha levantado una barrera que son las casillas marcadas, el rey no puede cruzarla sin perder el peón. } { [%csl Ge4,Ge3,Ge2,Gd2] } 2... Kd4 (2... Ke3 3. Nf1+ Ke2 4. Nxh2) (2... Kd2 3. Nf1+ Ke2 4. Nxh2 { [%csl Gg4,Gb4,Gg5,Gb5][%cal Gb4a2,Gb4c2,Gc2a1,Gb4d3] }) 3. Kc6 Ke5 4. Kc5 (4. Nh1 Ke4 5. Kc5) 4... Kf4 5. Nh1 Kf3 6. Kd4 Kg2 7. Ke3 Kxh1 8. Kf2 { 1/2-1/2 Draw by stalemate. } { CONCLUSIÓN : El caballo solo no puede detener al peón de torre en séptima, pero su capacidad para construir barreras es un recurso que le permite resistir mientras l lega la ayuda de su rey. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/VQf6ekTO"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 13.1 La otra barrera"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/2K5/8/8/4N3/2k5/7p/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+1... Kd3? (1... Kc2 { el rey se adelanta a la construcción de la barrera y se prepara a sortearla , pero en este caso no es suficiente, el rey blanco llega a defender el caballo desde f4 } 2. Ng3 Kd1 3. Kd6 Ke1 4. Ke5 Kf2 5. Kf4 $10 Kg2 6. Kg4 Kg1 7. Kf3 { 1/2-1/2
+CONCLUSIÓN : el caballo solo no puede detener el peón de torre en séptima, pero su capacidad para construir barreras le permite resistir mientras llega la ayuda de su rey. }) (1... Kd4 2. Nf2 { [%csl Ge5,Ge4,Ge3,Gd3] } (2. Ng3? Ke5 3. Kc6 Kf4 4. Nh1 Kf3 5. Kd5 Kg2 6. Ke4 Kxh1 $19)) 2. Ng3 { y aparece la barrera que ya conocemos en la posición anterior } { [%csl Ge4,Ge3,Ge2,Gd2] } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/3wC1fUL3"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 14. El rey y el caballo dan mate"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/8/p7/2K1N3/k7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Existe una situación muy excepcional en que el caballo, ayudado por su rey, puede llegar a dar mate al rey rival. Esta ocasión se presenta, si el rey queda atascado delante de su peón de torre en sexta (o séptima). La maniobra es siempre rápida, y requiere cierta precisión, por la posibilidad del ahogado.
+Conocer este final debe servir principalmente para no caer en esta posición, cegado por el deseo de ganar. } 1. Nc1 { La maniobra puede ser un poco más complicada, si el caballo está en otra casilla, pero sabiendo el objetivo es siempre fácil descubrirla,
+cuando existe. } 1... a2 2. Nb3# { 1-0 White wins by checkmate. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/QIH8u9IG"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 15. La casilla tonta del caballo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "3k4/1n6/8/P7/8/8/7K/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ La segunda casilla de la gran diagonal, en este caso b7 (o en su caso g7, b2 o g2) podría denominarse la casilla tonta del caballo. } 1. a6 Kc8 2. a7 $18 { b7,b2,g2,g7 podría denominarse la casilla tonta del caballo, a pesar de no estar en la banda su movilidad es bastante pobre. en este caso el caballo está en la peor casilla imaginable, no solo no para el peón, si no que impide que su propio rey lo haga. } { [%csl Gb7,Gb2,Gg2,Gg7] } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/XdBGIsuO"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 16. Dama contra peón en séptima, el método ganador"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "6K1/8/3Q4/8/8/8/5kp1/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ La tarea de las blancas ea relativamente sencilla. De momento la dama debe dar jaques para evitar la coronación del peón. } 1. Qf4+ { La dama se acerca } 1... Ke1 2. Qg3+ { Una maniobra necesaria, la repeticón de jaques no consigue progresos, si el rey negro oscila entre e2 y f2 } 2... Kf1 3. Qf3+ { el jaque clave ahora el rey está obligado a situarse delante del peón. } 3... Kg1 4. Kg7 { ahora el rey blanco se acerca } 4... Kh2 5. Qf2 Kh1 6. Qh4+ Kg1 7. Kg6 { se repite el proceso , para seguir acercando el rey } 7... Kf1 8. Qf4+ Ke1 9. Qg3+ Kf1 10. Qf3+ Kg1 11. Kg5 Kh2 12. Kh4 Kg1 (12... g1=Q 13. Qh3#) 13. Kg3 Kh1 14. Qxg2# { CONCLUSIÓN : La dama gana contra un peón normal( columnas b,d,e y g) en séptima si puede dar jaques } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/plNO03PG"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 16. Dama contra peón en séptima, exepción"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "2Q5/3K4/8/8/8/8/3kp3/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ acá las blancas no pueden ganar porque no tienen ni un jaque. Esta posición es típica de una carrera de peones. } 1... e1=Q { La partida esta igualada } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/BEbaorGb"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 17. Dama contra peón de torre en séptima"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/5K1P/8/8/3q4/8/8/2k5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ El recurso del ahogado, que se produce en los peones de álfil y de torre. La dama puede dar jaques, pero de nada sirve obligar al rey a situarse delante de su peón, porque en ese momento estará ahogado y el bando fuerte no tendrá tiempo para acercar el rey. } 1. Kg8 Qd8+ 2. Kg7 Qg5+ 3. Kf7 Qh6 4. Kg8 Qg6+ 5. Kh8 { aquí está la diferencia, la dama negra debería retirarse y el blanco saldría de h8 u amenazaría de nuevo coronar el peón. } 5... Kd2 { ahogado } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/91cC7g32"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 17. Dama contra peón de torre en séptima. Rey fuerte cerca."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/6KP/8/4k3/3q4/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Y ahora veremos la excepción de la excepción. Como hemos visto en el Final 16 es que la dama sola no basta para ganar. Necesita la ayuda de su rey para crear una red de mate. Por lo tanto el rey tiene que estar cerca. Pero ¿cuanto de cerca?
+
+El rey fuerte cerca
+
+En muchos libros podrá ver la línea que separa la zona ganadora de la de tablas, pero ¿se va a acordar de ella? Por experiencia puedo decirle que no. Olvídese de las ominosas figuras geométricas irregulares. Trate de comprender la esencia, analizando las dos variantes de este ejemplo. Después formularemos la conclusión.
+Hemos elegido está posición porque el rey negro ocupa una casilla desde la cual puede ganar con cualquiera de las dos maniobras típicas que demostramos a continuación. } 1... Qd7+ { [%csl Gg6,Gf7] } 2. Kg6 (2. Kg8 Qe6+ 3. Kg7 { [%csl Gd6,Gf6] } 3... Qe7+ 4. Kg8 Kf6 5. h8=Q+ Kg6 { las blancas no pueden parar el mate, a pesar de tener una dama y el turno de juego, debido a la mala posición de sus dos piezas. Una posición que hay que conocer. }) 2... Qe6+ 3. Kg7 { [%csl Gd6][%cal Gd6e7] } 3... Qe7+ 4. Kg8 Kf6 5. h8=Q+ Kg6 { Conclusión: para ganar contra un peón de torre en séptima el rey del bando fuerte debe estar a dos pasos de una de las dos casillas críticas (f7 o g6 en este caso) } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/GlHEqRBr"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 18 . Dama contra un peón de alfil en séptima."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/5P2/3K4/8/8/1k6/8/q7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Con el peón de alfil también hay un recurso de ahogado, pero la situación es más compleja, puesto que el rey del bando débil puede estar a un lado u otro del peón y las posibilidades de tablas son diferentes en uno y otro caso. } 1. Ke7 (1. f8=Q?? Qa3+ 2. Ke6 Qxf8) 1... Qe5+ 2. Kd7 Qf6 3. Ke8 Qe6+ 4. Kf8 { esto permite al rey negro acercarse una casilla } 4... Kc4 5. Kg7 { ya no será posible ganar más tiempos para acercar más el rey. } 5... Qe7 (5... Qg4+ 6. Kh8 Qh5+ 7. Kg8 Qg6+ 8. Kh8 Qxf7) 6. Kg8 Qg5+ 7. Kh8 Qf6+ 8. Kg8 Qg6+ 9. Kh8 { aquí está el detalle, se amenaza coronar y si } 9... Qxf7 { es ahogado.
+CONCLUSIÓN: lo mismo que pasaba con el peón de torre, para ganar contra un peón de alfil en séptima, la dama necesita la colaboración de su rey. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/egeg8xHq"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 18.1 Dama contra peón: Rey defensor en el lado bueno."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/5PK1/8/6k1/8/8/q7/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Con el rey en el lado bueno, la zona ganadora es menor que con el peón de torre. El motivo es que no es posible ganar con una jugada tranquila de rey. después de la coronación del peón. } { [%csl Gg6,Ge7] } 1... Qa7 2. Kh8 { CONCLUSIÓN: Contra el peón de alfil en séptima, si el rey débil está en el lado bueno ( el del rincón) , para ganar, el rey fuerte necesitar estar a 1 paso de una de las 2 casillas criticas, g6 o e7. ( en este caso) } (2. Kg8 Kg6 3. f8=N+ Kh6 4. Ne6 Qe7 5. Nd4 Qg7#) 2... Kg6 3. f8=Q Qh7# { 0-1 Black wins by checkmate. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/jsPyc3ue"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 18.2 Dama contra peón de Alfil. Rey en el lado malo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/4KP2/8/8/6k1/8/q7/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Rey en el lado malo
+Con el peón de alfil en séptima y el rey en el lado malo del peón, la zona ganadora es mucho mayor, incluso mayor que con el peón de torre. Como vamos a analizar, hay dos imágenes de mate. Una con el rey defendiendo a la dama en la casilla d2 y la otra, obligando al rey del bando débil a pasar al otro lado, la que ya hemos visto en el diagrama anterior, con el rey fuerte en g6. Aquí vemos el procedimiento para ganar llegando a g6.
+
+La primera fase es fácilmente comprensible, se trata de obligar al rey a pasar al otro lado. } 1... Qa7+ 2. Ke8 Qb8+ 3. Ke7 Qe5+ 4. Kd7 Qf6 5. Ke8 Qe6+ 6. Kf8 Kg5 { el rey aprovecha el tiempo ganado para acercarse a g6. } 7. Kg7 Qe7 (7... Qd7?! 8. Kh8) 8. Kg8 Kg6 9. f8=Q (9. f8=N+) 9... Qh7# { 0-1 Black wins by checkmate. } { CONCLUSIÓN: Contra peón de alfil en séptima, si el rey débil esta en el "lado bueno" (el del rincón), para ganar, el rey fuerte necesita estar a 1 paso de una de las 2 casillas criticas, g6 o e7. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/e91esMyY"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 18 2.1 Dama contra peón de Alfil"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/4KP2/8/1k6/8/8/q7/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Veamos que pasa si el rey fuerte está por el otro lado del tablero.
+El mate en d7
+Con el rey dentro de la zona ganadora, pero a dos pasos de d7, hay que jugar con cuidado para evitar que el rey pase al lado bueno sin perder tiempos. } 1... Qa3+ { los otros jaques también ganan, pero obligan a finar en la segunda jugada } { [%csl Gd7,Gg7] } (1... Qa7+ 2. Kf8 Qg1 { no dejando pasar al rey blanco al lado bueno }) 2. Ke8 (2. Kf6 Qf8 { demasiado fácil }) 2... Qa8+ 3. Ke7 Qe4+ 4. Kf8 (4. Kf6 Qd4+ 5. Ke7 (5. Kg6 Qh8) 5... Qg7 6. Ke8 Kc6 $19) 4... Qh7 { impidiendo que el rey blanbo pase al lado bueno, no hay que apresurase acercando nuestro } (4... Kc6 5. Kg7 $10) 5. Ke8 Kc6 6. f8=Q Qd7# { Conclusión: En la lucha de dama contra peón de alfil en séptima, y con el rey débil en el lado malo del peón, el bando fuerte gana si tiene su rey a 2 pasos de una de las dos casillas críticas ( en este caso d7 y g6). } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/WbSaQ6WI"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 19. Dama contra peón: Un truco demasiado frecuente"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/3K4/8/4Q3/2p5/1k6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ El diagrama nos muestra un peón de alfil en séptima. y e l rey fuera de la zona ganadora.( aunque al lado de ella ). Por lo tanto es tablas. pero hay un par de trucos que es conveniente conocer. Si el jugador que conduce las piezas blancas es un experto. probablemente trate de llevarnos a la posición crítica después de algunas jugadas de simple mareo. } 1. Qb3+ Ka1 2. Qe3 Kb1 3. Qe4 Kb2 4. Qe2 Ka1 { La jugada correcta } (4... Kb1?? 5. Kc4 c1=Q+ 6. Kb3 { y el negro no puede evitar el mate }) (4... Kc3?? 5. Qe5+ Kb3 (5... Kd2 6. Qd4+ Ke1 7. Qc3+ Kd1 8. Qd3+ Kc1 9. Kc4 Kb2 10. Qc3+ Kb1 11. Kb3 c1=Q 12. Qd3+ Ka1 13. Qa6+ Kb1 14. Qa2#) 6. Qa1) *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/s1omK6e1"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "19.1 Dama contra peón: El mismo truco al otro lado."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/4K3/8/1Q6/2pk4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+1. Qb2 Kd1 2. Qb3 Kd2 3. Qa2 Kc3 { jugada única, pero bien extraña y que tienen dificultades en encontrar todos los que no conocen a fondo la posición } (3... Kd1?? { es la jugada natural y el error que lleva a la conclusión familiar } 4. Kd4 c1=Q 5. Kd3 { y el negro no puede evitar el mate }) (3... Kd3?? 4. Qb2 Kd2 5. Kd4 Kd1 6. Kd3 c1=Q 7. Qe2#) 4. Qa1+ Kd2 $10 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/QeWcUcxw"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 20. Dama contra Dama"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/8/k2K4/2Q5/q7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Lo primero que debemos observar es que no siempre los dos jugadores coronan dama. la partida es tablas. Sobre todo saber que hay muchas posibilidades de perder. si la dama se corona en la casilla del rincón. Es posible que en esos primeros momentos en que la dama está en la banda, pueda ser obstaculizada por su rey y capturada. O es posible caer en una red de mate. Si es así generalmente las variantes son simples. } 1. Qc5+ Ka2 (1... Ka4?? 2. Qa7+ Kb3 3. Qxa1) (1... Kb3 2. Qb5+ Ka3 3. Qa5+ Kb2 4. Qb4+ Ka2 5. Kc2) 2. Qc4+ Ka3 (2... Kb2 3. Qb4+) 3. Qa6+ Kb2 4. Qb5+ Ka3 (4... Kc1 5. Qc4+ { Esta variante es muy importante. porque nos enseña dos cosas:
+1 ) No se gana una la dama blanca en cualquier posición inicial.
+2 ) E l bando débil debe buscar esta posición relativa del rey y la dama si es posible. } 5... Kb2 (5... Kd1 6. Qc2+ Ke1 7. Qe2#) 6. Qb4+) 5. Qa5+ Kb2 6. Qb4+ Ka2 (6... Kc1 7. Qd2+ Kb1 8. Qc2#) 7. Kc2 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/kLMG4mDe"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 21. Torre contra peón. Los reyes no se molestan"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "4R3/8/7K/8/1kp5/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:39"]
+[Orientation "white"]
+
+{ Un método simple ( pero que funciona pocas veces) es contar los tiempos , para el bando de la torre, los tiempos que tardan la torre y el rey en controlar la casilla de coronación del peón, para el bando del peón, los tiempos que necesita el rey en apoyar la coronación y el peón en llegar a la octava.
+la típica situación en que funciona es cuando cada uno de los reyes está a un lado diferente del peón, pero incluso en este caso hay que ser cauto } 1. Kg5 { Las blancas necesitan 5 tiempos para controlar la casilla de coronación con las dos piezas, las negras 5 para coronar. La conclusión es clara, si comiezan las blancas ganan, si comiezan las negras es tablas } 1... c3 (1... Kc3 { es la más resistente, el rey negro quiere impedir la entrada del rey blanco } 2. Kf4 Kd2 3. Rd8+ { gana un tiempo importante } 3... Ke2 4. Rc8 Kd3 5. Kf3 { oposición, si el negro avanza el pe´on } 5... c3 6. Rd8+ Kc4 7. Ke2 c2 8. Kd2) 2. Kf4 c2 3. Rc8 Kb3 4. Ke3 Kb2 5. Kd2 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/ZtPTwFxY"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 21 Torre contra peón: Los reyes se molestan poco"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/5K2/8/8/4pk2/8/8/R7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ Es importante en estos finales, contar los tiempos.
+El rey tarde 5 tiempos en controlar la coronación del peón y las negras necesitan 4 tiempos para apoyarlo, si salen las blancas llegan a tiempo. } { [%csl Gh7,Gg7,Gg6,Gh6,Gh8,Gg8,Gf8,Ge8,Gc8,Gd8,Ga8,Gb8] } 1. Ke6 e3 2. Kd5 e2 3. Kd4 Kf3 4. Kd3 Kf2 5. Kd2 $18 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/IoludtEu"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 22. Rey defensor en tercera, el corte horizontal"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7K/6R1/1k6/p7/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ El corte horizontal es efectivo cuando el rey del bando débil queda en la tercera fila y es completamente ganador cuando el peón } 1. Rg5 (1. Rg8? { el rey blanco no llega a tiempo } 1... Kc5 2. Kg7 a4 3. Kf6 a3 4. Ke5 Kc4 5. Ke4 a2 6. Ra8 Kb3 7. Kd3 Kb2 $10 8. Rb8+ Kc1 9. Rd8) 1... a4 { el rey negro no puede pasar, sólo queda comprobar que el avance del peón también es inutil } 2. Kg7 a3 (2... Ka6 3. Kf6 Kb6 4. Ke6 Ka6 5. Kd6 Kb6 6. Rh5 a3 7. Rh3 a2 8. Ra3) 3. Rg3 a2 4. Ra3 $18 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/UMM51Tdj"]
+[Date "2019.03.02"]
+[Round "-"]
+[White "FischerNine"]
+[Black "lichess AI level 8"]
+[Result "0-1"]
+[WhiteElo "1423"]
+[TimeControl "-"]
+[Termination "Normal"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 22.1 el corte no es contundente , pero aún así Tg5 gana"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7K/6R1/2k5/1p6/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rg5 Kb6 2. Kg7 Ka5 3. Kf6 Kb4 4. Ke5 Kc4 5. Rg4+ (5. Ke4 b4 6. Rg8 Kc3 7. Ke3 Kc4 (7... b3 8. Rc8+ Kb2) 8. Kd2) 5... Kc5 6. Ke4 Kc4 (6... b4 7. Kd3 b3 8. Kc3) 7. Ke3+ Kc3 8. Ke2 b4 9. Kd1 Kb3 10. Kc1 Kc3 11. Rg7 Kb3 12. Rb7 Kc3 13. Kb1 Kb3 14. Rb6 Kc3 15. Ka2 Kc4 16. Rb7 Kc3 17. Rc7+ Kd3 18. Kb3 Ke4 19. Kxb4 { 0-1 White resigns. } 0-1
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/794IN819"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 23. El rey fuerte en la zona de atrás del peón"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7R/8/2K5/8/1pk5/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ "la coronación de caballo" } 1. Rh4+ Kc3 2. Kc5 (2. Kb5 { es un intento de rodeo que no llega a tiempo } 2... b3 3. Ka4 b2 { y al rey blanco le falta un tiempo para rodear }) 2... b3 3. Rh3+ Kc2 4. Kc4 b2 5. Rh2+ Kc1 (5... Kb1 6. Kb3 Ka1 7. Rxb2) 6. Kc3 b1=N+ { única jugada , pero perfectamente suficiente. , a partir de acá lo más fácil para no perder el caballo es mantenerlo cerca del rey , esta situación ya la estudiamos en el final 8 y por eso sabemos que si el peón coronara en la columna de torre, el caballo se perdería. Este recurso es eficaz con todos los demás peones } (6... b1=Q?? 7. Rh1#) 7. Kd3 Na3 8. Kc3 (8. Rh1+ Kb2 9. Rh6 Kc1) 8... Nb1+ 9. Kb3 Nd2+ 10. Kc3 Nb1+ 11. Kd3 Na3 12. Ra2 Nb1 13. Rc2+ Kd1 14. Rg2 Kc1 { 1/2-1/2 } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/PEIgkYPB"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 23.1 El rodeo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7R/3K4/8/2pk4/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ en este ejemplo todas las piezas están una fila más arriba que en el anterior, y el rey blanco tiene tiempo de aplicar un nuevo recurso, el rodeo } 1. Rh5+ { si jugaran las negras no habría tiempo } (1. Kc7 c4 2. Kb6 Kd4 3. Kb5 c3 4. Kb4 c2 5. Rc8 Kd3 6. Kb3) 1... Kd4 2. Kc6 c4 3. Kb5 c3 4. Kb4 c2 5. Rc5 Kd3 6. Kb3 { y el peón cae.
+Resumen de ideas interesantes.
+1) La presión del rey fuerte desde atrás es ineficaz contra peones de las columnas b a g , debido a la coronación de caballo.
+2) el procedimiento eficaz es el rodeo.
+3) el rey no tiene tiempo de rodear con el peón en la quinta fila
+4) con peón de caballo a veces hay unos temas de ahogado. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/g0yCzokC"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 24. El rey fuerte en una zona lateral"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/7K/3pk3/8/8/3R4 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+1. Kg4 { ganando la oposición , para empujar al rey contrario , la clave es llegar a g3 en la siguiente jugada y empujar entonces } 1... Ke3 (1... d3? { Permite el desplazamiento inmediato del propio rey } 2. Re1+ Kd4 3. Kf3 d2 4. Rd1 Kd3 5. Kf2 $18) 2. Kg3 { continua la oposición para empujar eficazmente, las negras no pueden esquivarla porque tienen que mantener se al lado de su peón } 2... d3 3. Kg2 (3. Re1+ Kd2 4. Kf2 { y el rey blanco ha llegado a la zona clave y puede ayudar a su torre. } 4... Kc3 5. Ke3 Kc2 6. Ra1 d2 7. Ke2 Kc3 8. Rd1) *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/RKpXy8O6"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 24.1 Ganando un tiempo con jaque"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "R7/8/8/8/2K3p1/8/5k2/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+1. Rf8+ (1. Kd3 g3 2. Rf8+ Ke1 $10 { evitando ponerse delante del peón }) 1... Ke2 2. Rg8 Kf3 3. Kd3 { empujando con el hombro } 3... g3 4. Rf8+ Kg2 5. Ke2 $18 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/FOiDgjnf"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 24.2 Empuje de reyes y ganancia de tiempo con jaque"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/8/8/4p3/7K/5k2/R7 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+1. Ra2+ { de nuevo el rey negro tiene la posición ideal respecto a su peón y este jaque es muy molesto para él.
+Otras jugadas no ganan: } (1. Ra8 e3 2. Rf8+ Kg1 3. Re8 Kf2 4. Kh2 e2 5. Rf8+ Ke3 $10) 1... Kf3 2. Ra8 e3 3. Rf8+ Ke2 4. Kg2 $18 { Resumen de ideas interesantes:
+1) con los reyes en el mismo lado del peón los recursos principales son el empuje mutuo y los jaques de la torre
+2) para posiciones normales de la torre, el bando fuerte gana si consigue la oposición lateral de los reyes antes de que el peón llegue a la sexta fila ( ver serie de empuje lateral después del final 28) } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/7hUDadNn"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 25. La torre delante del peón"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/5K2/8/4pk2/4R3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ Estudio de reti, 1928. Este famoso final compuesto pro Reti, ilustra una situación de zugzwang , que tiene importancia teórica. } 1. Re2 { De momento nos interesa más analizar la jugada natural } (1. Re1 e4 { se produce la posición de zugzwang que queremos discutir, la oposición de los reyes impide al rey blanco acercarse, cualquier jugada de torre por la primera fila permite avanzar el peón, y las jugada de la torre a e2 o e3 o el jaque en f1, facilitan al negro ganar tiempos en el futuro. } 2. Ke7 { el intento más lógico , el rey blanco intenta rodear } (2. Rf1+ Kg4 3. Ke6 e3 4. Ke5 e2 { aquí está la ganancia de tiempo } 5. Ra1 Kf3 6. Kd4 Kf2 $10) (2. Re2 Kf4 3. Ke6 Kf3 4. Re1) 2... Ke5 { es escencial mantener la oposición de los reyes, otras jugadas permiten el rodeo } (2... Kf4 3. Ke6 e3 4. Kd5 Kf3 5. Kd4 e2 6. Kd3 { completando el rodeo }) 3. Kd7 Kd5 { manteniendo la oposición y el zugzwang no hay progreso }) 1... e4 2. Re1 { las negras no pueden mantener la posición y se confirma que es doble zugzwang } 2... Ke5 3. Ke7 { ahora el rey negro debe dar paso a su rival y permitir el rodeo. } 3... Kf4 4. Kd6 Kf3 5. Kd5 e3 6. Kd4 $18 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/mAqXHJ9B"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 26. Temas especiales del peón de caballo"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "3K4/4R3/8/1p6/8/2k5/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+1. Rc7+ { Ganando un tiempo con el jaque } 1... Kb3 (1... Kd3 2. Rb7 Kc4 3. Kc7 b4 4. Kb6 b3 5. Ka5 Kc3 6. Ka4 b2 7. Ka3 Kc2 8. Ka2) 2. Kd7 (2. Rb7? b4 3. Kc7 Kc3) 2... b4 3. Kd6 { El rey blanco se sigue acercando, pero evitando que el rey negro salga "por el lado bueno del peón de caballo" } (3. Kc6 Kc4 4. Kb6+ Kd3 { basta con contar las negras necesitan 4 tiempos para coronar y las blancas 5 para controlar b1 con el rey y la torre , por tanto es tablas } 5. Ka5 b3 6. Rb7 Kc2 7. Ka4 b2 $10) 3... Ka2 4. Kc5 { ahora no importa ocupar la columna c , pero } (4. Kd5 { tambien gana. }) (4. Ra7+?! Kb2 5. Rc7 (5. Kc5? Kc3 $10) 5... b3 6. Kd5 Ka1 7. Kc4 b2 8. Ra7+ Kb1 9. Kb3 Kc1 10. Rc7+ Kb1 11. Rc8 Ka1 12. Ra8+ Kb1 13. Ra2 Kc1 14. Rxb2) 4... b3 5. Kb4 b2 6. Ra7+ { con cualquier otro peón el rey podría mover a la izquierda, pero aquí debe obstruir su peón. } 6... Kb1 7. Kb3 Kc1 8. Rc7+ Kb1 9. Rb7 Kc1 10. Ka2 $18 { Conclusión: Si se puede obligar al rey a ponerse delante de su peón de caballo ( o de torre), sus opciones disminuyen drásticamente } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/XcBXpcO0"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 27. Peón de torre, el empuje desde atrás."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7R/8/1K6/8/pk6/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ El blanco gana de corrido, sin sutilezas. } 1. Rh4+ Kb3 2. Kb5 a3 3. Rh3+ Kb2 4. Kb4 a2 5. Rh2+ Kb1 6. Kb3 a1=N+ (6... a1=Q 7. Rh1#) 7. Kc3 { y el caballo se pierde de inmediato.
+Conclusión: el empuje del rey desde atrás( unido a los jaques de torre) es eficaz con el peón de torre, recordemos que no lo es con los demás. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/ipaRYtq4"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 28. Peón de torre. El empuje lateral"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7R/8/8/8/8/8/pk1K4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+1. Rb8+ Ka1 2. Ra8 Kb1 3. Rb8+ Ka1 4. Rc8 Kb1 $10 *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/dUaNFWCO"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 28.1 La posición límite"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "7R/8/8/8/8/pk1K4/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ jugando las negras hacen tablas y jugando las blancas ganan, Tb8 } 1... Kb2 { esquivando el empuje del rey rival } (1... a2 2. Rb8+ Ka3 3. Kc2 a1=N+ (3... a1=Q 4. Ra8+ Kb4 5. Rxa1) 4. Kc3) 2. Rb8+ Kc1 { sería tonto obstruirse el peón, porque no hay tiempo para ahogarse } 3. Kc3 (3. Ra8 Kb2) 3... a2 4. Ra8 Kb1 5. Rb8+ Kc1 $10 (5... Ka1?? 6. Rf8 Kb1 7. Rf1# { Conclusión el peón de torre no es peor que otros contra el empuje lateral gracias a la posibilidad de ahogado. }) *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/NEZbYSW3"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 29 el peón gana a la torre"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/2P2k2/3K4/5r2/8/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ Da la posición de los reyes y el peón, y jugando el bando de la torre, solo hay dos casillas en el tablero donde la torre pierde. Son las dos marcadas en el fiabrama , f5 y g5. } { [%csl Gf5,Gb5] } 1... Rf6+ 2. Kd5 { la primera sutileza, hay que evitar } (2. Kd7 Rf1 $10) 2... Rf5+ 3. Kd4 { y ahora hay que evitar } (3. Kc4 Rf1 { puede parecer que el rey negro no puede vitar los jaques, pero hay una casilla para esconderse y es b7. Tan solo hay que encontrar la forma de atravesar la columna c. }) 3... Rf4+ 4. Kd3 Rf3+ 5. Kc2 { [%csl Gc1][%cal Gf3f1,Gf1c1] } 5... Rf2+ 6. Kb3 { esta es la forma , ahora el rey se esconde en b7 sin problemas. } 6... Rf3+ 7. Kb4 Rf4+ 8. Kb5 Rf5+ 9. Kb6 Rf6+ 10. Kb7 { 1-0 } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/6nFn9o35"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 30. Los reyes no participan , la torre por detrás."]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "8/8/P7/1P5k/8/8/7K/5r2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ Cuando los reyes no participan, la torre suele capturar los peones, excepto que ambos estén muy avanzados. Esta es la posición límite cuando los reyes no participan. Si las blancas juegan, ganan y si no, pierde. } 1. b6 (1. a7 Ra1 2. b6 $18 { si jugaran las negras ganan aplicando el siguiente plan:
+1) Colocar la torre detrás del peón avanzado
+2) atacar el otro peón y capturar ambos.
+1. ... Ta1 2. Rf3 Ta5 y ganan . } { [%csl Gb6,Ga7][%cal Ga1a6] }) 1... Rb1 (1... Rf6 2. a7 $18 { y un peón corona. }) 2. a7 { Conclusión: Dos peones unidos en sexta ganan a una torre, y también uno en séptima y el otro en quinta. si los peones están más atrás , y la torre se situa detrás del más adelantado, entonces los captura. } *
+
+
+[Event "Finales de peones: casillas y oposición"]
+[Site "https://lichess.org/study/JVfjtWq9/EfQL9wuj"]
+[Date "2022.02.05"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones: casillas y oposición"]
+[ChapterName "Final 31. Los dos reyes participan, el rey fuerte frena los peones"]
+[Source "https://lichess.org/study/3FphrK6k"]
+[FEN "r3k3/8/3PP3/3K4/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2022.02.05"]
+[UTCTime "18:42:40"]
+[Orientation "white"]
+
+{ Cuando el rey del bando fuerte ayuda a la torre a detener los peones, casi siempre se gana. Específicamente si el rey logra colocarse delante, ni la posición más favorable ( excepto coronación inmediata ) salva al bando de los peones. } 1. Ke5 Ra1 2. Kd5 Re1 3. d7+ Ke7 { y los peones caen } *
+

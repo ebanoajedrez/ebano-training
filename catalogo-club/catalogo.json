@@ -2,58 +2,58 @@
   "actualizado": "2026-12-08",
   "packs": [
     {
-      "id": "como-jugar-la-apertura",
+      "id": "apertura-como-jugar",
       "modulo": "aprende",
-      "titulo": "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL",
+      "titulo": "Apertura: cómo jugarla con criterio",
       "version": 1,
-      "bytes": 52442,
-      "sha256": "59f98f38623c4362a856ac74f9cb552cb1b324b36026e81693c7d448099a08f1",
-      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/como-jugar-la-apertura.pgn"
+      "bytes": 45969,
+      "sha256": "be892e4589ef41af4da48fc811e281e8cdb30c5123595488fe0508aa318037e1",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/apertura-como-jugar.pgn"
+    },
+    {
+      "id": "estrategia-medio-juego",
+      "modulo": "aprende",
+      "titulo": "Estrategia de medio juego",
+      "version": 1,
+      "bytes": 19701,
+      "sha256": "c77b357695abb8fff46a77caf5497a679e94fd8044024699e4e84af3e9bb3d93",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/estrategia-medio-juego.pgn"
+    },
+    {
+      "id": "finales-de-peones-avanzados",
+      "modulo": "aprende",
+      "titulo": "Finales de peones: casillas y oposición",
+      "version": 1,
+      "bytes": 65634,
+      "sha256": "7675715427582af54e3bbde94894a241adce5eb285647ad7ac71aa9f30b9e350",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-de-peones-avanzados.pgn"
     },
     {
       "id": "finales-de-peones",
       "modulo": "aprende",
-      "titulo": "15 Finales de PEONES | Finales",
-      "version": 1,
-      "bytes": 24629,
-      "sha256": "f799586a69ef10036af2379c7460350af292d73281785f3b67a69e9867fbd40a",
+      "titulo": "Finales de peones: los básicos",
+      "version": 2,
+      "bytes": 12585,
+      "sha256": "dcddd952d63703f46da66291437a07769889a697555cb41f6ca828da59b87f31",
       "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-de-peones.pgn"
     },
     {
-      "id": "finales-de-torres-lucena-philidor",
+      "id": "finales-de-torre",
       "modulo": "aprende",
-      "titulo": "Rook Endgames (Philidor and Lucena Positions)",
+      "titulo": "Finales de torre: Philidor y Lucena",
       "version": 1,
-      "bytes": 21885,
-      "sha256": "724aa3fedd136c88da0dc4ecab31f0ffb196c2931ad03e6ed1bea73767d718f0",
-      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-de-torres-lucena-philidor.pgn"
+      "bytes": 144518,
+      "sha256": "000bb8b7638778c6b56015b6b4b3650add93e9e02d2872456de4485b203787b3",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-de-torre.pgn"
     },
     {
-      "id": "finales-peones-casillas-criticas",
+      "id": "mates-tipicos",
       "modulo": "aprende",
-      "titulo": "Finales de peones - Casillas críticas/oposición",
+      "titulo": "Mates típicos: los patrones de siempre",
       "version": 1,
-      "bytes": 15293,
-      "sha256": "22bb1414ac9d0824c013b241ef9d39ed1446838a9811eb5498a424a510ff3e64",
-      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-peones-casillas-criticas.pgn"
-    },
-    {
-      "id": "patrones-de-mate",
-      "modulo": "aprende",
-      "titulo": "Basic Checkmate Patterns (Rating Level 400-1400)",
-      "version": 1,
-      "bytes": 42832,
-      "sha256": "a28edb8cecb3fede2b34612661ec67ed9539d66fd09ef7e2ec4a1f6b1003825a",
-      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/patrones-de-mate.pgn"
-    },
-    {
-      "id": "principios-de-apertura",
-      "modulo": "aprende",
-      "titulo": "Principios de apertura",
-      "version": 1,
-      "bytes": 16753,
-      "sha256": "04bdd55d0fde3dec62b82cac03a82dfb51cdc4561ce6b1c43c32a01e755024cb",
-      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/principios-de-apertura.pgn"
+      "bytes": 12868,
+      "sha256": "c4c913bbcf901398087e0d8cb5114f1da0d147bf3fb9e7efa3abc68fb1daf73d",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/mates-tipicos.pgn"
     }
   ]
 }

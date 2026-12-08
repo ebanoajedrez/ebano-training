@@ -1,13 +1,12 @@
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: (*) QUÉ ES LA APERTURA DE AJEDREZ"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "B21"]
 [Opening "Sicilian Defense: McDonnell Attack"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "(*) QUÉ ES LA APERTURA DE AJEDREZ"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/sobZCrMn"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:41:02"]
 [Orientation "white"]
@@ -23,16 +22,15 @@ Las primeras jugadas determinarán las futuras estrategias de ataque y defensa. 
 (*) Test: https://view.genially.com/6130f335e59c180d0ec0a2c5 } 1. e4 (1. d4 { [%csl Ge5][%cal Gd4e5] } 1... Nf6 2. c3 (2. Nf3 Ne4 { [%cal Gf6e4] })) (1. f3) (1. Nf3) 1... c5 (1... e5 2. Nf3 (2. Qf3 Nc6 3. Bc4 { [%cal Gf3f7] }) (2. Qh5 { [%csl Ge5][%cal Gh5e5] }) 2... Nc6 { [%cal Gc6e5] } (2... d6 { [%cal Gd6e5] }) (2... f6 3. Nxe5 fxe5 4. Qh5+ g6 { [%cal Gh5e5,Gh8e5] } (4... Ke7 5. Qxe5+ Kf7 { [%csl Ge5,Gf7] } 6. Bc4+ { [%cal Gf1c4,Gc4f7] } 6... Kg6 { [%cal Ge5f5] } 7. Qf5+ { [%csl Gf5] } 7... Kh6 8. d3+ { [%cal Gc1h6] } 8... g5 9. h4 { [%csl Gg5][%cal Gh4g5] } (9. Qxg5+ Qxg5) 9... Be7 { [%cal Ge7g5] } 10. hxg5+ { [%cal Gh1h6] } 10... Kg7 11. Qf7# { [%csl Gf7] }) 5. Qxe5+ { [%cal Ge5e8,Ge5h8] } 5... Kf7 (5... Qe7 6. Qxh8 Qxe4+ 7. Kd1 { [%csl Gc2][%cal Gd1c2,Ge4g2,Gf1g2] }) 6. Qxh8 Bg7 { [%csl Gh7][%cal Gh8h7] } 7. Qxh7 { [%cal Gh7h3] }) 3. Bc4 Nf6 (3... d6 4. Nc3 Bg4 5. d3 Nf6 6. Be3 Be7 (6... Qd7 7. Qe2 Be7 8. O-O O-O { [%csl Ga1,Gf1] }) 7. Qe2 O-O) 4. Nc3 (4. d3 d6 5. Nc3 Be7 6. Bg5 O-O 7. O-O Bg4 8. Qd2) 4... d6 5. d3 Be7 6. O-O (6. Be3 Bd7 7. Qd2 O-O 8. O-O { [%csl Gf1,Gg1] }) 6... O-O 7. Be3 Bg4 8. Qe2 Qd7 9. Rad1) (1... g6) (1... e6 2. d4 d5) (1... d5 2. d4 e6 { [%cal Ge7e6] }) (1... f6 2. Bc4 d6 3. Bxg8 { [%cal Gc4g8] } 3... Rxg8 { [%cal Gc4g8] }) 2. f4 d5 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: NORMAS BÁSICAS DE LA APERTURA:"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "NORMAS BÁSICAS DE LA APERTURA:"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/uSl327Z9"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.06.18"]
 [UTCTime "10:07:10"]
 [Orientation "white"]
@@ -42,16 +40,15 @@ principios, que tienen que ser una guía para los jugadores
 principiantes. Así, se pueden evitar graves errores. } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 1. AVANZAR PEONES PARA DOMINAR EL CENTRO"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C41"]
 [Opening "Philidor Defense"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "1. AVANZAR PEONES PARA DOMINAR EL CENTRO"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/4hMRYNPO"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:26:41"]
 [Orientation "white"]
@@ -61,16 +58,15 @@ principiantes. Así, se pueden evitar graves errores. } *
 El primer peón que se avanza es, generalmente, el del rey o el de la dama (dos casillas). Los círculos indican las casillas que el peón blanco está amenazando. } 1. e4 { Avance correcto } (1. d4 { Avance correcto } 1... d5 (1... e5 { [%cal Gd4e5] } 2. dxe5)) (1. c4 { [%cal Gc2c4] } 1... e5) (1. f4 { [%csl Ge1][%cal Gd8h4,Gh4e1] } 1... e6 { [%cal Gd8h4,Gh4e1] } 2. g4 { [%cal Gg2g4,Gf2f4] } 2... Qh4# { [%cal Gh4e1] }) (1. h4 { [%cal Gh2h4] }) (1. b3) (1. h3 { [%csl Gh3][%cal Gh2h3] }) (1. a4) 1... e5 { Avance correcto } { [%csl Ge5][%cal Ge7e5] } (1... g6 { [%cal Gf8g7] } 2. d4 { Avance correcto } (2. Nc3 { [%csl Gc3] }) 2... Bg7 3. Nf3) (1... a5 { [%csl Ga5][%cal Ga7a5] }) (1... h5 2. d4 { [%csl Gd4,Ge4][%cal Gc1f4,Gf1d3,Gd1d3] } 2... b5 { [%cal Gb7b5] } 3. Bxb5) (1... f5 2. exf5 d5 { [%csl Gf5][%cal Gc8f5] } 3. Nf3) (1... d5 { [%csl Gd5][%cal Ge4d5] } 2. exd5 Qxd5 { [%cal Gd8d5] }) (1... c5 { [%csl Ge4] }) 2. Nf3 d6 (2... f6) (2... Qe7) (2... Qf6) (2... Nc6 3. Bc4 { [%cal Ge1g1] }) (2... Bd6 { [%cal Gd6e5] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Avance de peón incorrecto. Ejemplo 1"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "A00"]
 [Opening "Kádas Opening"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Avance de peón incorrecto. Ejemplo 1"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/Mi5oJ3nd"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:27:53"]
 [Orientation "white"]
@@ -79,16 +75,15 @@ El primer peón que se avanza es, generalmente, el del rey o el de la dama (dos 
 avanzar los peones de los caballos en las primeras jugadas. } 1. h4 { Avance correcto } { [%csl Gg5][%cal Gh2h4,Gh4g5] } (1. a4 { Avance correcto } { [%csl Gb5][%cal Ga4b5] }) (1. e4 { [%cal Ge2e4] } 1... c5 { [%csl Ge4] } (1... f5 2. exf5)) (1. d4) (1. c4 { [%csl Gc4,Gd5][%cal Gc2c4,Gc4d5] }) (1. g3 { [%csl Gf4,Gg3][%cal Gg3f4,Gg2g3] } 1... d5 (1... g6 2. Bg2 { [%cal Gg2b7] } 2... Bg7 3. e3 Nf6 4. b3 { [%csl Gb2][%cal Gc1b2,Gb2g7,Gg2c6] } 4... Nc6 5. Bb2) 2. Bg2 { [%csl Gd5][%cal Gg2d5,Gf1g2] }) (1. f3 { [%cal Gg1f3] }) (1. g4 { [%csl Gh4][%cal Gg2g4,Gh2h4] }) (1. b4) (1. b3) (1. e3 { [%cal Ge2e4] }) (1. a3) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Avance de peón incorrecto. Ejemplo 2"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C20"]
 [Opening "King's Pawn Game: King's Head Opening"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Avance de peón incorrecto. Ejemplo 2"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/sQoCnNQo"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:28:39"]
 [Orientation "white"]
@@ -97,16 +92,15 @@ avanzar los peones de los caballos en las primeras jugadas. } 1. h4 { Avance cor
 puede mover ningún alfil ni tampoco el caballo del rey. } 1. f3 { Avance correcto } (1. f4 { [%cal Gg2g3] } 1... e5 2. g4 Qh4# { [%cal Gh4e1] }) (1. c4 { [%csl Gd5][%cal Gc2c4,Gc4d5] }) (1. d4) (1. b4 { [%csl Gb4,Gc5][%cal Gb2b4,Gb4c5] }) (1. g3 { [%csl Gg2][%cal Gf1g2,Gg2b7] }) (1. e4 { [%csl Gd4][%cal Gd2d4] }) (1. a4 { [%csl Gb5][%cal Ga2a4,Ga4b5] }) (1. g4 { [%cal Gg2g4,Gb2b4] }) 1... e5 2. e4 (2. Nc3) (2. g4 { [%cal Gd8h4,Gh4e1] } 2... Qh4# { [%cal Gh4e1] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1. Avance de peón"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1. Avance de peón"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/S012uFn1"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.07.07"]
@@ -116,16 +110,15 @@ puede mover ningún alfil ni tampoco el caballo del rey. } 1. f3 { Avance correc
 { Valora la jugada e indica si es correcta o incorrecta y marca que casillas domina el último peón que se movió. } 1. g4 (1. Nf3 { [%csl Ge5] }) (1. d3 { [%cal Gd3e4] }) (1. Nc3) (1. c3) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2. Avance de peón"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "B06"]
 [Opening "Modern Defense"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2. Avance de peón"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/Q2FivxEL"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqkbnr/pppppp1p/6p1/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.07.07"]
@@ -135,16 +128,15 @@ puede mover ningún alfil ni tampoco el caballo del rey. } 1. f3 { Avance correc
 { Valora la jugada e indica si es correcta o incorrecta y marca que casillas domina el último peón que se movió. } 1. d4 { [%cal Ge2e4,Gd2d4,Gf8g8,Gg8g7] } (1. a4 { [%cal Gd2d4] }) (1. c3 h6 2. f3 { [%csl Gf3][%cal Gg1f3,Gb1c3] }) (1. d3 { [%cal Gf1c4] }) (1. f4) 1... Bg7 { [%cal Gg7d4] } 2. Nf3 { [%csl Gd4][%cal Gf3d4] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 2. SACAR LOS CABALLOS Y LOS ALFILES CUANTO ANTES MEJOR"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C46"]
 [Opening "Three Knights Opening"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "2. SACAR LOS CABALLOS Y LOS ALFILES CUANTO ANTES MEJOR"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/F0NcjReA"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:31:07"]
 [Orientation "white"]
@@ -155,16 +147,15 @@ Al desarrollar el caballo, vale la pena aprovechar para amenazar a piezas del ad
 nuestras. } 1. e4 (1. Nf3) 1... e5 2. Nf3 { [%csl Gd6][%cal Gd7d6,Gb8c6,Gf7f6,Gd8e7,Ge7f6] } (2. Bc4 { [%cal Gf1a6] }) (2. Ne2 { [%cal Gf1c4,Gd1g4] }) (2. Nh3 { [%cal Gg1h3] }) 2... Nc6 { [%cal Gf3e5,Gg1f3,Gf3d4,Gf3g5] } (2... d6 3. Nc3 (3. Nxe5 dxe5 { [%cal Gf1b5] } 4. Bb5+ Bd7 { [%cal Gd7b5] })) (2... Qe7 { [%cal Gf8b4] }) (2... Qf6 { [%csl Gf6] }) (2... Bd6 { [%cal Gd7d6] }) (2... Nf6 { [%cal Gf6e4] } 3. Nc3 { [%cal Gc3e4,Gf6e4] } 3... Nc6) (2... f6 { [%csl Gh5][%cal Ge8h5] }) 3. Nc3 { [%csl Gc3] } (3. Bc4 { [%cal Ge1g1] } 3... Nf6 { [%csl Ge4][%cal Gb1c3] } 4. Ng5 (4. Nc3 Bb4 5. O-O { [%csl Gb4,Gc3][%cal Gb4c3,Gf8b4] } (5. d3 { [%csl Ge4][%cal Gd3e4] } 5... Bxc3+ (5... d6 { [%csl Ge3][%cal Gc1e3] } 6. Be3 (6. a3 { [%cal Ga3b4] } 6... Bxc3+ (6... Ba5 { [%csl Ge3][%cal Gc1e3] } 7. Be3) 7. bxc3 { [%cal Gc3d4] }) (6. Bg5 { [%cal Gg5d8] }) 6... Bg4 7. O-O (7. a3 Bxc3+ 8. bxc3 O-O { [%csl Gb7][%cal Ge1c1,Gb7b1] } 9. O-O Qd7 { [%cal Gd1e2] } 10. Qe2 (10. h3 Bxf3 11. Qxf3)) 7... Nd4 { [%cal Gf3d4] } 8. Bxd4 exd4 { [%cal Gc3d5] } 9. Nd5 { [%cal Gd5b4,Gd5f6] }) 6. bxc3 { [%csl Ge4][%cal Gf6e4,Gd3e4] }) 5... Bxc3 6. dxc3 Nxe4 { [%cal Gd2c3,Gb2c3] }) (4. d3) 4... d5 5. exd5 Nxd5 { [%cal Gd8g5] } 6. d3 { [%cal Gc1g5] }) 3... d6 (3... Nf6 4. Bc4 { [%csl Gc4][%cal Gf1c4] } 4... Bc5 5. O-O O-O) 4. Bc4 { [%csl Ge5,Gf3][%cal Gf3d4,Gf3e5] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Desarrollo correcto de piezas menores"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C50"]
 [Opening "Italian Game: Giuoco Pianissimo, Italian Four Knights Variation"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Desarrollo correcto de piezas menores"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/TokyKXL0"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:32:21"]
 [Orientation "white"]
@@ -172,16 +163,15 @@ nuestras. } 1. e4 (1. Nf3) 1... e5 2. Nf3 { [%csl Gd6][%cal Gd7d6,Gb8c6,Gf7f6,Gd
 1. e4 e5 2. Nf3 Nc6 { Al jugar el caballo negro, se desarrolla una pieza menor y, a la vez, se defiende al caballo negro amenazado. Después las blancas han colocado el alfil en c4. } { [%cal Gg1f3,Gc6e5] } (2... d6 { [%cal Gd6e5] }) (2... f6) (2... Qe7 { [%cal Ge7e4] }) (2... Qf6 { [%cal Gf6e5] }) (2... Bd6 { [%cal Gc7e5,Gd7d6] }) 3. Bc4 { [%cal Gf1c4,Gf3e5] } (3. Nc3 Nf6 { [%csl Gf3,Gc3] }) 3... Nf6 { [%csl Ge4][%cal Gf6e4] } 4. Nc3 { [%csl Gc3,Gf3][%cal Gb1c3] } (4. d3 { [%csl Ge4][%cal Gd3e4] }) 4... Bc5 (4... Nxe4 5. Nxe4 d5 { [%cal Gd5c4,Gd5e4] } 6. Bb5 dxe4 7. Nxe5 { [%cal Ge5c6,Gb5c6] }) 5. d3 (5. O-O O-O) 5... O-O 6. O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Desarrollo incorrecto de piezas menores"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C20"]
 [Opening "King's Pawn Game: Alapin Opening"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Desarrollo incorrecto de piezas menores"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/CV3T6DLW"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:33:25"]
 [Orientation "white"]
@@ -190,16 +180,15 @@ nuestras. } 1. e4 (1. Nf3) 1... e5 2. Nf3 { [%csl Gd6][%cal Gd7d6,Gb8c6,Gf7f6,Gd
 El caballo negro de la columna de la torre no domina el centro. } (2... Nf6 { [%csl Gf6][%cal Gf8c5,Gd8e7] }) (2... Ne7 { [%csl Ge7,Ge2][%cal Gg8e7] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Desarrollo incorrecto de piezas menores"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C44"]
 [Opening "King's Knight Opening: Normal Variation"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Desarrollo incorrecto de piezas menores"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/MYVXfJQX"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:34:04"]
 [Orientation "white"]
@@ -207,16 +196,15 @@ El caballo negro de la columna de la torre no domina el centro. } (2... Nf6 { [%
 1. e4 Nc6 (1... e5 2. Nf3 Nc6 3. a3 Nf6 { [%csl Ge4][%cal Gf6e4] } 4. Bd3) (1... Nf6 2. Bd3 { [%cal Gd2d3,Gc1g5] } (2. d3 { [%csl Gc1][%cal Gd3e4,Gc1g5] }) (2. Nc3 { [%csl Ge4][%cal Gc3e4] })) 2. Nf3 e5 3. Bd3 { El alfil blanco impide el avance del peón de la dama y dificulta el desarrollo del alfil negro de las blancas. } { [%csl Ge4][%cal Gd2d3,Gd3e4] } (3. Bc4 { [%cal Gf1c4] } 3... Nf6 { [%csl Ge4][%cal Gf6e4] } 4. Bd3 { [%csl Ge4,Gd3][%cal Gd3e4,Gc4d3] } (4. d3)) (3. h3 Nf6 { [%cal Gf6e4] } 4. Bd3 { [%csl Gd2,Gc1][%cal Gc1g5,Gd2d4] } (4. d3) (4. Nc3 { [%csl Ge4][%cal Gc3e4] })) (3. c3 Nf6 { [%csl Ge4][%cal Gf6e4] } 4. Bd3 { [%csl Gd4][%cal Gd2d4] } (4. d3 { [%csl Ge4][%cal Gd3e4] })) (3. b3 Nf6 { [%csl Ge4][%cal Gf6e4] } 4. Bd3 { [%csl Gd3][%cal Gd3e4] } (4. Nc3 { [%cal Gc3e4] }) (4. d3 { [%cal Gf1c4] }) 4... Bc5) (3. Bb5 { [%csl Gc4] } 3... a6 { [%cal Gb5c6,Gf3e5] } (3... Be7 { [%csl Gb5] } 4. Bc4 { [%csl Gb5][%cal Gf1b5,Gb5c4] } (4. Bf1 { [%cal Gf1b5] })) 4. Bf1 { [%cal Gb5f1] } (4. Bc4) (4. Ba4 { [%cal Gb5a4] } 4... b5 { [%csl Ga4][%cal Gb5a4] } (4... Nf6 { [%csl Ge4][%cal Gf6e4] }) (4... d6) 5. Bb3) (4. Nc3 axb5) (4. Bxc6 bxc6 { [%csl Ge5][%cal Gf3e5] } (4... dxc6 5. Nxe5) 5. Nxe5 { [%csl Gg7,Gh7,Gf7,Gd7,Gc7,Gc6] })) (3. Be2 { [%csl Gb5][%cal Ge2c4,Gc4b5] }) 3... Nf6 { [%csl Gd3][%cal Gd2d3] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1. Desarrollo de piezas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.10.19"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1. Desarrollo de piezas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/z5jLK0PI"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2023.10.19"]
@@ -226,16 +214,15 @@ El caballo negro de la columna de la torre no domina el centro. } (2... Nf6 { [%
 1... Bb4 { Valora la jugada e indica si es correcta o incorrecta e indica el porqué. } { [%csl Gb4] } (1... f6 { [%csl Gf6][%cal Gg7e5] } 2. Nxe5 fxe5 3. Qh5+ Ke7 (3... g6 4. Qxe5+ { [%cal Ge5h8,Ge5e8] } 4... Be7 (4... Ne7 5. Qxh8) (4... Kf7 5. Qxh8 Bg7 { [%cal Gg7h8] } 6. Qxh7) 5. Qxh8) 4. Qxe5+ Kf7 5. Bc4+ { [%csl Gf7][%cal Gc4f7] } 5... Kg6 6. Qf5+ Kh6 7. d3+ { [%cal Gc1h6] } 7... g5 8. h4 Qf6 9. hxg5+ { [%cal Gg5h6,Gh1h6] } 9... Kg7 10. gxf6+ Nxf6 11. Bh6# { [%cal Gh6f8,Gc4g8,Gf5g6] }) (1... d6) (1... Bd6 { [%csl Gd6][%cal Gd6e5] }) (1... Qe7 { [%cal Gf8d6] }) (1... Qf6 { [%cal Gd8f6] }) (1... Bc5 2. d4 exd4 3. Nxd4 { [%csl Gc5] }) (1... Nc6) 2. c3 Bc5 { [%cal Gd2d4] } 3. d4 { [%cal Gd4c5] } 3... exd4 4. cxd4 { [%cal Gd4c5] } 4... Bb4+ *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2. Desarrollo de piezas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.16"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2. Desarrollo de piezas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/qLGmoxbo"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.16"]
@@ -245,16 +232,15 @@ El caballo negro de la columna de la torre no domina el centro. } (2... Nf6 { [%
 { Valora la jugada e indica si es correcta o incorrecta y marca que casillas domina el último peón que se movió. } 1. Bc4 (1. Nc3 { [%csl Gc3][%cal Gc3d5,Gc3b5,Gf3g5] }) (1. Bd3 { [%csl Gd3] }) (1. Bb5+ c6 { [%csl Gc6][%cal Gc7c6] } 2. Bc4 { [%cal Gc4f7] }) (1. Be2 { [%csl Gf3][%cal Ge2f3] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 3. Desarrollo de piezas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.16"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 3. Desarrollo de piezas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/25gjyo54"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/3P1N2/PPP2PPP/RNBQKB1R b KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.16"]
@@ -264,16 +250,15 @@ El caballo negro de la columna de la torre no domina el centro. } (2... Nf6 { [%
 { Valora la jugada e indica si es correcta o incorrecta y marca que casillas domina el último peón que se movió. } 1... Nf6 (1... Nh6 { [%cal Gg8f6,Gg8h6] } 2. Bxh6 gxh6 { [%csl Gh6][%cal Gh7h6] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 4. Desarrollo de piezas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 4. Desarrollo de piezas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/DdJomsNn"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkb1r/ppp2ppp/3p1n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w - - 4 3"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -283,16 +268,15 @@ El caballo negro de la columna de la torre no domina el centro. } (2... Nf6 { [%
 { Valora la jugada e indica si es correcta o incorrecta y marca que casillas domina el último peón que se movió. } { [%csl Gc3][%cal Gb1c3] } 3. Na3 { [%cal Gb1a3] } (3. Nc3) (3. Bd3) 3... Nxe4 { [%cal Gf6e4] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 3. ENROQUE EL REY CUANTO ANTES"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C50"]
 [Opening "Italian Game: Giuoco Piano"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "3. ENROQUE EL REY CUANTO ANTES"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/L6J1za18"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "18:36:30"]
 [Orientation "white"]
@@ -303,16 +287,15 @@ se encuentra en un rincón del tablero y, además, queda
 protegido por los peones de delante. También permite combinar la torre con las demás piezas. } 1. e4 e5 2. Nf3 { [%csl Ge5][%cal Gf3e5] } (2. Nc3 Nc6 3. d3 Nf6 4. Be3 Be7 5. Qd2 O-O 6. O-O-O { [%csl Gd2,Gc3,Ge3] }) 2... Nc6 { [%csl Gc6] } 3. Bc4 { [%cal Ge1g1] } 3... Bc5 { [%csl Gc4,Gc5,Gf2][%cal Gc5f2] } 4. O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Enroque oportuno"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Enroque oportuno"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/tjYIYw92"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2qk2r/pp2bppp/2n1p3/3p4/3P1Bb1/2PB1N2/PP1N1PPP/R2QK2R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -322,16 +305,15 @@ protegido por los peones de delante. También permite combinar la torre con las 
 1. O-O { [%cal Ge1g1] } (1. Qc2 { [%cal Ge1c1,Ge1g1] }) 1... O-O { Los dos reyes se han enrocado. De modo que se protegen con sus respectivos peones. } { [%cal Ge1h1] } (1... Bxf3 2. Nxf3) 2. Re1 { [%cal Ge1e5] } (2. Qc2 { [%csl Gd3,Gc2,Gd2,Gf3,Gf4] } 2... Bxf3 (2... Qc7) (2... Qd7 { [%cal Ga8f8,Ga1f1] }) 3. Nxf3) (2. Qb3) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Sacar las piezas entre el rey y torre para enrocar cuanto antes"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Sacar las piezas entre el rey y torre para enrocar cuanto antes"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/8hs5VnYV"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqk1nr/pppp1ppp/2n5/2b1p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -341,16 +323,15 @@ protegido por los peones de delante. También permite combinar la torre con las 
 { [%csl Gf4,Ge4,Gf3] } 1. Bc4 { [%cal Gf1c4,Ge1g1] } (1. d3 Nf6 2. Bg5 O-O 3. Nc3 d5 4. exd5) 1... Nge7 (1... Nf6 2. O-O O-O) 2. O-O { Para poder hacer el enroque antes se han desplegado las piezas menores que se hallaban entre el rey y la torre. } { [%csl Gf1,Gg1][%cal Ge1g1] } 2... O-O { [%cal Ge8g8] } 3. Re1 { El enroque permite mover la torre hacia el centro y, así, coordinar mejor otras acciones con las piezas restantes. } { [%cal Gb1c3] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Diferencias entre Enroque Corto y Largo"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Diferencias entre Enroque Corto y Largo"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/xgTnmcdj"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "2kr4/ppp5/8/8/8/8/5PPP/5RK1 w - - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -361,16 +342,15 @@ protegido por los peones de delante. También permite combinar la torre con las 
 de la torre no está defendido por su rey. } 1. h3 (1. Ra1 { [%cal Gc8b8] } 1... Kb8 { [%cal Gb8a7] }) (1. Re1 Rh8 { [%cal Gh8h2,Gg1h2] } (1... Kb8 { [%csl Gc8][%cal Gc8b8] })) 1... Kb8 { [%csl Gc7][%cal Gb8a7,Gb8b7,Gb8c7] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1. Juegan blancas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.05"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1. Juegan blancas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/xWMCwwCm"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkb1r/pppb1ppp/2np1n2/4p3/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 4 3"]
 [SetUp "1"]
 [UTCDate "2022.07.05"]
@@ -380,16 +360,15 @@ de la torre no está defendido por su rey. } 1. h3 (1. Ra1 { [%cal Gc8b8] } 1...
 { Indica las jugadas que permiten enrocarse al rey blanco y negro cuanto antes. } 3. Bc4 (3. dxe5 dxe5 { [%csl Gb4][%cal Gf8b4] }) 3... Be7 (3... exd4 4. Nxd4 Nxd4 5. Qxd4) 4. O-O { [%cal Ge8g8] } 4... O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2. Juegan negras"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.05"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2. Juegan negras"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/1a45YE5W"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqk1nr/ppp1bppp/8/3p4/3P1B2/2N1P3/PP3PPP/R2QKBNR b KQkq - 4 3"]
 [SetUp "1"]
 [UTCDate "2022.07.05"]
@@ -399,16 +378,15 @@ de la torre no está defendido por su rey. } 1. h3 (1. Ra1 { [%cal Gc8b8] } 1...
 { Indica las jugadas que permiten enrocarse al rey negro y blanco cuanto antes. } 3... Nc6 { [%csl Gc6] } (3... Nf6 4. Qd3 { [%csl Ge8] } (4. Qc2 O-O 5. O-O-O) (4. Qb3 O-O 5. O-O-O) (4. Qa4+ { [%csl Ga4][%cal Ga4e8] } 4... Bd7 { [%cal Gd7a4] } 5. Qb3 { [%csl Gb3,Gc2][%cal Gb3c2] }) (4. Qd2 O-O 5. O-O-O) (4. Bd3 O-O) 4... O-O { [%csl Gc1][%cal Ge1c1] } 5. O-O-O) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 3. Juegan negras"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 3. Juegan negras"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/NyfdLnh4"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2qk2r/pp1n1pp1/2pBpn1p/8/3P4/2PQ1N2/PP3PPP/R3K2R b KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.07.07"]
@@ -418,16 +396,15 @@ de la torre no está defendido por su rey. } 1. h3 (1. Ra1 { [%cal Gc8b8] } 1...
 1... Qb6 { [%cal Ge8c8] } (1... Nd5 { [%csl Gd5] }) (1... Nb6 2. O-O (2. Bc5 Nfd7 { [%csl Gc5][%cal Gd7c5] }) 2... Qxd6 { [%csl Gg8][%cal Ge8g8] }) (1... Qa5 { [%cal Ge8c8] } 2. O-O-O { [%csl Ga2][%cal Ga5a2] } (2. O-O O-O-O) 2... Qxa2) (1... Qe7 { [%csl Ge7] } 2. Bxe7) (1... Nb8 2. Bc5 { [%csl Gf8][%cal Gc5f8] }) 2. O-O { [%cal Ge8g8,Gd6f8] } (2. Rd1 { [%cal Ge8c8] } 2... O-O-O) 2... O-O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 4. COMUNICACIÓN DE LAS TORRES"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "4. COMUNICACIÓN DE LAS TORRES"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/tD5cZTRE"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqk2r/p4ppp/1p2pn2/2b3B1/8/3B1N2/PPP1QPPP/R3K2R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -438,16 +415,15 @@ de la torre no está defendido por su rey. } 1. h3 (1. Ra1 { [%cal Gc8b8] } 1...
 Se observa que en la primera fila las torres están comunicadas porque no hay ninguna pieza entre ellas. } { [%cal Ge1c1] } 1. O-O (1. O-O-O { [%csl Gh1][%cal Gd1h1] }) 1... O-O 2. a3 (2. Rfe1 Qe7 3. Rac1 Bb7 { [%cal Gb7f3,Gc5g1] } 4. a3 Rac8 { [%cal Gc8c2] } 5. h3 Rfd8 { [%cal Gd8d3,Gc8c2] }) 2... Bb7 3. b3 Qc7 { [%csl Gf8][%cal Ga8g8] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Moviendo la dama para conectar torres"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Moviendo la dama para conectar torres"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/ptWZ7479"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2qk2r/pb1pbppp/1pn1pn2/2p3B1/3P4/3BPN2/PPPN1PPP/R2Q1RK1 w k - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -458,16 +434,15 @@ Se observa que en la primera fila las torres están comunicadas porque no hay ni
 menores se desarrollen. } 1. Qe2 { [%cal Gf1a1] } 1... O-O (1... Qc7 { [%cal Ga1d1] } 2. Rad1 { [%cal Ge8c8,Ge8g8] } 2... O-O { [%cal Ge8g8] }) 2. h3 (2. Rad1 Qc7 { [%cal Ga8f8] }) (2. a3 Qc7 { [%csl Gc7][%cal Gd8c7] }) 2... Qc7 { [%cal Ga8f8] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Ocupación central con las torres"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Ocupación central con las torres"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/XEfZCh9v"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2qk2r/pp1nbppp/4pn2/8/3N1B2/6N1/PPP1QPPP/R4RK1 w k - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -477,16 +452,15 @@ menores se desarrollen. } 1. Qe2 { [%cal Gf1a1] } 1... O-O (1... Qc7 { [%cal Ga1
 { Las torres, después de ser comunicadas, pueden ocupar rápidamente las columnas centrales. } 1. Rad1 { [%cal Gd1d8] } (1. Rae1 { [%csl Ge1][%cal Gf1e1] }) (1. Rac1 { [%cal Gc1c2] }) (1. h3 Qb6 2. Be3 O-O) 1... O-O (1... Rc8 { [%cal Gc8c2] } 2. Rfe1 { [%cal Ga1d1,Gd1d8,Ge1e8] }) (1... a6 2. Rfe1 { [%cal Ge1e7,Gd1d7] }) 2. Rfe1 { [%cal Ge1e5,Gd1d5] } (2. a3 { [%csl Gb6][%cal Gd8b6] } 2... Qb6 3. b3 { [%csl Ga8] } 3... Rac8 { [%cal Gc8c4] } (3... Rfc8)) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1. Juegan blancas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.16"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1. Juegan blancas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/t5g1e0i3"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "2kr2nr/1ppb1ppp/p2b4/2p5/4P3/2N5/PPP1NPPP/R1B2RK1 w Qk - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.16"]
@@ -496,16 +470,15 @@ menores se desarrollen. } 1. Qe2 { [%cal Gf1a1] } 1... O-O (1... Qc7 { [%cal Ga1
 { Indica la jugada que permite comunicar las torres. } 1. Be3 (1. Bf4 Bxf4 2. Nxf4) (1. Bd2) (1. Bg5 { [%cal Gg5d8] } 1... f6 { [%cal Gf7f6,Gf6g5] } (1... Re8 { [%csl Ge4][%cal Ge8e4] })) (1. e5) 1... Nf6 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2. Juegan negras"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.16"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2. Juegan negras"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/hrbKpL1r"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2q1rk1/1b2bppp/p1nppn2/1p6/4PP2/PNNBB3/1PP1Q1PP/R4R1K b Qq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.16"]
@@ -515,16 +488,15 @@ menores se desarrollen. } 1. Qe2 { [%cal Gf1a1] } 1... O-O (1... Qc7 { [%cal Ga1
 { Indica la jugada que permite comunicar las torres. } 1... Qc7 (1... Qa5 2. Nxa5 { [%csl Ga5][%cal Gf8a8] }) (1... Qd7 { [%csl Gd7][%cal Gd7e6,Gd7d6,Gd7c6,Gf8a8] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 3. Juegan negras"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.16"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 3. Juegan negras"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/AO457OzS"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2n1rk1/2qbb1np/p2p1ppB/1ppPp3/P3P3/2P3NP/1PBQ1PPN/R3R1K1 b Qq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.16"]
@@ -534,16 +506,15 @@ menores se desarrollen. } 1. Qe2 { [%cal Gf1a1] } 1... O-O (1... Qc7 { [%cal Ga1
 { Indica la jugada que permite comunicar las torres. } 1... Nf7 { [%cal Gf7h6] } (1... Nb7 { [%csl Gb7][%cal Gd8b7] }) (1... Nde6 { [%csl Ge6] } 2. dxe6) 2. Be3 (2. Qe2 Nxh6) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 3. AMENAZA Y DESARROLLA PIEZAS"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "3. AMENAZA Y DESARROLLA PIEZAS"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/x6BbDDO5"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqk1nr/pppp1ppp/8/2b1p3/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -555,16 +526,15 @@ menores se desarrollen. } 1. Qe2 { [%cal Gf1a1] } 1... O-O (1... Qc7 { [%cal Ga1
 Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenazan al alfil negro y ganan tiempo. } { [%cal Gd2d4] } 1. d4 { [%csl Gd4][%cal Gd2d4,Gd4c5,Gd4e5] } (1. Nf3 d6 2. Bc4 { [%csl Gg1,Gd3][%cal Ge1g1,Gd2d3] }) (1. Qh5 { [%csl Ge5][%cal Gh5e5] }) 1... exd4 (1... Bd6 2. dxe5 Bxe5) (1... Bb6 2. dxe5 (2. Nf3 { [%csl Ge5][%cal Gf3e5] })) 2. cxd4 { [%cal Gd4c5,Gd1d4] } 2... Bb6 { [%csl Gd4,Ge4] } (2... Bxd4) (2... Bb4+ { [%csl Gb4][%cal Gc5b4] } 3. Nc3 (3. Bd2 Bd6 (3... Bxd2+ 4. Qxd2))) 3. Nf3 { [%cal Gf1c4] } (3. Nc3) 3... Nf6 4. Nc3 { [%csl Gd4,Ge4,Gc3,Gf3,Gb6,Gf6] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Desarrolla y amenaza a piezas rivales. Ejemplo 2"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Desarrolla y amenaza a piezas rivales. Ejemplo 2"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/DVvgLwwz"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rn1qkb1r/ppp1pppp/5n2/3p4/b2P4/5NP1/PPP1PPBP/RNBQK2R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -574,16 +544,15 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 { Las blancas, mientras amenazan al alfil negro, desarrollan su caballo y, de esta forma ganan tiempo. } { [%cal Gb1c3] } 1. Nc3 (1. b3) (1. Nbd2) (1. O-O { [%csl Gc3][%cal Gb1c3] }) 1... Bc6 (1... Bd7 2. O-O { [%csl Gc3,Gf3,Gg2,Gf1] }) (1... e6 2. Nxa4) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Desarrolla y amenaza a piezas rivales. Ejemplo 3"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Desarrolla y amenaza a piezas rivales. Ejemplo 3"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/n4hiZsxo"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqkb1r/pp2pppp/2pp4/8/3Pn3/2P1PN2/PP3PPP/RNBQKB1R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -593,16 +562,15 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 { [%csl Gd3][%cal Gf1d3] } 1. Bd3 (1. Nbd2 { [%csl Gd2][%cal Ge4d2] }) (1. Qd3 d5 { [%csl Gd3] }) 1... d5 { [%cal Ge1g1] } (1... Nf6 2. O-O) 2. O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1. Desarrolla y amenaza"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1. Desarrolla y amenaza"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/wtwj1mEb"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnb1k1nr/pp3ppp/3pp3/q1pP4/2P4b/2NBP3/PP3PPP/R1BQK1NR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -612,16 +580,15 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 1. Nf3 { [%cal Gf3h4] } 1... Bf6 (1... Be7 2. O-O) 2. O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2. Desarrolla y amenaza"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2. Desarrolla y amenaza"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/wuQSRl9R"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkb1r/ppp1pppp/2np1n2/8/2P5/3P1N2/PP2PPPP/RNBQKB1R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -631,16 +598,15 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 1. Bf4 g6 (1... g5 2. Bxg5) (1... e5 { [%cal Ge5f4] } 2. Bg3 { [%csl Ge5][%cal Ge7e5,Gd6e5] } 2... Be7 { [%cal Ge7c5] }) (1... e6) (1... Bg4) (1... Bf5 2. e4 { [%csl Gf5][%cal Ge4f5] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 3. Desarrolla y amenaza"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 3. Desarrolla y amenaza"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/CZTtS1Ha"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqkbnr/ppp1pppp/3p4/8/3P4/2N5/PPP1PPPP/R1BQKBNR b KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -650,16 +616,15 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 1... Bf5 2. e4 { [%csl Ge4] } 2... Bg6 (2... Bd7) (2... Bxe4 3. Nxe4) (2... Bg4 { [%cal Gg4d1] }) (2... Be6 3. Nf3 { [%cal Gf3e5,Gf3g5,Gf3d4] }) 3. Nf3 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: (*)  ERRORES EN LA APERTURA A EVITAR:"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C50"]
 [Opening "Italian Game: Giuoco Pianissimo"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
-[ChapterName "(*)  ERRORES EN LA APERTURA A EVITAR:"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/ibpt9bDS"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[StudyName "Apertura: cómo jugarla con criterio"]
+[ChapterName "(*) ERRORES EN LA APERTURA A EVITAR:"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "19:05:58"]
 [Orientation "white"]
@@ -667,17 +632,16 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 1. e4 (1. h4) 1... e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Nc3 Bc5 5. d3 d6 6. O-O O-O 7. Be3 Be6 (7... Bd7 8. Qd2 Qe7 9. Rad1 Rad8) *
 
 
-[Event "CÓMO JUGAR LA APERTURA DE AJEDREZ: Ejemplo 1. Pérdidas de tiempo/ Mover demasiados peones."]
+[Event "Apertura: cómo jugarla con criterio"]
 [Site "https://lichess.org/study/xb1VERPF/UFYAMmBc"]
 [Date "2022.05.26"]
 [Result "*"]
-[Annotator "https://lichess.org/@/elimparablej"]
 [Variant "From Position"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "1. MOVER DEMASIADOS PEONES"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/qjThJKnz"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkbnr/2pn1pp1/pp1p3p/4p3/2BPP3/2N2N2/PPP2PPP/R1BQ1RK1 w - - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -690,16 +654,15 @@ Con el movimiento del peón, las blancas, a la vez que ocupan el centro, amenaza
 Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen porque han jugado demasiados peones. } { [%csl Gb6,Ga6,Gd6,Ge5,Gh6,Rd4,Re4,Gc4,Gc3,Gf3] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Movilizar peones del centro del tablero"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C44"]
 [Opening "King's Knight Opening: Normal Variation"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Movilizar peones del centro del tablero"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/O0dPWQPB"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "19:11:54"]
 [Orientation "white"]
@@ -707,16 +670,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
 { Normalmente, los peones que se tienen que jugar en la apertura son los del centro del tablero. } 1. e4 { [%csl Ge4][%cal Ge2e4] } 1... e5 2. Nf3 Nc6 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Mover peones para permitir movilidad de piezas"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Mover peones para permitir movilidad de piezas"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/0TqIAJRW"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "4k3/4p3/8/8/2BPPB2/2N2N2/PPP2PPP/R2QK2R w KQ - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.07.07"]
@@ -726,16 +688,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
 { [%csl Gd4,Ge4,Gc4,Gf4,Gc3,Gf3] } 1. Qd2 (1. O-O Kd8 2. Qd2 Ke8 3. Rad1 { [%csl Gd1][%cal Gd1d4] } 3... Kf8 4. Rfe1 { [%csl Gd4][%cal Gd4d5,Gb7c5] }) 1... e6 (1... Kd8 2. O-O) (1... Kd7 2. O-O-O) 2. O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Mover peones laterales para hacer fianchetto"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "A00"]
 [Opening "Hungarian Opening"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Mover peones laterales para hacer fianchetto"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/F5EzwVky"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2022.05.26"]
 [UTCTime "19:14:17"]
 [Orientation "white"]
@@ -743,16 +704,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
 { Un caso especial, pero correcto, es el de avanzar una casilla los peones b o g, los cuales permiten el desarrollo del alfil mediante el denominado "fianchetto". } 1. g3 { [%csl Gg3][%cal Gg2g3] } (1. e4) 1... Nc6 { [%csl Gc6] } (1... b6 { [%csl Gb7][%cal Gc8b7] }) (1... e5 2. Bg2 { [%csl Gb7,Gg3][%cal Gg2b7] } 2... f5 3. b3 Bc5 4. Bb2 { [%csl Gb2,Ge5][%cal Gb2e5,Gg2c6] }) 2. Bg2 Nf6 { [%csl Gb3][%cal Gb2b3] } (2... g6 3. Nf3 Bg7 { [%csl Gg6] }) 3. b3 { [%csl Gb2,Gf6][%cal Gc1b2,Gb2f6] } (3. a3 d5 { [%cal Gc1b2] }) 3... d6 4. Bb2 { [%csl Gd4][%cal Ge2e4,Gd2d4] } 4... e5 5. e3 Be7 6. Ne2 O-O { [%cal Ge1g1] } 7. d4 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1: ¿Qué bando ha jugado muchos peones de forma incorrecta?"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.04.03"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1: ¿Qué bando ha jugado muchos peones de forma incorrecta?"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/rrbYYGwp"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r2qk2r/ppp2ppp/2nbbn2/3pp3/8/2PPPP1P/PP2B1P1/RNBQK1NR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2023.04.03"]
@@ -762,16 +722,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
 { [%csl Gd5,Ge5,Gd6,Ge6,Gc6,Gf6][%cal Gd5e5] } 1. Nd2 Qd7 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2: ¿Qué bando ha jugado muchos peones de forma incorrecta?"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2: ¿Qué bando ha jugado muchos peones de forma incorrecta?"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/09DCDsqH"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnbqkb1r/3p1ppp/2p1pn2/pp4B1/3PP3/3B1N2/PPP2PPP/RN1QK2R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -781,16 +740,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
 { [%csl Gg5,Gf3,Gd3,Gf6] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 3: ¿Qué bando ha jugado muchos peones de forma incorrecta?"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 3: ¿Qué bando ha jugado muchos peones de forma incorrecta?"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/jD0bTKLH"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnb1k1nr/1p3pbp/p1ppp1p1/q7/2BPPB2/2N2N2/P1PQ1PPP/1R2R1K1 b kq - 1 11"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -800,16 +758,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
  *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 2. MOVER LA MISMA PIEZA INNECESARIAMENTE"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "2. MOVER LA MISMA PIEZA INNECESARIAMENTE"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/ZGma6KLU"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -821,16 +778,15 @@ Las blancas desarrollan las piezas menores, mientras que las negras no lo hacen 
 Mientras las negras se van desplegando correctamente, las blancas pierden tiempo moviendo dos veces el mismo caballo. } 1. Ng5 { [%cal Gf3g5] } (1. Nc3 Bc5 2. Bc4) (1. Bc4 { [%cal Gf1c4] }) (1. d3 { [%csl Ge3,Gg5][%cal Gd2d3,Gc1e3,Ge3g5] }) 1... h6 (1... Bc5) 2. Nf3 Nxe4 { [%cal Gf6e4] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Jugada incorrecta de pérdida de tiempo. Ejemplo 2"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Jugada incorrecta de pérdida de tiempo. Ejemplo 2"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/WrQhelR2"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -840,16 +796,15 @@ Mientras las negras se van desplegando correctamente, las blancas pierden tiempo
 { El alfil blanco, que antes había avanzado a la casilla c4, se mueve por segunda vez consecutiva, en vez de desarrollar otras piezas. } 1. Bb5 { [%cal Gc4b5] } (1. Nf3 { [%csl Gd3,Gg1][%cal Gd2d3] } 1... Nf6 (1... b5 { [%cal Gc4b5] } 2. Bxb5 (2. Bb3 { [%cal Gc4b3] })) 2. Nc3 { [%cal Gc3e4] }) (1. Nc3) (1. d3) 1... Nf6 2. Nc3 { [%csl Ge4][%cal Gc3e4] } (2. Bd3 { [%csl Gd3] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Jugada correcta que no es pérdida de tiempo. Ejemplo 3"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.01.09"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Jugada correcta que no es pérdida de tiempo. Ejemplo 3"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/boHPn2oK"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqk2r/pppp1ppp/2n2n2/4p3/1bB1P3/2P2N2/PP1P1PPP/R1BQK2R b KQkq - 1 1"]
 [SetUp "1"]
 [UTCDate "2023.01.09"]
@@ -859,16 +814,15 @@ Mientras las negras se van desplegando correctamente, las blancas pierden tiempo
 { [%csl Gb4][%cal Gb4c5] } 1... Bc5 { Movimiento correcto de alfil porque se mueve del ataque del peón para evitar perderse, esta es una excepción porque el blanco esta atacando nuestro alfil y corre el riesgo de perderse. } { [%cal Gc3a4] } (1... Ba5 { [%cal Ga5d2] }) (1... O-O 2. cxb4) (1... a5 { [%cal Gc3b4] } 2. cxb4 Nxb4 (2... axb4 { [%cal Ga5b4] })) 2. d4 exd4 3. cxd4 Bb4+ { [%cal Gb4e1] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 1. Mover la misma pieza innecesariamente"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 1. Mover la misma pieza innecesariamente"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/QlKuHKOG"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqk2r/pppp1ppp/2n2n2/2b1p1B1/2B1P3/3P1N2/PPP2PPP/R2QK2R b KQkq - 2 1"]
 [SetUp "1"]
 [UTCDate "2022.07.07"]
@@ -878,16 +832,15 @@ Mientras las negras se van desplegando correctamente, las blancas pierden tiempo
 1... Be7 { Las negras pierden tiempo porque vuelven a mover su alfil sin hacer falta. } { [%cal Gd8f6] } (1... O-O 2. Bxf6 Qxf6) (1... h6) (1... d6 { [%csl Gg4][%cal Gd6e5,Gc8g4] }) *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: EJERCICIO 2. Mover la misma pieza innecesariamente"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.11"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "EJERCICIO 2. Mover la misma pieza innecesariamente"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/Wp4GESLT"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkb1r/ppp2ppp/2np1n2/8/3NP3/4B3/PPP2PPP/R2QKB1R w KQkq - 1 1"]
 [SetUp "1"]
 [UTCDate "2022.07.11"]
@@ -897,16 +850,15 @@ Mientras las negras se van desplegando correctamente, las blancas pierden tiempo
 { [%csl Gf3][%cal Gd1d3,Gd3e4,Gf2f3,Gf1d3] } 1. Bg5 (1. Bc4) (1. Bd3 { [%cal Gf1d3] } 1... Nxe4 2. Bxe4) (1. Nxc6 { [%cal Gd4c6] }) (1. f3) (1. Qd2) 1... h6 (1... Nxe4 2. Bxd8) (1... Nxd4) (1... Qe7 { [%csl Ge4][%cal Ge7e4,Gf2f3] } 2. f3 { [%csl Ge4][%cal Gf3e4,Gf1c4] } 2... Bd7 3. Bc4 { [%cal Ge1g1] } 3... O-O-O 4. O-O) 2. Bxf6 { [%csl Gf6][%cal Gg5f6] } (2. Bh4 { [%cal Gh4d8] } 2... g5 3. Bxg5 (3. Bg3 Nxe4) 3... hxg5) 2... Qxf6 { [%cal Gf6d4,Gc6d4] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: 4. EVITA SACAR LA DAMA MUY PRONTO EN LA APERTURA. Ejemplo 1"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "4. EVITA SACAR LA DAMA MUY PRONTO EN LA APERTURA. Ejemplo 1"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/PcMlF3pG"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -920,16 +872,15 @@ atacarla y desarrollarse. Recuerda que la dama es la pieza que tiene mayor valor
 En este ejemplo, mientras el caballo negro se despliega también amenaza a la dama blanca. } 3. Nc3 { [%cal Gb1c3,Gc3d5] } 3... Qc6 (3... Qa5 4. Bb5+) (3... Qe5+ 4. Be2 Qg5 5. Bf3 { [%csl Gf3][%cal Gf3g2,Gf3a8] } 5... Nc6 6. d3 { [%csl Gg5][%cal Gc1g5] }) (3... Qd6) (3... Qg5) 4. Bb5 Qxb5 (4... Qd7 5. Bxd7+) 5. Nxb5 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Sacar la dama muy pronto en la apertura. Ejemplo 2"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.07.11"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Sacar la dama muy pronto en la apertura. Ejemplo 2"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/ukIxgNTM"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqkb1r/pppn1ppp/4pn2/8/3PN3/5N2/PPP2PPP/R1BQKB1R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.07.11"]
@@ -940,16 +891,15 @@ En este ejemplo, mientras el caballo negro se despliega también amenaza a la da
 Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que vuelve a amenazar a la dama negra. Mientras las negras pierden tiempo moviendo la dama, las blancas ponen en juego sus alfiles. } 1. Nxf6+ { [%cal Gd7f6] } 1... Qxf6 { [%csl Gf5][%cal Gc1g5] } (1... Nxf6 { [%cal Gb8d7,Gd7f6] } 2. Bg5 { [%cal Gg5d8] } 2... Be7) (1... gxf6) 2. Bg5 Qg6 { [%csl Gg6] } (2... Qxg5 3. Nxg5) (2... Qf4) (2... Qf5 3. Bd3 { [%cal Gd3f5] } 3... Qg4 { [%csl Gg4][%cal Gf5g4] }) 3. Bd3 Qh5 (3... Qxg5 4. Nxg5) 4. Qd2 (4. g4 Qxg4) (4. O-O { [%csl Gd2][%cal Gd1d2] } 4... b6 { [%csl Gc7,Gb7][%cal Gc8b7] } 5. Qd2 { [%csl Gg5][%cal Gd2g5,Ga1f1] } 5... Bb7) (4. h3 { [%cal Gg2g4] } 4... f6 (4... b6 { [%cal Gc8b7,Gb7f3] } 5. g4 { [%cal Gg4h5] }) (4... h6 5. g4 { [%csl Gh5][%cal Gg4h5] } 5... Qxg5 6. Nxg5) 5. Bf4) 4... Be7 5. Bxe7 Kxe7 6. O-O-O *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Ataca a la dama con desarrollo prematuro. EJERCICIO 1"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.01.09"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Ataca a la dama con desarrollo prematuro. EJERCICIO 1"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/5U3Lu2KZ"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnb1kbnr/pp1ppppp/8/2p1q3/4P3/2PP4/PP3PPP/RNBQKBNR w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2023.01.09"]
@@ -959,16 +909,15 @@ Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que v
 { [%csl Ge5] } 1. Nf3 { [%csl Gf3] } (1. d4 Qxe4+ { [%csl Ge1][%cal Ge4e1] } 2. Ne2 { [%csl Ge2] }) 1... Qd6 (1... Qf6 2. Bg5 (2. Be2 { [%csl Gg1][%cal Ge1g1] })) (1... Qh5 2. Be2 { [%csl Ge1][%cal Gf3d4,Ge2h5] } 2... Nc6 3. Nd4 { [%csl Gh5][%cal Ge2h5] }) (1... Qe6 2. Be3) 2. Be2 { [%csl Gf3][%cal Ge2f3] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Ataca a la dama con desarrollo prematuro. EJERCICIO 2"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.06.18"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Ataca a la dama con desarrollo prematuro. EJERCICIO 2"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/pOCq8wzi"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "rnb1k2r/pp2ppbp/1q1p1np1/8/4P3/1NN5/PPP1BPPP/R1BQK2R w KQkq - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.06.18"]
@@ -978,16 +927,15 @@ Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que v
 { [%cal Gc3a4] } 1. Be3 (1. Na4 Qa5+ (1... Qc7) (1... Qc6 { [%csl Ga4][%cal Gc3a4,Gc6a4] })) 1... Qxe3 (1... Qc7 2. Qd2) (1... Qc6 2. Bb5 (2. O-O a6 3. Bb5 axb5)) 2. fxe3 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: Ataca a la dama con desarrollo prematuro. EJERCICIO 3"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.11.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "C01"]
 [Opening "French Defense: Exchange Variation"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "Ataca a la dama con desarrollo prematuro. EJERCICIO 3"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/Yk4HxWha"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [UTCDate "2023.11.07"]
 [UTCTime "00:34:07"]
 [Orientation "white"]
@@ -995,16 +943,15 @@ Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que v
 1. e4 e6 (1... d5 { [%cal Ge4d5] } 2. exd5 Qxd5 { [%cal Gd8d5] } 3. Nc3 Qa5 (3... Qg5 4. Nf3 { [%cal Gf3g5] }) (3... Qe5+ { [%csl Gf3][%cal Gf1e2,Gg1f3] } 4. Nge2 (4. Be2 { [%csl Gf3][%cal Gg1f3] } 4... Nf6 5. Nf3 { [%csl Ge5][%cal Gf3e5] } 5... Qf5 6. O-O))) 2. d4 d5 3. exd5 Qxd5 (3... exd5) 4. Nc3 { [%cal Gc3d5] } 4... Qc6 (4... Qh5 5. Nf3 (5. Qxh5)) 5. Bb5 Qxb5 6. Nxb5 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: ¿Qué bando ha desarrollado mejor en la apertura?. EJERCICIO 1"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2022.05.26"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "¿Qué bando ha desarrollado mejor en la apertura?. EJERCICIO 1"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/AwBaeQJq"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r1bqk1nr/ppp2pp1/1bnp3p/8/2BPP3/2N2N2/P4PPP/R1BQ1RK1 w - - 0 1"]
 [SetUp "1"]
 [UTCDate "2022.05.26"]
@@ -1014,16 +961,15 @@ Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que v
 { [%csl Gf1][%cal Gc4f7,Gd1d4,Gf1d1] } 1. Bb2 (1. Bf4 Nf6 2. Qc2 { [%csl Gg8][%cal Ga1f1,Ge8g8] }) (1. Be3 { [%cal Gd1c2] } 1... Nf6 2. Qc2 { [%cal Gc2e4] }) 1... Nf6 { [%cal Ge8g8] } 2. Qc2 { [%csl Gf1,Gg8][%cal Ga1f1,Ge8g8] } *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: ¿Qué bando ha desarrollado mejor en la apertura? EJERCICIO 2"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.11.07"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "¿Qué bando ha desarrollado mejor en la apertura? EJERCICIO 2"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/Msy3xq6G"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "2kr3r/pp1bqppp/2n2n2/2b5/8/P1N1PN2/1P3PPP/R1BQKB1R w KQk - 2 2"]
 [SetUp "1"]
 [UTCDate "2023.11.07"]
@@ -1033,16 +979,15 @@ Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que v
 2. Bc4 Rhe8 3. O-O Be6 { [%csl Gc4][%cal Ge6c4] } 4. Qe2 { [%csl Gc4][%cal Ge2c4] } 4... Bxc4 5. Qxc4 *
 
 
-[Event "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL: ¿Qué bando ha desarrollado mejor en la apertura? EJERCICIO 3"]
+[Event "Apertura: cómo jugarla con criterio"]
 [Date "2023.01.10"]
 [Result "*"]
 [Variant "Standard"]
 [ECO "?"]
 [Opening "?"]
-[StudyName "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL"]
+[StudyName "Apertura: cómo jugarla con criterio"]
 [ChapterName "¿Qué bando ha desarrollado mejor en la apertura? EJERCICIO 3"]
-[ChapterURL "https://lichess.org/study/Cq2P7bZ6/YpM10TIq"]
-[Annotator "https://lichess.org/@/elimparablej"]
+[Source "https://lichess.org/study/Cq2P7bZ6"]
 [FEN "r3kb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R b kq - 2 12"]
 [SetUp "1"]
 [UTCDate "2023.01.10"]
@@ -1050,5 +995,4 @@ Las blancas ganan tiempo de desarrollo. Las blancas despliegan otro alfil, que v
 [Orientation "white"]
 
 { [%csl Ge4][%cal Ge4d5,Ge4f5] } 12... O-O-O { [%cal Gc3c8,Gb5a6] } (12... g6 13. Bxf6 (13. h3 Bg7 14. f3 O-O) 13... Qxf6) 13. Ba6+ (13. Qc4+ { [%cal Gc4c8] }) 13... Kc7 14. Qb7# *
-
 

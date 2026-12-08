@@ -1,0 +1,226 @@
+[Event "Estrategia de medio juego"]
+[Date "2018.08.30"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "ESTRATEGIA"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[UTCDate "2018.08.30"]
+[UTCTime "06:12:23"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Este curso es un respiro de las lecciones tácticas que cubrimos con creces en los cursos para principiantes. Ahora vamos a ver ESTRATEGIA: Las consideraciones estructurales a largo plazo que revelan la profundidad y lógica interna del ajedrez! Para definirla claramente: La estrategia son esos movimientos que no crean una amenaza tangible e inmediata de combinaciones tácticas o capturas de piezas enemiga. La estrategia es cada maniobra, cada pequeña mejora de una pieza a un mejor escaque, y cualquier plan a largo plazoque se pueda desarrollar en el juego. Sobre eso, está íntimamente relacionado con la planificación, así que vamos a hablar mucho de PLANEAR en este curso, y porqué es importante que nunca hagas un movimiento sin antes tener un plan. } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.30"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Introducción al pensamiento estratégico"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "r2q1rk1/1pp2ppp/p1npbn2/2b1p1B1/4P3/1B1P1N2/PPP2PPP/RN1Q1RK1 w Qq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.30"]
+[UTCTime "06:27:45"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Para empezar con nuestro viaje hacia cómo pensar estratégicamente, vamos a analizar un posición muy básica, en la transición de la apertura al medio juego donde, asumiendo que nadie cometió una catástrofe, ambos jugadores tienen que desarrollar un plan.
+
+Para entender qué es la estrategia o el "pensamiento estratégico" en sus momentos más básicos, preparamos esta posición muy fácil donde, aunque las blancas tienen un par de "tácticas/capturas" posibles ninguna lleva a buen puerto! a Axf6 le seguiría ...Dxf6 y no vas a ganar nada, mientras que Axe6 permite ...fxe6, lo que le abre paso a la torre en f8. El movimiento de las blancas es simple, sólo tiene que completar el desarrollo y sacar su única pieza menor que no está actualmente en juego. A cuál me refiero? } 1. Nc3 { Eso! Capaz pensás "Cómo es que esto es estrategia, si nomás desarrollé mi caballo?" Bueno, el desarrollo ES estrategia! Es un concepto estratégico que tenemos que aplicar con todas nuestras piezas para tener éxito! Tal vez puedan llevar su caballo a d5 en algún punto o pensar un plan diferente, pero sin importar lo que pase después, lo más básico está hecho! En esencia, la estrategia es asegurarse de que estás usando todas tus piezas y ver cómo mejorar sus posiciones en todo momento incluso cuando no hay tácticas obvias para hacer! Sí, eventualmente vas a aprender como desarrollar planes más profundos y maniobras a largo plazo, pero eso va a venir después. Por ahora, tendrías que alegrarte de entender lo que es la estrategia en un estado más simple! } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.30"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Buenas y malas piezas"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "2r1r1k1/npqb1pp1/p3p2p/3p4/3P4/2PB1N2/PP3PPP/R2Q1RK1 b Qq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.30"]
+[UTCTime "17:02:17"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Vamos a seguir con más conceptos estratégicos básicos. Aunque hay excepciones, vas a ver a medida que mejores que, en términos de ajedrez clásico, un "buen alfil" es uno que no está bloqueado por sus peones, en contraposición a un "mal alfil". Lo mismo con torres y reinas. Todo lo demás es igual, siempre es mejor tener un buen alfil antes que uno malo.
+
+En esta posición, las blancas tienen un buen alfil, porque sus peones (especialmente los del centro) no le restringen el paso para nada. Tiene buenas diagonales para ocupar, y tiene un gran alcance. Del otro lado, el alfil negro está bloqueado por sus peones en e6 y d5. Va a tener que tomarlo en cuenta cuando idee su plan. Pensá que podrías hacer vos acá... } 1... Bb5 { El plan correcto para las negras es cambiar su mal alfil por el buen alfil de las blancas! Esto va a eliminar casi todas sus ventajas. Ahora el jugador de piezas negras puede alegrarse de que eligió el plan correcto y no dejar al blanco quedarse con su imponente alfil. } (1... e5 { No es tan buena idea, hay una mejor... }) (1... Ba4 { No es tan buena idea, hay una mejor... }) 2. Bxb5 { Las blancas no pueden esquivar el cambio moviendo el alfil a otro lado porque está clavado junto con la torre de f1. } { [%cal Ga7b5] } 2... Nxb5 { Las negras IGUALARON, pasaron de una mala posición a una más equitativa. Y todo gracias a idear el plan correcto. A diferencia de la primera lección, este es un plan relativamente a corto plazo de sólo dos movimientos (aunque los efectos van a durar toda la partida). Ahora ambos tienen que pensar nuevos planes para las próximas jugadas. } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.30"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Usando los caballos"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "r3rbk1/1p3ppp/p2p4/4pP2/2q1P3/2N5/PPP3PP/R2QR1K1 w Qq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.30"]
+[UTCTime "17:46:37"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Seamos sinceros, los caballos son piezas lentas. Le lleva un tiempo tener que recorrer el tablero, y por esa razón es bueno mantenerlos lo más cerca posible de la acción. El mejor lugar al que puede ir un caballo se denomina CASILLA FUERTE. Es una que, a causa de los cambios, no puede ser atacada o defendida por los peones enemigos. Si podés colocar una pieza en una casilla fuerte y mediante el apoyo de algún peón, es una tremenda ventaja a largo plazo.
+
+Acá las blancas tienen una casilla fuerte para su caballo y es d5. Desde ahí no puede ser atacado por ningún peón negro, y también está protegido por el peón de e4, en el centro del tablero. } { [%cal Gc3d5] } 1. Nd5 { Las blancas ocupan la casilla fuerte. Desde d5, el caballo domina todo el tablero. Comparalo con la única pieza menor de las negras, su mal alfil en f8, bloqueado por sus propios peones. De qué lado preferirías estar? } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.30"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Usando los alfiles"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "8/2p5/4p3/3p3n/7P/1k6/6PB/2K5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.30"]
+[UTCTime "18:15:12"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Todo lo demás es igual, un buen alfil es, por lo general, mejor que cualquier caballo, especialmente en los finales. Hay algunas excepciones, pero en tanto puedas mantener tu alfil lo más libre que puedas, y el caballo de tu oponente, lo contrario, deberías llevar la ventaja.
+
+Acá, el alfil blanco es claramente mejor que el caballo negro. Es completamente libre de ir a donde se le cante, mientras el caballo está atascado en el borde del tablero. Las negras tienen un peón demás, pero el alfil puede igualar inmediatamente con Axc7. Es esa la mejor opción? Pensalo y mové tu alfil } 1. Be5 { Sorpresa! En vez de capturar el peón de c7, las blancas simplemente mejoran la posición de su alfil. Ahora está centralizado, y restringe completamente cualquier movimiento del caballo, está atrapado! } (1. Bxc7 { Aunque no lo creas, existe una jugada todavía mejor... La ves? }) 1... c5 2. g4 { Las blancas atacan el caballo negro, que no tiene lugar seguro adonde ir. Las negras pierden una pieza y las blancas ganan, incluso con un peón menos. Este es el poder del alfil sobre el caballo! } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.30"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Usando las torres"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "2r3k1/ppr1ppb1/3p1np1/q7/4P3/2N2P2/PPP1NQPR/2K4R b Kq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.30"]
+[UTCTime "18:34:08"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Las torres funcionan mejor en COLUMNAS ABIERTAS, que no tienen peones en el camino. Y son especialmente poderosas cuando se usa juntas, es decir, "dobladas" en una columna o fila.
+
+En esta posición, ambos lados tienen las torres dobladas, las negras en la columna c y las blancas en la columna h. A pesar de que h está abierta, no hay PUNTO DE ACCESO para las torres blancas. Loo mismo para las negras. Así que ambos van a tener que planear la manera de llevar acabo su ataque. El plan de las blancas tendría que ser avanzar con g4 seguido de g5, apartando el caballo en f6 así las torres pueden entrar a h7. El plan de las negras debería ser ...b5 y ...b4, alejando al caballo en c3 y preparándose para atacar el peón de c con sus torres dobladas. Vamos a ver esos planes en acción. } { [%cal Gb7b5] } 1... b5 { Las negras no pierden tiempo, y ejecutan su plan inmediatamente. } 2. g4 { Las blancas también. } { [%cal Gb5b4] } 2... b4 { El ataque de las negras parece un poco más rapido porque el caballo ya está siendo amenazado. } 3. g5 { Antes que retirarse, las blancas atacan el caballo negro. La tensión en la posición se va armando... } { [%cal Gf6h5] } 3... Nh5 { Las negras se toman un momento para mover su caballo y bloquear la colmna h, reduciendo el poder de las torres blancas. Ahora el caballo blanco está forzado a salir de ahí. } 4. Nd1 { [%cal Gc7c2] } 4... Rxc2+ { Las negras se abren paso y llegan primero con un jaque. El rey blanco tiene que correrse a b1 y las negras tienen un poderoso ataque en mente. Fijate qué fuertes y protegidas están las torres dobladas. } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.31"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Torres en las 7ma fila"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "r4rk1/pR2Rppp/8/P7/8/6P1/5P1P/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.31"]
+[UTCTime "01:54:54"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Las torres dobladas funcionan mejor en las filas también, y especialmente en la 7ma! (Para las blancas, la 2da para las negras).
+
+Son extremadamente poderosas. Atacan los peones en a y f, y las torres negras están defendiéndolos! Además, el peón de f no se puede mover porque a ...f6??, Txg7+. Las blancas aumentan su ventaja mucho más en la siguiente jugada. } { [%cal Ga5a6] } 1. a6 { Ahora el peón en a7 está inmovilizado también! Las negras están completamente paralizadas. Las blancas pueden llevarse el peón de a cuando quieran. } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.31"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Usando la reina"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "r1r3k1/pp1bpp2/2np1np1/q7/3NP1PR/1BN2P2/PPP3Q1/2KR4 b Kq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.31"]
+[UTCTime "02:10:40"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ La reina, por supuesto, es la pieza más poderosa. Funciona mejor cuando se puede mover libre sin ser parada por sus propias piezas. Aunque siempre tengas que tener cuidado de que no quede atrapada, deberías siempre buscar oportunidades de transferirla de uno lado del tablero a otro rápidamente...
+
+Siempre ayuda mirar muy bien la posición cuando las reinas están en la zona de la acción. Muchas veces pueden saltar de un lado de un lado del tablero a otro antes de que te des cuenta... } { [%cal Ga5g5] } 1... Qg5+ { Una doble amenaza casi súbita, de la nada! Este es el poder de la reina, las negras ganan una torre. El punto de mostrarte esta posición era ayudarte a ver lo que el poder de las reinas puede llegar a ser, y tenerla en cuenta en tu pensamiento estratégico! } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.31"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Estructuras de peones"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "6k1/4p2p/8/p7/6p1/3P2P1/PP1P3P/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.31"]
+[UTCTime "02:25:27"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Aprender a jugar con estos chiquitines es uno de los pasos críticos para mejorar tu entendimiento completo de la estrategia ajedrecística. Tendrías que, primero, aprender a reconocer las debilidades de los peones cuando las ves. Algunas estructuras son mejores que otras. La estructura ideal es la de la posición inicial! Obviamente, no podés mantener esa estructura, pero el principio sigue siendo el mismo: Los peones funcionan mejor cuando están directamente el uno al lado del otro. Cualquier otra estructura es más débil. Vamos a ver una posición armada que resalta las debilidades de los peones que deberías conocer.
+
+En esta posición, podemos analizar muchas y diferentes estructuras. Los peones en d2 y d3 están DOBLADOS, lo cual es débil e inefectivo. Además están AISLADOS porque no están defendidos por ningún peón de columnas vecinas. Los de a5 y e7 también están aislados y es especialmente malo para el de e porque está en una columna abierta donde podría ser atacado si hubiese una torre. Los peones en las columnas g y h de ambos están en columnas cerradas y son más difíciles de atacar, pero tienen una pequeñísima movilidad. La única verdadera estructura "saludable" es la de los peones de a2 y b2 (también llamado ISLA DE PEONES). Vamos a ver como las blancas aprovecha la ventaja de eso. } 1. b3 { Un movimiento sorprendente! Las blancas quieren jugar a3 y b4, creando un PEÓN PASADO. Por qué no empezar por a3 entonces? La razón es que las negras podrían hacer ...a4, dejando a los peones blancos en una estructura poco sana (El peón en b2 pasaría a ser un PEÓN RETRASADO). Las blancas no serían capaces de jugar b4 porque el peón negro podría capturar al paso. } 1... h5 { Defiende su peón de g pero ahora este no puede ir más lejos. } { [%cal Ga2a3] } 2. a3 { Los peones blancos continúan avanzando bien. } 2... e5 { El peón de e retiene a los peones de la columna d. Los tres son re débiles. } 3. b4 { Al final las blancas crean un peón pasado. Después de ...axb4 y axb4, el peón blanco en b va a ser imparable y extremadamente poderoso. En resumen, está hipotética posición sólo sirve para ayudarte a a ver a los peones como parte importante cuando juegues partidas reales. Tenés que aprender a reconocer los que están aislados o doblados para que sepas cómo atacarlos! } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.31"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Creando un plan"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "r1bq1rk1/p4ppp/1pnppn2/2p5/2PP4/P1PBP3/4NPPP/R1BQ1RK1 w Qq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.31"]
+[UTCTime "03:04:15"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Jugar ajedrez a alto nivel se trata de encontrar los planes correctos, tanto a corto como a largo plazo. Descubrir qué cosas son las más importantes en la posición, y como usarlas a tu favor, requiere experiencia y estudio. Vamos a empezar viendo un ejemplo.
+
+Esta es una posición mas o menos a 10 jugadas de haber empezado. La apertura está por terminar y el medio juego está por iniciar. Acá las blancas tienen que descubrir cuáles de sus piezas pueden mejorarse. El alfil de casillas negras no está muy feliz que digamos. Además, ninguna de las torres está haciendo mucho. Las blancas deciden un plan para ganar espacio en el centro y el flanco de rey, dándole más alcance a sus piezas y iniciando el ataque. Vamos a ver ese plan en acción. } { [%cal Ge3e4] } 1. e4 { Confirmando el inicio del plan: Activar el alfil en c1 y potencialmente empezar a atacar en el ala del rey. Fijate que él no hizo una jugada como Ad2, esto podría no mejorar del todo la ubicación del alfil. Pero después de e4, el alfil es libre de ir a e3, f4 o g5. } 1... Ba6 { Ahora deberíamos tomar la misma perspectiva encontrando un plan para las negras. Juega este ataque en el flanco de reina (Específicamente ataca al peón de c4) Ambos bandos empiezan sus planes. (FIJATE que teóricamente, las negras podrían retirar su caballo de f6 a e8 para evitar la clavada con Ag5, pero por los propósitos de esta lección, vamos a resaltar simplemente de qué planes disponen tanto blancas como negras). } 2. Bg5 { Las blancas continúan su plan, desarrollando su alfil y clavando el caballo en f6. Vamos a terminar acá la lección, pero vamos a movernos a otro ejemplo de cómo las piezas pueden trabajar juntas en un esfuerzo coordinado para desarrollar un plan. En esta posición, las negras pueden y van a querer seguir con ideas de ...Ca5, ...Tc8, etc. para atacar el peón en c4, mientras que las blancas podrían naturalmente intentar atacar en el flanco de rey. } *
+
+
+[Event "Estrategia de medio juego"]
+[Date "2018.08.31"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Estrategia de medio juego"]
+[ChapterName "Creando un plan 2: Flanco de rey? o de reina?"]
+[Source "https://lichess.org/study/tAclj5QM"]
+[FEN "r1bq1rk1/pp2npbp/2npp1p1/2p5/4PP2/2NPBNP1/PPP3BP/R2Q1RK1 b Qq - 0 1"]
+[SetUp "1"]
+[UTCDate "2018.08.31"]
+[UTCTime "03:30:27"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ En nuestra lección previa, aprendimos que un plan puede ser simple como pensar un par de movimientos por adelantado, e idear un ataque a las debilidades obvias de tu oponente. Igual, no siempre hay un objetivo tan obvio para atacar. Entonces qué? Qué parte del tablero tendrías que tratar de controlar? Dónde y cómo deberías hacer que tus piezas trabajan coordinadamente? Muchas veces, tendrías que desarrollar un plan en un lado específico del tablero (sea flanco de rey o flanco de reina), dependiendo de cómo desarrolaste tus piezas y dónde tenés los peones más avanzados, a qué dirección encaran.
+
+Esta posición presenta un claro ejemplo de dónde, tanto blancas como negras, deberían desarrollar sus planes. } 1... Rb8 { Los peones de d6 y c5 "miran" hacia el flanco de dama. Esto les permite encontrar la manera de ser más agresivos en ese lado del tablero. Este movimiento prepara un muy claro plan de ataque: Jugar ...b5 y ...b4, y potencialmente llevar a la reina por este flanco por medio de la diagonal d8-a5, etc. } 2. g4 { Este movimiento, como respuesta, tiene sentido para el jugador de blancas. Ve y entiende que su CADENA DE PEONES de c2-d3-e4 está apuntando al flanco de rey. Esto le da la idea de ser más agresivo en ese lado del tablero. Fijate que podría haber considerado algo como a4, para ralentizar los planes de las negras. Más de esto en la siguiente posición... } { [%cal Gb7b5] } 2... b5 { Este movimiento sigue impulsando a las piezas negras en su idea de atacar el flanco de dama. Parecido, las blancas podrían haber jugado algo como a4, para ralentizar el avance del peón negro de b. Estas podrían jugar ...f5 acá, para realentizar losplanes de las blancas en el flanco de rey. Este es el constante "flujo y reflujo" del ajedrez: continuar con tu plan, o tomarte un momento para ralentizar o prevenir el ataque de tu oponente. Siempre tenés que poner en la balanza esas decisiones durante el juego. } *
+
