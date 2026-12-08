@@ -5,6 +5,7 @@ import android.app.AlertDialog
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
+import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import com.github.bhlangonijr.chesslib.Side
@@ -281,16 +282,57 @@ class JugarActivity : Activity() {
         }
     }
 
-    /** Blancas o negras. */
+    /**
+     * El color, como en Lichess: tres iconos en vertical (rey blanco, mitad y mitad, rey negro).
+     * El del medio echa una moneda al aire.
+     */
     private fun elegirColor(alElegir: (Side) -> Unit) {
-        AlertDialog.Builder(this)
-            .setTitle("¿Con qué color juegas?")
-            .setItems(arrayOf("Blancas", "Negras")) { _, i ->
-                alElegir(if (i == 0) Side.WHITE else Side.BLACK)
+        var dialogo: AlertDialog? = null
+        val caja = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = android.view.Gravity.CENTER_HORIZONTAL
+            setPadding(dp(40), dp(18), dp(40), dp(18))
+        }
+        fun opcion(glifo: String, pie: String, accion: () -> Unit) {
+            val fila = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                gravity = android.view.Gravity.CENTER_HORIZONTAL
+                setPadding(0, dp(10), 0, dp(10))
+                isClickable = true
+                setOnClickListener {
+                    dialogo?.dismiss()
+                    accion()
+                }
             }
+            fila.addView(TextView(this).apply {
+                text = glifo
+                textSize = 46f
+                gravity = android.view.Gravity.CENTER
+                setTextColor(getColor(R.color.texto))
+            })
+            fila.addView(TextView(this).apply {
+                text = pie
+                textSize = 11f
+                gravity = android.view.Gravity.CENTER
+                setTextColor(getColor(R.color.texto_suave))
+            })
+            caja.addView(fila)
+        }
+        opcion("♔", "Blancas") { alElegir(Side.WHITE) }
+        opcion("♔♚", "Al azar") {
+            alElegir(if (Math.random() < 0.5) Side.WHITE else Side.BLACK)
+        }
+        opcion("♚", "Negras") { alElegir(Side.BLACK) }
+
+        dialogo = AlertDialog.Builder(this)
+            .setTitle("¿Con qué color juegas?")
+            .setView(caja)
             .setNegativeButton("Cancelar", null)
-            .show()
+            .create()
+        dialogo?.show()
     }
+
+    private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
 
     /** El material capturado, como en Lichess: arriba el del rival, abajo el tuyo. */
     private fun pintarMaterial() {

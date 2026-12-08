@@ -34,67 +34,19 @@ class MainActivity : Activity() {
         preguntarQuienEs()
     }
 
-    /** Al empezar: nombre, apellidos y FIDE, para saber quién entrena desde el primer minuto. */
+    /**
+     * Al empezar, si no hay perfil, se abre la pantalla de configuración para que el alumno busque su
+     * ficha por apellidos (o escriba su FIDE) en vez de rellenar campos a ciegas.
+     */
     private fun preguntarQuienEs() {
         if (Perfil.leer(this).nombre.isNotBlank()) return
         val ajustes = getSharedPreferences("ajustes", MODE_PRIVATE)
         if (ajustes.getBoolean("perfil_preguntado", false)) return
         ajustes.edit().putBoolean("perfil_preguntado", true).apply()
-
-        val caja = android.widget.LinearLayout(this).apply {
-            orientation = android.widget.LinearLayout.VERTICAL
-            setPadding(48, 24, 48, 0)
-        }
-        val nombre = android.widget.EditText(this).apply {
-            hint = "Nombre y apellidos"
-            setTextColor(android.graphics.Color.parseColor("#FFEDEDF2"))
-        }
-        val fide = android.widget.EditText(this).apply {
-            hint = "FIDE ID (opcional)"
-            inputType = android.text.InputType.TYPE_CLASS_NUMBER
-            setTextColor(android.graphics.Color.parseColor("#FFEDEDF2"))
-        }
-        caja.addView(nombre)
-        caja.addView(fide)
-        caja.addView(TextView(this).apply {
-            text = "Con el FIDE, el EBANELO empieza en tu Elo. Si no lo pones, empieza en 1000."
-            setTextColor(android.graphics.Color.parseColor("#FF9A9AA6"))
-            textSize = 12f
-            setPadding(0, 12, 0, 0)
-        })
-
-        android.app.AlertDialog.Builder(this)
-            .setTitle("¿Quién va a entrenar?")
-            .setView(caja)
-            .setPositiveButton("Guardar") { _, _ ->
-                val id = fide.text.toString().trim()
-                Perfil.guardar(
-                    this, Perfil.Datos(nombre.text.toString().trim(), id, 0, 0, 0)
-                )
-                pintarProgreso()
-                if (id.isNotEmpty()) buscarFicha(id)
-            }
-            .setNegativeButton("Más tarde", null)
-            .show()
-    }
-
-    /** Busca la ficha FIDE en segundo plano y, si no hay actividad, pone el EBANELO en su Elo. */
-    private fun buscarFicha(id: String) {
-        Thread {
-            val ficha = try { Fide.buscar(id) } catch (e: Exception) { null } ?: return@Thread
-            Perfil.guardar(
-                this,
-                Perfil.Datos(ficha.nombre, id, ficha.clasico, ficha.rapido, ficha.blitz)
-            )
-            val base = Progreso.baseDesdeFide(ficha.clasico, ficha.rapido, ficha.blitz)
-            if (!Progreso.tieneActividad(this)) Progreso.ponerEbanelo(this, base)
-            runOnUiThread {
-                pintarProgreso()
-                android.widget.Toast.makeText(
-                    this, "Hola, ${ficha.nombre}. EBANELO $base", android.widget.Toast.LENGTH_LONG
-                ).show()
-            }
-        }.start()
+        android.widget.Toast.makeText(
+            this, "Antes de empezar: busca tu ficha en Configuración", android.widget.Toast.LENGTH_LONG
+        ).show()
+        startActivity(android.content.Intent(this, AjustesActivity::class.java))
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

@@ -2,13 +2,58 @@
   "actualizado": "2026-12-08",
   "packs": [
     {
-      "id": "mates-basicos-ebano",
+      "id": "como-jugar-la-apertura",
       "modulo": "aprende",
-      "titulo": "Mates básicos del club",
+      "titulo": "COMO JUGAR LA APERTURA DE AJEDREZ. OFICIAL",
       "version": 1,
-      "bytes": 796,
-      "sha256": "5103c1387a21ed201228ba0c2cb06ff3643d07b35e7d8202e6bfbcb2e0737afd",
-      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/mates-basicos-ebano.pgn"
+      "bytes": 52442,
+      "sha256": "59f98f38623c4362a856ac74f9cb552cb1b324b36026e81693c7d448099a08f1",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/como-jugar-la-apertura.pgn"
+    },
+    {
+      "id": "finales-de-peones",
+      "modulo": "aprende",
+      "titulo": "15 Finales de PEONES | Finales",
+      "version": 1,
+      "bytes": 24629,
+      "sha256": "f799586a69ef10036af2379c7460350af292d73281785f3b67a69e9867fbd40a",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-de-peones.pgn"
+    },
+    {
+      "id": "finales-de-torres-lucena-philidor",
+      "modulo": "aprende",
+      "titulo": "Rook Endgames (Philidor and Lucena Positions)",
+      "version": 1,
+      "bytes": 21885,
+      "sha256": "724aa3fedd136c88da0dc4ecab31f0ffb196c2931ad03e6ed1bea73767d718f0",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-de-torres-lucena-philidor.pgn"
+    },
+    {
+      "id": "finales-peones-casillas-criticas",
+      "modulo": "aprende",
+      "titulo": "Finales de peones - Casillas críticas/oposición",
+      "version": 1,
+      "bytes": 15293,
+      "sha256": "22bb1414ac9d0824c013b241ef9d39ed1446838a9811eb5498a424a510ff3e64",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/finales-peones-casillas-criticas.pgn"
+    },
+    {
+      "id": "patrones-de-mate",
+      "modulo": "aprende",
+      "titulo": "Basic Checkmate Patterns (Rating Level 400-1400)",
+      "version": 1,
+      "bytes": 42832,
+      "sha256": "a28edb8cecb3fede2b34612661ec67ed9539d66fd09ef7e2ec4a1f6b1003825a",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/patrones-de-mate.pgn"
+    },
+    {
+      "id": "principios-de-apertura",
+      "modulo": "aprende",
+      "titulo": "Principios de apertura",
+      "version": 1,
+      "bytes": 16753,
+      "sha256": "04bdd55d0fde3dec62b82cac03a82dfb51cdc4561ce6b1c43c32a01e755024cb",
+      "url": "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catalogo-club/aprende/principios-de-apertura.pgn"
     }
   ]
 }

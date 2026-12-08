@@ -57,18 +57,31 @@ class EstudioActivity : Activity() {
         findViewById<Button>(R.id.btnAdelante).setOnClickListener { if (partida.adelante()) refrescar() }
         findViewById<Button>(R.id.btnFin).setOnClickListener { partida.irAlFinal(); refrescar() }
 
-        if (cap.interactivo) empezarPractica()
+        // la práctica no arranca sola: hay un botón «Practicar» para pasar la posición al tablero
+        findViewById<Button>(R.id.btnPractica).setOnClickListener { practicarDeNuevo() }
 
         refrescar()
     }
 
-    /** Los capítulos con [ChapterMode gamebook] se practican: tú mueves, la app responde. */
-    private fun empezarPractica() {
+    /** Pasa la posición a práctica: tú juegas tu bando y la app contesta con la línea del estudio. */
+    private fun practicarDeNuevo() {
         val cap = capitulo ?: return
+        if (cap.interactivo) {
+            // el estudio trae su propia línea interactiva: se juega desde el principio del capítulo
+            partida = Partida(cap.fen)
+            cap.jugadas.forEach { partida.jugarSan(it.san) }
+            partida.irARaiz()
+            tablero.sesion = partida
+        } else {
+            // capítulo normal: se practica desde donde esté el tablero
+            partida.irARaiz()
+        }
         practicando = true
         esperado = 0
         ladoUsuario = partida.turno
         tablero.alPedirJugada = { d, h -> intentar(d, h) }
+        tablero.girado = partida.turno == com.github.bhlangonijr.chesslib.Side.BLACK &&
+            cap.fen != FEN_INICIAL
         pasarTurnosDeLaApp()
     }
 

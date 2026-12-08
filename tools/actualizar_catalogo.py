@@ -21,7 +21,11 @@ REPO = "https://raw.githubusercontent.com/ebanoajedrez/ebano-training/main/catal
 
 
 def titulo_de(pgn: str, por_defecto: str) -> str:
-    """El [Event] del primer bloque, si lo hay; si no, el nombre del fichero."""
+    """El [StudyName] del primer bloque (el título del estudio); si no, el [Event]."""
+    for linea in pgn.splitlines():
+        m = re.match(r'\[StudyName\s+"(.*)"\]', linea.strip())
+        if m and m.group(1).strip():
+            return m.group(1).strip()
     for linea in pgn.splitlines():
         m = re.match(r'\[Event\s+"(.*)"\]', linea.strip())
         if m and m.group(1).strip():
