@@ -3,6 +3,16 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.8 — 8 de diciembre de 2026 · Los botones ⏮ ◀ ▶ ⏭ ya funcionan contra Maia
+
+- **Arreglado**: en la partida contra Maia los botones de navegación no hacían nada. Se calculaban mal
+  las posiciones (solo miraban hacia atrás), así que ⏭ y ▶ no llevaban a ninguna parte y ⏮ se quedaba
+  en la primera jugada. Ahora mueven de verdad por el árbol: principio, jugada atrás, jugada adelante y
+  final.
+- Y lo importante: **se puede volver atrás y jugar otra cosa**. La jugada nueva queda como **variante**
+  de la partida (aparece entre paréntesis en la lista, por ejemplo «1. c4 e5» junto a «1. d4 d5»), con
+  Maia respondiendo igual que siempre.
+
 ## 0.62.7 — 8 de diciembre de 2026 · La barra mueve los dos lados y el informe dice más
 
 - **El selector de color** se coloca de una vez sobre el tablero (entre las filas 4 y 5, algo más

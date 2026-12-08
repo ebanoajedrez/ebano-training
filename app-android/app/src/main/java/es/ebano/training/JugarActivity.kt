@@ -55,10 +55,11 @@ class JugarActivity : Activity() {
         findViewById<Button>(R.id.btnNueva).setOnClickListener { nuevaPartida() }
         findViewById<Button>(R.id.btnNivel).setOnClickListener { elegirNivel() }
         detalle.setOnClickListener { elegirRetardo() }
-        findViewById<Button>(R.id.btnInicio).setOnClickListener { irA(0) }
-        findViewById<Button>(R.id.btnAtras).setOnClickListener { irA(partida.profundidad - 1) }
-        findViewById<Button>(R.id.btnAdelante).setOnClickListener { irA(partida.profundidad + 1) }
-        findViewById<Button>(R.id.btnFin).setOnClickListener { irA(Int.MAX_VALUE) }
+        // navegación de verdad: cada botón mueve el árbol de la partida (también contra Maia)
+        findViewById<Button>(R.id.btnInicio).setOnClickListener { navegar { partida.irARaiz(); true } }
+        findViewById<Button>(R.id.btnAtras).setOnClickListener { navegar { partida.atras() } }
+        findViewById<Button>(R.id.btnAdelante).setOnClickListener { navegar { partida.adelante() } }
+        findViewById<Button>(R.id.btnFin).setOnClickListener { navegar { partida.irAlFinal(); true } }
         findViewById<Button>(R.id.btnCompartir).setOnClickListener { compartir() }
         findViewById<Button>(R.id.btnAnalizarMaia).setOnClickListener { analizar() }
         findViewById<Button>(R.id.btnOponente).setOnClickListener { elegirOponente() }
@@ -381,13 +382,10 @@ class JugarActivity : Activity() {
     }
 
     /** Los cuatro botones de navegación: principio, atrás, adelante y final. */
-    private fun irA(profundidad: Int) {
+    /** Mueve por el árbol de la partida con los botones ⏮ ◀ ▶ ⏭ (no mientras el motor piensa). */
+    private fun navegar(accion: () -> Boolean) {
         if (pensando) return
-        val total = partida.camino().size
-        val destino = profundidad.coerceIn(0, total)
-        val nodo = partida.camino().getOrNull(destino) ?: return
-        partida.irA(nodo)
-        refrescar()
+        if (accion()) refrescar()
     }
 
     /** Pausa antes de que Maia mueva: la diferencia entre un motor y un rival. */
