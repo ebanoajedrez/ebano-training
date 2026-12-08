@@ -8,7 +8,7 @@
     <string name="jugar_maia_pie">Partidas con ritmo humano, de 600 a 2400</string>
     <string name="registra_partidas">Registra tus partidas</string>
     <string name="registra_pie">Importa un PGN o escríbela en el tablero. Luego, análisis con Stockfish.</string>
-    <string name="escribir_tablero">Escribir en el tablero</string>
+    <string name="escribir_tablero">Tablero virtual</string>
     <string name="proximamente">En preparación</string>
     <string name="mate_en_1">Mate en 1</string>
     <string name="mate_en_2">Mate en 2</string>

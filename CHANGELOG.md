@@ -3,6 +3,21 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.7 — 8 de diciembre de 2026 · La barra mueve los dos lados y el informe dice más
+
+- **El selector de color** se coloca de una vez sobre el tablero (entre las filas 4 y 5, algo más
+  arriba del centro) y ya no aparece arriba para bajar después.
+- **La barra de evaluación se mueve también con las jugadas del rival**: se evalúan las dos partes, así
+  se ve cómo responde Maia. Las notas y las marcas siguen siendo solo del alumno.
+- **El informe mide a los dos**: tabla con jugadas, precisión, imprecisiones, errores y graves de cada
+  bando (por ejemplo «tú 26 % · rival 74 %»), y debajo de cada jugada señalada sale su precisión.
+- **Lo que hiciste bien** ya no es un número suelto: lista las jugadas con marca buena (!!, !, !?) y su
+  precisión.
+- **Tu patrón de error** dice de qué tipo fallaste (piezas sin defensa, capturas a mano que no se
+  vieron, pérdidas de material, rey sin poner a salvo, técnica de final, cálculo) con un ejemplo de cada
+  uno, en vez de solo un recuento.
+- En «Registra tus partidas», el botón pasa a llamarse **«Tablero virtual»**.
+
 ## 0.62.6 — 8 de diciembre de 2026 · Buscar en el nombre, mates en negativo y ventaja en peones
 
 - **Ajustes**: el botón **Buscar** está al lado de «Nombre y apellidos» (y sigue el de FIDE). Se ha

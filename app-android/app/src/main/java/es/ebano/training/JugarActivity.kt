@@ -344,17 +344,23 @@ class JugarActivity : Activity() {
             android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
             android.view.ViewGroup.LayoutParams.WRAP_CONTENT
         )
-        // sobre el centro del tablero, no sobre la pantalla: así no tapa los peones blancos
-        dialogo?.window?.setGravity(android.view.Gravity.TOP or android.view.Gravity.START)
-        dialogo?.window?.decorView?.post {
-            val ventana = dialogo?.window ?: return@post
-            val sitio = IntArray(2)
-            tablero.getLocationOnScreen(sitio)
-            val ancho = ventana.decorView.width
-            val alto = ventana.decorView.height
-            val atributos = ventana.attributes
+        // se mide ANTES de enseñarlo y se coloca de una vez sobre el centro del tablero:
+        // así no aparece arriba y luego baja
+        tira.measure(
+            android.view.View.MeasureSpec.makeMeasureSpec(0, android.view.View.MeasureSpec.UNSPECIFIED),
+            android.view.View.MeasureSpec.makeMeasureSpec(0, android.view.View.MeasureSpec.UNSPECIFIED)
+        )
+        val ancho = tira.measuredWidth
+        val alto = tira.measuredHeight
+        val sitio = IntArray(2)
+        tablero.getLocationOnScreen(sitio)
+        val ventana = dialogo?.window
+        ventana?.setGravity(android.view.Gravity.TOP or android.view.Gravity.START)
+        val atributos = ventana?.attributes
+        if (atributos != null) {
             atributos.x = sitio[0] + (tablero.width - ancho) / 2
-            atributos.y = sitio[1] + (tablero.height - alto) / 2
+            // entre las filas 4 y 5, un poco más arriba del centro exacto
+            atributos.y = sitio[1] + (tablero.height * 40 / 100) - alto / 2
             ventana.attributes = atributos
         }
     }

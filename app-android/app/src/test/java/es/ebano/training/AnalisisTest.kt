@@ -34,7 +34,8 @@ class AnalisisTest {
             assertEquals(Side.WHITE, r.jugadas.first().color)
             assertTrue(r.jugadas.first { it.color == Side.BLACK }.esUsuario == false)
             assertTrue(r.jugadas.filter { !it.esUsuario }.all { it.marca.isEmpty() && it.clasificacion.isEmpty() })
-            assertEquals(0.0, r.precisionNegras, 0.001)
+            // la barra mide a los dos, así que la precisión del rival también se calcula
+            assertTrue("precisión negra ${r.precisionNegras}", r.precisionNegras in 0.0..100.0)
 
             val texto = Informe.markdown(
                 r,

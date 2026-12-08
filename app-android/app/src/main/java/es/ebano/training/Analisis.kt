@@ -84,18 +84,32 @@ class Analisis(
             val esUsuario = nodo.color == bandoUsuario
 
             if (!esUsuario) {
-                // jugada del rival: no se evalúa; se arrastra la nota del alumno
-                val cp = cpUsuario ?: 0
+                // jugada del rival: cuenta para la BARRA (se evalúa la posición a la que llega),
+                // pero no lleva nota, ni marca, ni entra en la precisión del alumno
+                val cpAntes = cpUsuario ?: 0
+                tablero.doMove(nodo.jugada!!)
+                val cpDespues = when {
+                    tablero.isMated -> if (tablero.sideToMove == bandoUsuario) -MATE else MATE
+                    tablero.isDraw || tablero.isStaleMate -> 0
+                    else -> cpDesde(motor.evaluar(tablero.fen), bandoUsuario)
+                }
+                cpUsuario = cpDespues
+                evaluaciones.add(fromWhite(cpDespues, bandoUsuario))
+                val perdida = (cpAntes - cpDespues).coerceAtLeast(0).toDouble()
                 jugadas.add(
                     Eval(
                         numero = nodo.numero, color = nodo.color, san = nodo.san,
-                        fase = fase(tablero, i), ganAntes = ganancia(cp), ganDespues = ganancia(cp),
-                        pierde = 0.0, precision = 100.0, clasificacion = "", mejor = null,
-                        cpAntes = cp, cpDespues = cp, mate = null, motivo = null,
+                        fase = fase(tablero, i),
+                        ganAntes = ganancia(fromWhite(cpAntes, bandoUsuario)),
+                        ganDespues = ganancia(fromWhite(cpDespues, bandoUsuario)),
+                        pierde = perdida, precision = precision(perdida),
+                        clasificacion = "", mejor = null,
+                        cpAntes = fromWhite(cpAntes, bandoUsuario),
+                        cpDespues = fromWhite(cpDespues, bandoUsuario),
+                        mate = null, motivo = null,
                         marca = "", detalle = "", destino = nodo.jugada?.to, esUsuario = false
                     )
                 )
-                evaluaciones.add(fromWhite(cp, bandoUsuario))
                 continue
             }
 
@@ -192,8 +206,8 @@ class Analisis(
         // la barra necesita una nota por media jugada; el último tramo del rival se rellena con la última
         while (evaluaciones.size < linea.size) evaluaciones.add(evaluaciones.lastOrNull() ?: 0)
 
-        val blancas = jugadas.filter { it.color == Side.WHITE && it.esUsuario }
-        val negras = jugadas.filter { it.color == Side.BLACK && it.esUsuario }
+        val blancas = jugadas.filter { it.color == Side.WHITE }
+        val negras = jugadas.filter { it.color == Side.BLACK }
         fun media(l: List<Eval>) = if (l.isEmpty()) 0.0 else l.sumOf { it.precision } / l.size
 
         return Resultado(
