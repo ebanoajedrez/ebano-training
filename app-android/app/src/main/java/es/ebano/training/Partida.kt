@@ -253,7 +253,10 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
             // el NAG de la jugada, si el análisis se lo puso
             marcas[n]?.let { if (it.isNotEmpty()) sb.append(' ').append(it) }
             // el comentario del análisis, entre llaves, como lo lee cualquier programa
-            comentarios[n]?.let { if (it.isNotBlank()) sb.append(" {").append(it.replace("}", ")")).append('}') }
+            comentarios[n]?.let {
+                val limpio = Pgn.comentario(it)
+                if (limpio.isNotEmpty()) sb.append(" {").append(limpio).append('}')
+            }
             sb.append(' ')
             primero = false
 
@@ -261,7 +264,7 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
                 val padre = n.padre!!
                 val desde = padre.hijos.indexOf(n) + 1
                 for (i in desde until padre.hijos.size) {
-                    sb.append('(')
+                    sb.append("( ")
                     escribir(padre.hijos[i], sb, true, true, marcas, comentarios)
                     sb.append(") ")
                     primero = true              // tras una variante, la negra repite el número

@@ -188,6 +188,12 @@ class AnalisisActivity : Activity() {
                         }
                     }
                     pgnAnotado = Pgn.construir(nueva, cabeceras, marcas, comentarios)
+                    // copia para poder revisar el fichero exacto que se comparte
+                    try {
+                        java.io.File(cacheDir, "pgn-ultimo.pgn").writeText(pgnAnotado)
+                    } catch (e: Exception) {
+                        android.util.Log.e("EbanoAnalisis", "no se pudo volcar el pgn", e)
+                    }
                     nueva.irARaiz()
                     runOnUiThread {
                         partida = nueva

@@ -97,13 +97,16 @@ class Analisis(
                 evaluaciones.add(fromWhite(cpDespues, bandoUsuario))
                 // para el rival, lo que pierde es lo que el alumno gana
                 val perdida = (cpDespues - cpAntes).coerceAtLeast(0).toDouble()
+                // la precisión de Lichess se mide en puntos de probabilidad, no en centipeones
+                // desde el punto de vista del RIVAL (-cp, porque cpAntes/cpDespues son del alumno)
+                val perdidaWin = (ganancia(-cpAntes) - ganancia(-cpDespues)).coerceAtLeast(0.0)
                 jugadas.add(
                     Eval(
                         numero = nodo.numero, color = nodo.color, san = nodo.san,
                         fase = fase(tablero, i),
                         ganAntes = ganancia(fromWhite(cpAntes, bandoUsuario)),
                         ganDespues = ganancia(fromWhite(cpDespues, bandoUsuario)),
-                        pierde = perdida, precision = precision(perdida),
+                        pierde = perdida, precision = precision(perdidaWin),
                         clasificacion = "", mejor = null,
                         cpAntes = fromWhite(cpAntes, bandoUsuario),
                         cpDespues = fromWhite(cpDespues, bandoUsuario),
@@ -170,6 +173,9 @@ class Analisis(
 
             val ganAntes = ganancia(cpAntesBlancas)
             val ganDespues = ganancia(fromWhite(cpDespues, bandoUsuario))
+            // puntos de probabilidad perdidos: es lo que come la fórmula de precisión
+            // ojo: se mide con los centipeones del ALUMNO, no de las blancas (con negras, al revés)
+            val perdidaWin = (ganancia(cpPv1) - ganancia(cpDespues)).coerceAtLeast(0.0)
             // el SAN de la mejor jugada se lee en la posición de ANTES de mover
             val mejor = pv1?.mejor?.let { uciASan(fenAntes, it) }
             val motivo = motivoDe(tablero, pv1?.respuesta, nodo.jugada!!, cpDespues)
@@ -187,7 +193,7 @@ class Analisis(
                 ganAntes = ganAntes,
                 ganDespues = ganDespues,
                 pierde = perdida,
-                precision = precision(perdida),
+                precision = precision(perdidaWin),
                 clasificacion = juicio.clasificacion,
                 mejor = mejor,
                 cpAntes = cpAntesBlancas,

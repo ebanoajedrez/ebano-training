@@ -17,6 +17,48 @@ class AnalisisTest {
     private val motorEscritorio = File("/home/jfebles/Documentos/Planilla2PGN/engines/stockfish/stockfish")
 
     @Test
+    fun `con negras se juzga al alumno y no al rival`() {
+        assumeTrue("falta stockfish", motorEscritorio.exists())
+        val p = Partida()
+        listOf(
+            Square.E2 to Square.E4, Square.F7 to Square.F6,
+            Square.F1 to Square.C4, Square.G7 to Square.G5
+        ).forEach { (d, h) -> p.jugarDesdeHasta(d, h) }
+
+        MotorStockfish(motorEscritorio.absolutePath, 8).use { motor ->
+            val r = Analisis(p, motor, Side.BLACK).ejecutar()
+            val mios = r.jugadas.filter { it.esUsuario }
+            assertEquals(2, mios.size)
+            assertTrue(
+                "el alumno regaló la partida: ${mios.map { it.clasificacion }}",
+                mios.any { it.clasificacion == "error grave" }
+            )
+            assertTrue("precisión del alumno ${r.precisionUsuario}", r.precisionUsuario < 60.0)
+            // las blancas jugaron bien: su precisión tiene que ser alta, no un 45 %
+            assertTrue("precisión de las blancas ${r.precisionBlancas}", r.precisionBlancas > 60.0)
+        }
+    }
+
+    @Test
+    fun `con blancas el que pierde material baja de precisión`() {
+        assumeTrue("falta stockfish", motorEscritorio.exists())
+        val p = Partida()
+        listOf(
+            Square.F2 to Square.F3, Square.E7 to Square.E5,
+            Square.G2 to Square.G4, Square.D8 to Square.H4
+        ).forEach { (d, h) -> p.jugarDesdeHasta(d, h) }
+
+        MotorStockfish(motorEscritorio.absolutePath, 8).use { motor ->
+            val r = Analisis(p, motor, Side.WHITE).ejecutar()
+            assertTrue("precisión del alumno ${r.precisionUsuario}", r.precisionUsuario < 60.0)
+            assertTrue(
+                "mate en contra del alumno: ${r.jugadas.last().cpDespues}",
+                r.jugadas.filter { it.esUsuario }.any { it.cpDespues <= -9000 }
+            )
+        }
+    }
+
+    @Test
     fun `el informe de una partida corta tiene las secciones y números`() {
         assumeTrue("falta stockfish", motorEscritorio.exists())
         val p = Partida()

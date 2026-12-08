@@ -3,6 +3,22 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.11 — 8 de diciembre de 2026 · Precisión de verdad y PGN que abre en cualquier sitio
+
+- **La precisión estaba mal calculada**: se le pasaban centipeones a la fórmula de Lichess, que los
+  espera en puntos de probabilidad. Por eso Maia sacaba un 45 % con jugadas normales. Ahora se mide
+  sobre la probabilidad de ganar de antes y de después, y los números cuadran.
+- **La pérdida se mide desde el que mueve**: si juegas con blancas y la valoración baja, es error tuyo;
+  si juegas con negras y sube (a favor de las blancas), también es tuyo. Antes se medía siempre con los
+  ojos de las blancas y con negras salía al revés.
+- **Dos pruebas nuevas** que analizan una partida con negras y otra con blancas y fallan si se cruzan
+  las precisiones o si el mate no se marca en contra (46 pruebas en verde).
+- **El PGN del análisis ya no da problemas**: botón «Compartir PGN con las marcas» con dos opciones,
+  **Guardar como .pgn** (fichero de verdad, el que abren Lichess, ChessBase y compañía) o compartir el
+  texto. Se limpian las comillas y los saltos de línea de las cabeceras, las llaves de los comentarios,
+  los NAG van como `$3`, `$4`… y el texto se ha validado con python-chess sin un solo aviso.
+- Los decimates con coma (−1,4) y el espacio tras el paréntesis de las variantes, como pide el formato.
+
 ## 0.62.10 — 8 de diciembre de 2026 · Arreglado el signo de las valoraciones
 
 - **El fallo gordo**: Stockfish da los centipeones desde el lado que mueve, no siempre desde las

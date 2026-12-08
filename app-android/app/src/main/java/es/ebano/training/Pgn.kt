@@ -26,6 +26,14 @@ object Pgn {
 
     fun hoy(): String = SimpleDateFormat("yyyy.MM.dd", Locale.US).format(Date())
 
+    /** Un valor de cabecera no puede llevar comillas ni saltos: se rompe el fichero. */
+    private fun valor(v: String): String =
+        v.replace("\"", "'").replace("\n", " ").replace("\r", " ").trim()
+
+    /** Un comentario PGN no puede llevar llaves anidadas ni saltos de línea. */
+    fun comentario(v: String): String =
+        v.replace("{", "(").replace("}", ")").replace("\n", " ").replace("\r", " ").trim()
+
     /** NAG de cada marca, para el PGN (solo se ponen en las jugadas del alumno). */
     private val NAG = mapOf(
         "!!" to "$3", "!" to "$1", "!?" to "$5", "?!" to "$6", "?" to "$2", "??" to "$4"
@@ -54,12 +62,16 @@ object Pgn {
         }
 
         val sb = StringBuilder()
-        h.forEach { (k, v) -> sb.append('[').append(k).append(" \"").append(v).append("\"]\n") }
+        h.forEach { (k, v) -> sb.append('[').append(k).append(" \"").append(valor(v)).append("\"]\n") }
         sb.append('\n')
 
         // las marcas del análisis se convierten en NAG (solo las del alumno, que vienen ya filtradas)
-        val conNag = marcas.filterValues { it.isNotEmpty() }.mapValues { (_, m) -> NAG[m] ?: "" }
-            .filterValues { it.isNotEmpty() }
+        val conNag = marcas.filterValues { it.isNotEmpty() }.mapValues { (_, m) ->
+            when {
+                m.matches(Regex("""\$\d+""")) -> m          // ya es un NAG
+                else -> NAG[m] ?: ""                      // «!!» → $3
+            }
+        }.filterValues { it.isNotEmpty() }
         val movetext = partida.movetext(conNag, comentarios)
         val tokens = ArrayList<String>()
         if (movetext.isNotEmpty()) tokens.addAll(movetext.split(' ').filter { it.isNotEmpty() })

@@ -11,6 +11,9 @@ import java.io.File
 /** El informe completo, con guardar y compartir. */
 class InformeActivity : Activity() {
 
+    private var pgnPendiente = ""
+    private val CODIGO_PGN = 4711
+
     private var informe = ""
     private var cabeceras = LinkedHashMap<String, String>()
 
@@ -35,7 +38,7 @@ class InformeActivity : Activity() {
 
         findViewById<Button>(R.id.btnGuardarInforme).setOnClickListener { guardar() }
         findViewById<Button>(R.id.btnCompartirInforme).setOnClickListener { compartir() }
-        findViewById<Button>(R.id.btnCompartirPgn).setOnClickListener { compartirPgn() }
+        findViewById<Button>(R.id.btnCompartirPgn).setOnClickListener { pgnConMarcas() }
     }
 
     private fun guardar() {
@@ -45,15 +48,51 @@ class InformeActivity : Activity() {
         Toast.makeText(this, "Guardado en ${f.absolutePath}", Toast.LENGTH_LONG).show()
     }
 
-    /** El PGN con las marcas y los comentarios, para abrirlo en Lichess o en cualquier programa. */
-    private fun compartirPgn() {
+    /**
+     * El PGN con las marcas y los comentarios. Se puede guardar como fichero .pgn (lo que abren
+     * Lichess, ChessBase y compañía) o compartirlo como texto.
+     */
+    private fun pgnConMarcas() {
         val pgn = intent.getStringExtra("pgn").orEmpty()
         if (pgn.isBlank()) {
             Toast.makeText(this, "Primero analiza la partida", Toast.LENGTH_SHORT).show()
             return
         }
-        val i = Intent(Intent.ACTION_SEND).apply {
+        android.app.AlertDialog.Builder(this)
+            .setTitle("PGN con las marcas")
+            .setItems(arrayOf("Guardar como .pgn", "Compartir como texto")) { _, cual ->
+                if (cual == 0) guardarPgn(pgn) else compartirPgnTexto(pgn)
+            }
+            .show()
+    }
+
+    private fun guardarPgn(pgn: String) {
+        val nombre = intent.getStringExtra("nombre").orEmpty()
+            .replace(Regex("[^A-Za-z0-9._-]"), "-").ifBlank { "partida" }
+        pgnPendiente = pgn
+        val i = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
             type = "application/x-chess-pgn"
+            putExtra(Intent.EXTRA_TITLE, "$nombre.pgn")
+        }
+        startActivityForResult(i, CODIGO_PGN)
+    }
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode != CODIGO_PGN || resultCode != RESULT_OK) return
+        val uri = data?.data ?: return
+        try {
+            contentResolver.openOutputStream(uri)?.use { it.write(pgnPendiente.toByteArray()) }
+            Toast.makeText(this, "PGN guardado", Toast.LENGTH_SHORT).show()
+        } catch (e: Exception) {
+            Toast.makeText(this, "No se pudo guardar: ${e.message}", Toast.LENGTH_LONG).show()
+        }
+    }
+
+    private fun compartirPgnTexto(pgn: String) {
+        val i = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
             putExtra(Intent.EXTRA_SUBJECT, "Partida analizada")
             putExtra(Intent.EXTRA_TEXT, pgn)
         }

@@ -88,7 +88,8 @@ class PartidaTest {
         p.jugarDesdeHasta(Square.D2, Square.D4)          // 1.d4 como variante de 1.e4
         assertEquals(3, p.lineaPrincipal.size)           // la principal sigue igual
         val textos = p.movetext()
-        assertTrue(textos, textos.startsWith("1. e4 (1. d4) 1... e5 2. Nf3"))
+        assertTrue(textos, textos.startsWith("1. e4 ( 1. d4"))
+        assertTrue(textos, textos.contains(") 1... e5 2. Nf3"))
 
         // y una variante dentro de la variante
         val q = con(Square.E2 to Square.E4, Square.E7 to Square.E5)
@@ -97,7 +98,7 @@ class PartidaTest {
         q.jugarDesdeHasta(Square.D7, Square.D5)
         q.jugarDesdeHasta(Square.C2, Square.C4)
         val t2 = q.movetext()
-        assertTrue(t2, t2.contains("(1. d4 d5 2. c4)"))
+        assertTrue(t2, t2.contains("( 1. d4 d5 2. c4)"))
     }
 
     @Test
@@ -129,7 +130,7 @@ class PartidaTest {
         p.jugarDesdeHasta(Square.D2, Square.D4)       // 1.d4 como variante
         assertTrue(p.subirALaPrincipal())
         assertEquals("d4", p.lineaPrincipal.first().san)
-        assertTrue(p.movetext(), p.movetext().startsWith("1. d4 (1. e4 e5)"))
+        assertTrue(p.movetext(), p.movetext().startsWith("1. d4 ( 1. e4 e5)"))
     }
 
     @Test
