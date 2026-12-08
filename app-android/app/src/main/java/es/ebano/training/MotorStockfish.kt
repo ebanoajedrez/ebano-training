@@ -74,7 +74,12 @@ class MotorStockfish(ruta: String, var profundidad: Int = 12, red: String? = nul
     }
 
     /** Evalúa una posición y devuelve centipeones desde el punto de vista de quien mueve. */
+    /** verdadero si en esa posición mueven las negras: Stockfish puntúa desde su lado. */
+    private fun muevenNegras(fen: String): Boolean =
+        fen.split(' ').getOrNull(1)?.equals("b", ignoreCase = true) == true
+
     fun evaluar(fen: String): Evaluacion {
+        val negras = muevenNegras(fen)
         enviar("position fen $fen")
         enviar("go depth $profundidad")
         var cp: Int? = null
@@ -91,13 +96,13 @@ class MotorStockfish(ruta: String, var profundidad: Int = 12, red: String? = nul
                         if (trozos[i] == "cp" && i + 1 < trozos.size) {
                             val v = trozos[i + 1].toIntOrNull()
                             if (v != null) {
-                                cp = if (trozos.contains("b")) -v else v
+                                cp = if (negras) -v else v
                                 mate = null
                             }
                         } else if (trozos[i] == "mate" && i + 1 < trozos.size) {
                             val v = trozos[i + 1].toIntOrNull()
                             if (v != null) {
-                                mate = if (trozos.contains("b")) -v else v
+                                mate = if (negras) -v else v
                                 cp = if (mate!! > 0) 10000 else -10000
                             }
                         }
@@ -124,6 +129,7 @@ class MotorStockfish(ruta: String, var profundidad: Int = 12, red: String? = nul
      * era la única buena y cuánto se separa de la segunda.
      */
     fun evaluarMultiPv(fen: String, multiPv: Int = 2): List<Evaluacion> {
+        val negras = muevenNegras(fen)
         enviar("setoption name MultiPV value $multiPv")
         enviar("isready")
         esperar("readyok")
@@ -140,10 +146,12 @@ class MotorStockfish(ruta: String, var profundidad: Int = 12, red: String? = nul
                 var cp: Int? = null
                 var mate: Int? = null
                 val iScore = trozos.indexOf("score")
+                // como en evaluar(): los números salen siempre desde las blancas
+                fun signo(v: Int) = if (negras) -v else v
                 if (iScore >= 0) {
                     when (trozos.getOrNull(iScore + 1)) {
-                        "cp" -> cp = trozos.getOrNull(iScore + 2)?.toIntOrNull()
-                        "mate" -> mate = trozos.getOrNull(iScore + 2)?.toIntOrNull()
+                        "cp" -> cp = trozos.getOrNull(iScore + 2)?.toIntOrNull()?.let { signo(it) }
+                        "mate" -> mate = trozos.getOrNull(iScore + 2)?.toIntOrNull()?.let { signo(it) }
                     }
                 }
                 val iPv = trozos.indexOf("pv")

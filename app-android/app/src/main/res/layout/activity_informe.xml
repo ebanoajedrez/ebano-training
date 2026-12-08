@@ -58,4 +58,13 @@
             android:text="@string/compartir_informe"
             android:textSize="12sp" />
     </LinearLayout>
+
+    <Button
+        android:id="@+id/btnCompartirPgn"
+        style="@style/BotonEbano"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/compartir_pgn"
+        android:textSize="12sp" />
 </LinearLayout>

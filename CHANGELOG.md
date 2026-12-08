@@ -3,6 +3,22 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.10 — 8 de diciembre de 2026 · Arreglado el signo de las valoraciones
+
+- **El fallo gordo**: Stockfish da los centipeones desde el lado que mueve, no siempre desde las
+  blancas, y la app a veces los daba la vuelta. Resultado: jugando con negras (y a veces con blancas)
+  el informe te ponía un 99 % de precisión y «0 errores» justo en la partida en la que regalabas piezas,
+  y a Maia le cargaba los errores. Ahora el signo se deduce del FEN en `evaluar` y en `evaluarMultiPv`,
+  con un solo criterio: **todo se cuenta desde las blancas y luego se pasa a tu lado**.
+- **La barra tampoco mentía menos**: con negras el número va con tu signo (si vas perdiendo, negativo).
+- **Las precisiones son de cada uno**: la tuya en tu fila y la del rival en la suya, sin cruces. La del
+  rival ya no sale como un 1 % absurdo.
+- **Los decimales con coma**, como se escribe en español: «de −1,4 a −5,9».
+- **El PGN del análisis lleva las marcas y los comentarios**: botón **«Compartir PGN con las marcas»**
+  en el informe, con los NAG (`!!`, `?`, `??`) y una nota por jugada, listo para abrir en Lichess.
+- **Las cabeceras dicen quién es quién**: `White`/`Black` con el nombre del alumno y `Maia 1500`, más
+  `WhiteElo`/`BlackElo` y el `Result`, para que al importar la partida no se confundan los bandos.
+
 ## 0.62.9 — 8 de diciembre de 2026 · Todo se mira desde tu lado de la mesa
 
 - **Con negras, el tablero del análisis va girado** y la barra y el número se leen desde tus negras:

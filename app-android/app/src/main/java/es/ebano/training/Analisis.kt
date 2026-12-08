@@ -73,7 +73,7 @@ class Analisis(
         // si la primera jugada es del rival, la posición inicial se evalúa una vez
         if (linea.isNotEmpty() && linea.first().color != bandoUsuario) {
             val ev = motor.evaluar(partida.inicio)
-            cpUsuario = -cpDesde(ev, bandoUsuario)     // el motor habla del lado que mueve
+            cpUsuario = cpDesde(ev, bandoUsuario)      // el motor da centipeones de las blancas
             evalInicial = fromWhite(cpUsuario, bandoUsuario)
             evaluaciones.add(evalInicial)
         }
@@ -95,7 +95,8 @@ class Analisis(
                 }
                 cpUsuario = cpDespues
                 evaluaciones.add(fromWhite(cpDespues, bandoUsuario))
-                val perdida = (cpAntes - cpDespues).coerceAtLeast(0).toDouble()
+                // para el rival, lo que pierde es lo que el alumno gana
+                val perdida = (cpDespues - cpAntes).coerceAtLeast(0).toDouble()
                 jugadas.add(
                     Eval(
                         numero = nodo.numero, color = nodo.color, san = nodo.san,
@@ -146,7 +147,7 @@ class Analisis(
                 tablero.isDraw || tablero.isStaleMate -> 0
                 esPv1 -> cpPv1
                 esPv2 && cpPv2 != null -> cpPv2
-                else -> -cpDesde(motor.evaluar(tablero.fen), bandoUsuario)
+                else -> cpDesde(motor.evaluar(tablero.fen), bandoUsuario)
             }
             cpUsuario = cpDespues
             evaluaciones.add(fromWhite(cpDespues, bandoUsuario))
@@ -191,7 +192,8 @@ class Analisis(
                 mejor = mejor,
                 cpAntes = cpAntesBlancas,
                 cpDespues = fromWhite(cpDespues, bandoUsuario),
-                mate = pv1?.mate,
+                // el mate, contado desde el lado del alumno (igual que cpAntes/cpDespues)
+                mate = pv1?.mate?.let { if (bandoUsuario == Side.WHITE) it else -it },
                 motivo = motivo,
                 marca = juicio.marca,
                 detalle = detalle,

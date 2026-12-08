@@ -111,6 +111,7 @@
     <string name="analizar">Analizar</string>
     <string name="guardar_informe">Guardar informe</string>
     <string name="compartir_informe">Compartir informe</string>
+    <string name="compartir_pgn">Compartir PGN con las marcas</string>
     <string name="falta_stockfish">Falta el motor de análisis (Stockfish) en esta instalación</string>
     <string name="falta_red">Falta la red de Stockfish</string>
     <string name="falta_red_msg">Para analizar, el motor necesita su red neuronal (94 MB). Se descarga una sola vez y después el análisis funciona sin conexión.</string>

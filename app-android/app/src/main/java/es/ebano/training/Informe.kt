@@ -74,14 +74,14 @@ object Informe {
                 sb.appendLine()
                 // en peones, como se dice en el club: +3,2 o −1,5, no tanto por ciento
                 sb.appendLine("De ${formatear(j.cpAntes, jugador)} a ${formatear(j.cpDespues, jugador)} " +
-                    "(se pierden ${String.format("%.1f", j.pierde / 100.0)} peones).")
+                    "(se pierden ${String.format(java.util.Locale("es"), "%.1f", j.pierde / 100.0)} peones).")
                 if (j.mejor != null && j.mejor != j.san && j.detalle.isEmpty()) {
                     sb.appendLine("Lo que pedía la posición era **${Simbolos.san(j.mejor, j.color == Side.BLACK)}**.")
                 }
                 if (j.detalle.isNotEmpty()) sb.appendLine("- ${j.detalle}")
                 j.motivo?.let { sb.appendLine("- ${it.replaceFirstChar { c -> c.uppercase() }}.") }
                 sb.appendLine("- Quedó en ${formatear(j.cpDespues, jugador)} para ti (${j.fase}).")
-                sb.appendLine("- Precisión de esta jugada: **${"%.0f".format(j.precision)} %**.")
+                sb.appendLine("- Precisión de esta jugada: **${String.format(java.util.Locale("es"), "%.0f", j.precision)} %**.")
                 sb.appendLine()
             }
         }
@@ -103,7 +103,7 @@ object Informe {
             conMarca.take(8).forEach { j ->
                 sb.appendLine("- ${j.numero}${if (j.color == Side.WHITE) "." else "..."} " +
                     "${Simbolos.san(j.san, j.color == Side.BLACK)} **${j.marca}** · " +
-                    "${j.clasificacion} · ${"%.0f".format(j.precision)} %")
+                    "${j.clasificacion} · ${String.format(java.util.Locale("es"), "%.0f", j.precision)} %")
             }
         }
         val soloBuenas = mios.filter { it.clasificacion == "buena" && it.marca.isEmpty() }
@@ -215,6 +215,7 @@ object Informe {
     private fun formatearBase(cp: Int): String = when {
         cp >= 9000 -> "mate a favor"
         cp <= -9000 -> "mate en contra"
-        else -> (if (cp > 0) "+" else "") + String.format("%.1f", cp / 100.0)
+        else -> (if (cp > 0) "+" else "") +
+            String.format(java.util.Locale("es"), "%.1f", cp / 100.0)
     }
 }

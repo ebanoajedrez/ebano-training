@@ -27,6 +27,7 @@ class AnalisisActivity : Activity() {
     private var partida = Partida()
     private var resultado: Analisis.Resultado? = null
     private var informe = ""
+    private var pgnAnotado = ""
     private var jugador = Side.WHITE
     private var bandoPreguntado = false
 
@@ -173,6 +174,21 @@ class AnalisisActivity : Activity() {
                         runOnUiThread { progreso.text = "Analizando $hechas de $total…" }
                     }
                     val texto = Informe.markdown(r, cabeceras, jugador)
+                    // el mismo PGN, pero con las marcas (!!, !, ?, ??) y el comentario de cada
+                    // jugada: así se puede exportar a Lichess o a ChessBase y se ve lo mismo
+                    val marcas = HashMap<Partida.Nodo, String>()
+                    val comentarios = HashMap<Partida.Nodo, String>()
+                    nueva.irAlFinal()
+                    val nodosDelAnalisis = nueva.camino()
+                    r.jugadas.forEachIndexed { i, j ->
+                        val nodo = nodosDelAnalisis.getOrNull(i) ?: return@forEachIndexed
+                        if (j.esUsuario && j.marca.isNotEmpty()) marcas[nodo] = j.marca
+                        if (j.esUsuario && j.clasificacion.isNotEmpty()) {
+                            comentarios[nodo] = "${j.clasificacion} (${j.detalle.ifBlank { j.fase }})"
+                        }
+                    }
+                    pgnAnotado = Pgn.construir(nueva, cabeceras, marcas, comentarios)
+                    nueva.irARaiz()
                     runOnUiThread {
                         partida = nueva
                         resultado = r
@@ -284,7 +300,7 @@ class AnalisisActivity : Activity() {
         insigniaVariante = casilla to juicio.marca
         val perdida = (antes - despues).coerceAtLeast(0) / 100.0
         comentario.text = "En tu variante: ${juicio.marca} ${juicio.clasificacion} · " +
-            String.format("se pierden %.1f peones.", perdida)
+            String.format(java.util.Locale("es"), "se pierden %.1f peones.", perdida)
     }
 
     /** e2e4 → jugada legal de verdad. */
@@ -413,7 +429,8 @@ class AnalisisActivity : Activity() {
     private fun peones(cp: Int): String = when {
         cp >= 9000 -> "#"
         cp <= -9000 -> "#"
-        else -> (if (cp > 0) "+" else "") + String.format("%.1f", cp / 100.0)
+        else -> (if (cp > 0) "+" else "") +
+            String.format(java.util.Locale("es"), "%.1f", cp / 100.0)
     }
 
     private fun evalTexto(cp: Int, mate: Int? = null): String = when {
@@ -507,6 +524,7 @@ class AnalisisActivity : Activity() {
         startActivity(
             Intent(this, InformeActivity::class.java)
                 .putExtra("informe", informe)
+                .putExtra("pgn", pgnAnotado)
                 .putExtra("nombre", nombre)
         )
     }

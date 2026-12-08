@@ -221,10 +221,13 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
 
     // ------------------------------------------------------------------ PGN
     /** Movetext con variantes entre paréntesis y números de jugada donde toca. */
-    fun movetext(marcas: Map<Nodo, String> = emptyMap()): String {
+    fun movetext(
+        marcas: Map<Nodo, String> = emptyMap(),
+        comentarios: Map<Nodo, String> = emptyMap()
+    ): String {
         val primera = raiz.hijos.firstOrNull() ?: return ""
         val sb = StringBuilder()
-        escribir(primera, sb, true, false, marcas)
+        escribir(primera, sb, true, false, marcas, comentarios)
         return sb.toString().trim().replace(" )", ")")
     }
 
@@ -237,7 +240,8 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
         sb: StringBuilder,
         inicioDeLinea: Boolean,
         esVariante: Boolean,
-        marcas: Map<Nodo, String> = emptyMap()
+        marcas: Map<Nodo, String> = emptyMap(),
+        comentarios: Map<Nodo, String> = emptyMap()
     ) {
         var n: Nodo? = nodo
         var primero = inicioDeLinea
@@ -248,6 +252,8 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
             sb.append(n.san)
             // el NAG de la jugada, si el análisis se lo puso
             marcas[n]?.let { if (it.isNotEmpty()) sb.append(' ').append(it) }
+            // el comentario del análisis, entre llaves, como lo lee cualquier programa
+            comentarios[n]?.let { if (it.isNotBlank()) sb.append(" {").append(it.replace("}", ")")).append('}') }
             sb.append(' ')
             primero = false
 
@@ -256,7 +262,7 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
                 val desde = padre.hijos.indexOf(n) + 1
                 for (i in desde until padre.hijos.size) {
                     sb.append('(')
-                    escribir(padre.hijos[i], sb, true, true, marcas)
+                    escribir(padre.hijos[i], sb, true, true, marcas, comentarios)
                     sb.append(") ")
                     primero = true              // tras una variante, la negra repite el número
                 }

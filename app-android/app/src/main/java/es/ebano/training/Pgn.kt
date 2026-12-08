@@ -34,7 +34,8 @@ object Pgn {
     fun construir(
         partida: Partida,
         extra: Map<String, String> = emptyMap(),
-        marcas: Map<Partida.Nodo, String> = emptyMap()
+        marcas: Map<Partida.Nodo, String> = emptyMap(),
+        comentarios: Map<Partida.Nodo, String> = emptyMap()
     ): String {
         val h = LinkedHashMap<String, String>()
         h["Event"] = extra["Event"].orEmpty().ifBlank { "ÉbanoTraining" }
@@ -59,7 +60,7 @@ object Pgn {
         // las marcas del análisis se convierten en NAG (solo las del alumno, que vienen ya filtradas)
         val conNag = marcas.filterValues { it.isNotEmpty() }.mapValues { (_, m) -> NAG[m] ?: "" }
             .filterValues { it.isNotEmpty() }
-        val movetext = partida.movetext(conNag)
+        val movetext = partida.movetext(conNag, comentarios)
         val tokens = ArrayList<String>()
         if (movetext.isNotEmpty()) tokens.addAll(movetext.split(' ').filter { it.isNotEmpty() })
         tokens.add(h["Result"]!!)

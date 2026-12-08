@@ -464,10 +464,16 @@ class JugarActivity : Activity() {
     private fun cabeceras(): LinkedHashMap<String, String> {
         val yo = Perfil.nombreOAlumno(this)
         val rival = "${nombreOponente()} $elo"
+        // el EBANELO del alumno, que es su fuerza real en la app
+        val miElo = Progreso.ebanelo(this).toString()
         return linkedMapOf(
             "White" to (if (ladoHumano == Side.WHITE) yo else rival),
             "Black" to (if (ladoHumano == Side.WHITE) rival else yo),
-            "Event" to "Entrenamiento"
+            // quién es quién y con cuánto, para que el informe y la lista no se líen
+            "WhiteElo" to (if (ladoHumano == Side.WHITE) miElo else "$elo"),
+            "BlackElo" to (if (ladoHumano == Side.WHITE) "$elo" else miElo),
+            "Event" to "Entrenamiento",
+            "Result" to partida.resultado()
         )
     }
 
