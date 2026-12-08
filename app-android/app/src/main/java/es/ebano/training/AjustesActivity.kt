@@ -91,7 +91,8 @@ class AjustesActivity : Activity() {
 
     /** Busca en la lista de la FIDE por apellidos y nombre y deja elegir el jugador. */
     private fun buscarPorNombre() {
-        val texto = findViewById<EditText>(R.id.buscarNombre).text.toString().trim()
+        // busca con lo que haya escrito en el campo del nombre
+        val texto = nombre.text.toString().trim()
         if (texto.length < 3) {
             Toast.makeText(this, "Escribe al menos los apellidos", Toast.LENGTH_SHORT).show()
             return

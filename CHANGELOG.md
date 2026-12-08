@@ -3,6 +3,17 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.6 — 8 de diciembre de 2026 · Buscar en el nombre, mates en negativo y ventaja en peones
+
+- **Ajustes**: el botón **Buscar** está al lado de «Nombre y apellidos» (y sigue el de FIDE). Se ha
+  quitado la tercera franja de «buscar por apellidos»: se escribe el apellido en el nombre y se pulsa
+  Buscar.
+- **La barra de evaluación**: el mate se escribe siempre en negativo — `#-3`, `#-2`, `#-1` — y `#`
+  cuando la posición es mate. Nunca en positivo.
+- **El comentario de cada jugada** en el análisis ya no habla de probabilidad: «Ventaja: +0,3 → +0,2».
+- **Ir atrás en una variante**: comprobado que ◀ deshace la jugada de prueba y deja volver a proponer
+  otra (en la versión anterior también se podía; si en tu móvil no va, es otra cosa y la busco).
+
 ## 0.62.5 — 8 de diciembre de 2026 · Peones en el informe, marcas que no se quedan y color centrado
 
 - **El selector de color sale sobre el centro del tablero**, no sobre la pantalla: ya no tapa los peones

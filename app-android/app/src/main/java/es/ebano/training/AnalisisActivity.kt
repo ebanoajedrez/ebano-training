@@ -386,7 +386,7 @@ class AnalisisActivity : Activity() {
             android.text.Spannable.SPAN_EXCLUSIVE_EXCLUSIVE
         )
         sb.append(" · ${j.clasificacion}\n\n")
-        sb.append("Probabilidad de ganar: ${j.ganAntes.toInt()} % → ${j.ganDespues.toInt()} % ")
+        sb.append("Ventaja: ${peones(j.cpAntes)} → ${peones(j.cpDespues)} ")
         sb.append(if (j.color == jugador) "(tu jugada)." else "(jugada del rival).")
         if (j.detalle.isNotEmpty()) sb.append("\n\n" + j.detalle)
         if (j.clasificacion != "buena") {
@@ -403,10 +403,17 @@ class AnalisisActivity : Activity() {
     }
 
     /** El número exacto que va con la barra: +5.3, −4.5 o el mate. */
+    /** Centipeones en peones, con coma: +3,2 / −1,5. */
+    private fun peones(cp: Int): String = when {
+        cp >= 9000 -> "#"
+        cp <= -9000 -> "#"
+        else -> (if (cp > 0) "+" else "") + String.format("%.1f", cp / 100.0)
+    }
+
     private fun evalTexto(cp: Int, mate: Int? = null): String = when {
-        mate != null -> if (mate > 0) "#-$mate" else "#+${-mate}"
-        cp >= 9000 -> "#-"
-        cp <= -9000 -> "#+"
+        // siempre en negativo: lo que le falta para el mate (#-2, #-1) y # cuando ya es mate
+        mate != null -> "#-${Math.abs(mate)}"
+        cp >= 9000 || cp <= -9000 -> "#"
         else -> {
             val p = cp / 100.0
             val signo = if (p > 0) "+" else if (p < 0) "-" else ""
