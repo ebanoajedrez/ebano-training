@@ -1,0 +1,370 @@
+[Event "Rook Endgames (Philidor and Lucena Positions): Philidor Position pt. 1"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Philidor Position pt. 1"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/JWLIRHSy"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "15:16:00"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Philidor Position. The defender's (white) king is on the queening square, the attacker's pawn and king have not yet reached the 3rd rank, and the defender's rook occupies the 3rd rank, keeping the king off of it. Black would like to play e3, threatening mate (...Rh1), but white's rook prevents that. Note: if black offers a rook trade, white should take it (provided his king is still in the correct position) because the king-pawn endgame is drawing. } { [%csl Ge4,Gf4,Ge1,Ga3][%cal Ba3h3,Rf4e3,Rh2h1] } 1... Rh1+ { If black checks from the side, simply keep the king in front of the opponent's pawn. } 2. Ke2 { Good job! } (2. Kd2 { Also correct, just make sure to stay within one square of the pawn's queening square. Move the king to e2. } { [%csl Ge1][%cal Ge1e2] }) (2. Kf2 { Also correct, just make sure to stay within one square of the pawn's queening square. Move the king to e2. } { [%csl Ge1][%cal Ge1e2] }) 2... Rh2+ { Move back to e1. } { [%csl Ge2][%cal Ge2e1] } 3. Ke1 (3. Kd1 { Move back to e1. } { [%csl Ge2][%cal Ge2e1] }) (3. Kf1 { Move back to e1. }) 3... e3 { Black has figured out that the only way he can try to win the game is to advance the pawn. However, with accurate play from white, the game is already drawn since the black king will not be able to escape checks from white's rook. The best place to deliver the checks is safely at the back of the board. } { [%csl Ga8][%cal Ga3a8] } 4. Ra8 Rc2 5. Rf8+ Ke5 6. Re8+ Kf4 7. Kd1 Rh2 8. Rf8+ Ke5 9. Re8+ Kf4 10. Rf8+ Ke5 11. Re8+ Kd4 12. Rd8+ { There is nowhere for black to hide his king from checks. The game is a draw. } *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Philidor Position: Defending rook leaves the 3rd rank"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Philidor Position: Defending rook leaves the 3rd rank"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/qO4Rtddt"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "15:46:56"]
+[Orientation "white"]
+
+1... Rb2 2. Ra5?? { By not keeping your rook on the 3rd rank, you allow the king to slip in and threaten mate in 1. } 2... Ke3 { [%csl Gb2][%cal Gb2b1] } 3. Kd1 Kd3 4. Kc1 Rh2 5. Kb1 (5. Kd1 Rh1#) 5... Rh1+ 6. Ka2 e3 7. Ra3+ Kd2 8. Kb3 e2 9. Ra2+ Kd3 10. Rxe2 Kxe2 *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Philidor Position pt. 2"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Philidor Position pt. 2"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/Pc0u5IKu"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "15:27:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Now that we know the basic concepts for white, let's try them with a little more resistance from black. } 1... Rb2 { Remember: until black moves his pawn to the 3rd rank, you don't need to do anything except for making sure your rook stays on the 3rd rank, blocking the king from threatening mate, and your king is on or near the queening square. } 2. Rc3 (2. Ra4 { Black can threaten checkmate here, forcing your king from the queening square. } { [%csl Ge3][%cal Gf4e3] } 2... Ke3) (2. Rb3 { Probably one of the worst moves you could've made. } { [%csl Rb3][%cal Rb2b3] } 2... Rxb3) (2. Rd3 { Probably one of the worst moves you could've made. } { [%csl Rd3][%cal Re4d3] }) (2. Re3 { Probably one of the worst moves you could've made. } { [%csl Re3][%cal Rf4e3] }) (2. Rf3+ { Probably one of the worst moves you could've made. } { [%csl Rf3][%cal Re4f3,Rf4f3] }) (2. Rg3 { Probably one of the worst moves you could've made. } { [%csl Rg3][%cal Rf4g3] }) (2. Rh3 { Acceptable, but play Rc3 instead. } { [%csl Gc3][%cal Ga3c3] }) (2. Ra2 { Probably one of the worst moves you could've made. } { [%csl Ra2][%cal Rb2a2] }) 2... Ra2 { The same concept applies. Don't try to reinvent the wheel or do anything too crazy here. } 3. Rb3 e3 { Your opponent advanced his pawn! Now it's your rook's time to shine. } 4. Rb8 (4. Rb4+?? { This move is immediately losing after Kf3. Black forces both a checkmate the next move and the eventual promotion of the pawn. Look at the next chapter to see this played out. } { [%csl Ra1,Gf3][%cal Ra2a1,Gf4f3] } 4... Kf3) 4... Kf3 5. Rf8+ Ke4 6. Re8+ Kf4 7. Rf8+ { Black has nowhere to hide his king, nor can he advance towards our rook. Let's see what happens if he tries. } 7... Ke5 8. Re8+ { Black's king is forced to either d4 or f4 or else we can simply take his pawn on the next move. } { [%csl Gd4,Gf4,Be3][%cal Ge5d4,Ge5f4,Be8e3] } 8... Kf4 9. Rf8+ Kg5 { We can check the king again here, but that will invite him to inch further up the board to our rook. What move will force him back? } 10. Re8 { By threatening to simply take the pawn on the next turn, we force black to react. } { [%csl Ge3][%cal Ge8e3] } (10. Rg8+ { Solid move, but we need to watch out for the king creeping towards our rook. } { [%csl Gf6,Gh6][%cal Gg5f6,Gg5h6] }) 10... Kf4 11. Rf8+ Kg5 { Pressure the pawn again. } 12. Re8 (12. Rg8+ { Solid move, but we need to watch out for the king creeping towards our rook. } { [%csl Gf6,Gh6][%cal Gg5f6,Gg5h6] }) 12... Ra3 { Black reinforces his pawn, but what did he allow by doing so? } 13. Ke2 Kf4 14. Rf8+ Ke4 15. Re8+ { The same principle applies even though your king is on the 2nd rank. The game is a draw. } *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Philidor Position (Passive defense after pawn advances)"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Philidor Position (Passive defense after pawn advances)"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/wX434CWj"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "15:58:13"]
+[Orientation "white"]
+
+1... e3 2. Ra4+ Kf3 { Black threatens checkmate in 1. } { [%csl Rh1][%cal Rh2h1] } 3. Kd1 e2+ 4. Ke1 (4. Kd2 Rh1 5. Rf4+ Kxf4 6. Kxe2 Rh3 7. Kd2 Ke4 8. Kc2 Kd4 9. Kb2 Rc3 10. Ka2 Kd3 11. Kb2 Kc4 12. Ka2 Rc2+ 13. Ka1 Kb3 14. Kb1 Rc3 15. Ka1 Rc1#) 4... Rh1+ 5. Kd2 e1=Q+ 6. Kd3 Qd1+ 7. Kc4 Qxa4+ 8. Kd5 Rh6 9. Kc5 Rc6+ 10. Kd5 Qe4# *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Reaching the Philidor Position: White to play"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Reaching the Philidor Position: White to play"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/dNODOMta"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "4k3/R7/8/3KP3/5r2/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "16:23:25"]
+[Orientation "black"]
+
+1. Ke6 { [%csl Ga8][%cal Ga7a8] } 1... Kf8 2. Ra8+ Kg7 3. Kd6 Rd4+ 4. Ke7 Rb4 5. e6 Rd4 (5... Rd4 6. Ke8 Rh4 7. Ra3 Rd4 8. e7 Re4 9. Rg3+ Kf6 10. Kf8 Rxe7 11. Rf3+ Ke5 12. Kxe7 Ke4 13. Rf1 Ke5 14. Rd1 Kf5 15. Kd6 Ke4 16. Ke6 Kf4 17. Rd4+ Ke3 18. Ke5 Kf3 19. Re4 Kg3 20. Rf4 Kh3 21. Ke4 Kg2 22. Rf3 Kh2 23. Ke3 Kg2 24. Ke2 Kg1 25. Rg3+ Kh1 26. Kf2 Kh2 27. Rd3 Kh1 28. Rh3#) 6. Ke8 Rh4 7. Ra3 Rd4 8. e7 Re4 9. Rg3+ Kf6 10. Kf8 Rxe7 11. Rf3+ Ke5 12. Kxe7 Ke4 13. Rf1 Ke5 14. Rd1 Kf5 15. Kd6 Ke4 16. Ke6 Kf4 17. Rd4+ Ke3 18. Ke5 Kf3 19. Re4 Kg3 20. Rf4 Kh3 21. Ke4 Kg2 22. Rf3 Kh2 23. Ke3 Kg2 24. Ke2 Kg1 25. Rg3+ Kh1 26. Kf2 Kh2 27. Rd3 Kh1 28. Rh3# *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Reaching the Philidor Position: Black to play"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Reaching the Philidor Position: Black to play"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/pazcqpeo"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "4k3/R7/8/3KP3/5r2/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "16:21:21"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ If it is black to play, we can still force the Philidor position and the draw. Get ready to move your rook to the 6th rank. } 1... Rb4 (1... Rg4 { We need to keep the king between our rook and its pawn so that white cannot shield a check by advancing the pawn in the future. } { [%csl Gd6,Bg6,Be6][%cal Gd5d6,Bg4g6,Be5e6] }) (1... Rh4 { We need to keep the king between our rook and its pawn so that white cannot shield a check by advancing the pawn in the future. } { [%csl Gd6,Bh6,Be6][%cal Gd5d6,Bh4h6,Be5e6] }) 2. Ke6 Rb6+ { White's king is now forced to move back up to the 5th rank } { [%cal Gf8f7,Gf7d7,Gd7d8] } 3. Kf5 Rc6 { We keep our rook on the rank until the pawn promotes and we have successfully reached our desired Philidor position! } (3... Rh6 { This is also correct, but move to c6. } { [%csl Gb6][%cal Gb6c6] }) *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Philidor Position Practice"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Philidor Position Practice"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/3BrIQYGc"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "8/8/8/8/4pk2/R7/7r/4K3 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "17:00:39"]
+[Orientation "white"]
+
+1... e3 *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Bonus Philidor Position: Queen vs Rook- B2P"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Bonus Philidor Position: Queen vs Rook- B2P"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/eqNNbhBv"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1k6/1r6/2K5/Q7/8/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "16:58:19"]
+[Orientation "white"]
+
+{ If black is to move in this position, he quickly loses to either a fork or checkmate. } 1... Rb1 2. Qd8+ Ka7 3. Qd4+ Ka8 4. Qh8+ Ka7 5. Qh7+ { [%cal Gh7a7,Gh7b1] } 5... Kb8 6. Qxb1+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Bonus Philidor Position: Queen vs Rook- W2P"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Bonus Philidor Position: Queen vs Rook- W2P"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/deZohcpw"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1k6/1r6/2K5/Q7/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "17:02:04"]
+[Orientation "white"]
+
+{ This position is still favorable to white if he is to play. He can transfer the move to black through triangulation. } 1. Qe5+ Ka8 2. Qa1+ Kb8 3. Qa5 { And now we are in the desired position with black to play. } 3... Rb1 4. Qd8+ Ka7 5. Qd4+ Kb8 6. Qh8+ Ka7 7. Qh7+ Kb8 8. Qxb1+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Philidor (Q v R) Practice"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Philidor (Q v R) Practice"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/xDQz9Jsc"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1k6/1r6/2K5/Q7/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "17:05:24"]
+[Orientation "white"]
+
+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Position Introduction"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Position Introduction"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/rqTDCphR"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "17:07:53"]
+[Orientation "white"]
+
+{ [%csl Gb7,Gb8,Ra2,Rd8,Bc1][%cal Bc1c8] } 1. Rd1+ Ke7 2. Kc7 { The obvious approach of white moving the king to promote the pawn will not work here because black can check the king back behind the pawn. } 2... Rc2+ 3. Kb6 Rb2+ 4. Ka7 Ra2+ 5. Kb8 Rb2 { Go to the next chapter to see how to play the position correctly as the attacker. } *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Position: Building a Bridge"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Position: Building a Bridge"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/uirXfAdu"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "17:19:13"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ In order to win, we will need to "build a bridge" with our rook. To start, check the king. } 1. Rd1+ (1. Rc8+ { You technically did check the king, but the right move is Rd1. } { [%csl Gc1][%cal Gc1d1] }) 1... Ke7 { This next move is the most important. Move your rook to d4 to start building the bridge. } { [%csl Gd4][%cal Gd1d4] } 2. Rd4 { d4 seems random but this move will hopefully make sense soon. } 2... Ra1 { Black doesn't have anything to do here except play a waiting move. Move the king out to get ready to promote the pawn. } 3. Kc7 (3. Kc8 { Rc8+ forces you right back behind the pawn. } { [%csl Gc1][%cal Ga1c1] }) 3... Rc1+ { Now keep moving towards the center of the board. } 4. Kb6 Rb1+ 5. Kc6 { Correct! We continue to defend the pawn. } { [%csl Gb7][%cal Gc6b7] } (5. Rb4 { Immediately losing. } { [%csl Rb4][%cal Rb1b4] }) (5. Kc7 { Rc1+ puts us right back where we were. }) (5. Kc5 { The game is a draw. } { [%csl Rb7][%cal Rb1b7] }) (5. Ka6 { We need to continue moving towards the center of the board. }) (5. Ka7 { We need to continue moving towards the center of the board. }) (5. Ka5 { The game is a draw. } { [%csl Rb7][%cal Rb1b7] }) 5... Rc1+ { Keep inching towards the rook while keeping the pawn safe. } 6. Kb5 (6. Kb6 { This puts us back where we just were. }) (6. Kd5 { This move is still winning but unneccesarily complex. }) 6... Rb1+ { Now we can build our bridge! Block the check with the rook. } 7. Rb4 { Black is unable to check our king or attack our pawn thanks to the "bridge" we built with our rook. } { [%csl Rb5,Rb7][%cal Rb1b7,Rb1b5] } 7... Rxb4+ { Don't overthink it and take the rook. } 8. Kxb4 (8. Ka5 { The rook can take our pawn and the game is lost. } { [%csl Rb7][%cal Rb4b7] }) (8. Kc5 { The rook can take our pawn and the game is lost. } { [%csl Rb7][%cal Rb4b7] }) (8. Ka6 { The king is able to reach the pawn and the game is lost. } { [%cal Re7d7,Rd7c7] } 8... Kd7 9. Ka7 Kc7 10. b8=Q+ Rxb8 11. Ka6) (8. Kc6 { The king is able to reach the pawn and the game is lost. } { [%cal Re7d8] } 8... Kd8 9. b8=Q+ Rxb8) 8... Kd7 { Promote the pawn. } 9. b8=Q { And the game is easily won! } *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Position: Black to play"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Position: Black to play"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/n0vEnPrT"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1K1k4/1P6/8/8/8/8/r7/2R5 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "17:46:41"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ If it is black to play, he can prevent white from going to the 4th rank, but white still wins. } 1... Ra4 { We are prevented from our normal plan of Rd1+ and then Rd4 but let's continue normally for now with Rd1+. } { [%csl Bd4][%cal Ba4d4,Rc1d1,Rd1d4] } 2. Rd1+ Ke7 { Keep playing normally by moving the king out of the pawn's way. } 3. Kc7 Rc4+ { Inch towards the rook while sheilding our pawn. } 4. Kb6 Rb4+ { Now we're going to play Ka6. } { [%csl Ga6][%cal Gb6a6] } 5. Ka6 { Black's rook is too close to continue checking. If he plays Ra4+, then Kb5 wins for white. } { [%csl Gb5,Ra4][%cal Ga6b5,Rb4a4] } 5... Rb2 { Here, we can build our bridge right on the 5th rank. } { [%csl Gd5][%cal Gd1d5] } (5... Ra4+ 6. Kb5) 6. Rd5 Ra2+ { Build the bridge. } 7. Ra5 Rxa5+ { Recapture the rook. } 8. Kxa5 Kd7 { Promote the pawn. } 9. b8=Q { And we're winning. } *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Position: Rook Pawn"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Position: Rook Pawn"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/vrSu5WLN"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "K7/P2k4/8/8/4R3/8/2r5/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "19:45:45"]
+[Orientation "white"]
+
+{ The Lucena method also works for rook pawns in two special cases. The first is shown here where 3 key conditions are met:
+1) White's rook is already on the 4th rank
+2) Black's rook is not on the file adjacent to the pawn
+3) It is white to move } { [%csl Bc2,Ge4][%cal Bb1b8,Ga4h4] } 1. Kb7 Rb2+ (1... Rc7+ 2. Ka6 Rc6+ 3. Kb5 Rc8 4. Ra4 Ke6 5. a8=Q Rxa8 6. Rxa8) 2. Ka6 Ra2+ 3. Kb6 Rb2+ 4. Ka5 Ra2+ 5. Ra4 Rxa4+ 6. Kxa4 Kc7 7. a8=Q *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Rook Pawn Lucena Position: Black king is cut off"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Rook Pawn Lucena Position: Black king is cut off"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/ILsYQ6WK"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "K7/P4k2/8/8/8/8/1r6/4R3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "19:41:23"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The other situation where white can win with a rook pawn is if black's king is cut off from the pawn by 4 files. Because the king is cut off by more than one file, this is not a true Lucena position and a different approach is required. White will want to reroute his rook to b8 (a thematic position to promote a pawn) through Re1-Rc1-Rc8-Rb8. If the king is cut off by less than four files, this maneuver is not possible. Start by playing Rc1. } { [%csl Bb7,Bc7,Bd7,Be7,Gb8][%cal Be1e8,Ge1c1,Gc1c8,Gc8b8] } 1. Rc1 Ke7 { [%cal Gc1c8,Gc8b8] } 2. Rc8 Kd6 3. Rb8 { We've successfully brought our rook to b8. Now we just need to get the king out of the pawn's way. } 3... Ra2 4. Kb7 Rb2+ 5. Kc8 (5. Ka8 { This accomplishes nothing for us. }) (5. Ka6 { This doesn't bring us closer to promoting the pawn. } { [%csl Ga2][%cal Gb2a2] }) 5... Rc2+ 6. Kd8 (6. Kb7 { This move doesn't make any progress for us. }) 6... Rh2 { Black is threatening checkmate with the next move so we aren't able to promote just yet. } { [%csl Gh8][%cal Gh2h8] } 7. Rb6+ (7. a8=Q { Rh8 is checkmate for black! } { [%csl Gh8][%cal Gh2h8] }) 7... Kc5 { Black still has one more tool against us. How can we make sure that we can safely promote with a check on the king? } 8. Rc6+ { If the king decides to not capture your rook, simply move it to the pawn's file and safely promote. } { [%csl Gd5,Ga6][%cal Gc5d5,Gc6a6] } (8. a8=Q { If we promote now, Rh8+ leads to a draw! } { [%csl Gh8][%cal Gh2h8] }) 8... Kxc6 9. a8=Q+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Practice 1"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Practice 1"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/VllVzWdC"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "20:12:54"]
+[Orientation "white"]
+
+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Practice 2"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Practice 2"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/aYtWoDIv"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "1K1k4/1P6/8/8/r7/8/8/2R5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "20:13:41"]
+[Orientation "white"]
+
+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Practice 3"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Practice 3"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/yyfLfX0C"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "K7/P2k4/8/8/4R3/8/2r5/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "20:14:31"]
+[Orientation "white"]
+
+ *
+
+
+[Event "Rook Endgames (Philidor and Lucena Positions): Lucena Practice 4"]
+[Date "2021.02.08"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Rook Endgames (Philidor and Lucena Positions)"]
+[ChapterName "Lucena Practice 4"]
+[ChapterURL "https://lichess.org/study/aCCkW2Pp/Qjsp5SFu"]
+[Annotator "https://lichess.org/@/masonjg22"]
+[FEN "K7/P4k2/8/8/8/8/1r6/4R3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2021.02.08"]
+[UTCTime "20:14:49"]
+[Orientation "white"]
+
+ *
+
+

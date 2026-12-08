@@ -1,0 +1,448 @@
+[Event "15 Finales de PEONES | Finales: 📕 // Introducción - 15 Finales de Peones // 📕"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "📕 // Introducción - 15 Finales de Peones // 📕"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/BXWuMoem"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:35:00"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ En este estudio verás 15 Finales de Peones básicos qué todo jugador del Ajedrez debe conocer, esto te favorecera en el estudio de finales para aplicarlos en la práctica.
+
+También habrá 5 prácticas para ponerlos a prueba. Sin nada más de relleno, comenzemos. } *
+
+
+[Event "15 Finales de PEONES | Finales: 🏹 / Final #1: Cuadrado del Peón I"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🏹 / Final #1: Cuadrado del Peón I"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/xtvcKFuv"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/8/1k3P2/8/1K6/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "19:33:16"]
+[Orientation "white"]
+
+{ Este Final es uno de los más básicos, el cuadrado del peón da la representación de cuándo trazamos una línea diagonal desde el peón hasta el final del tablero (del lado que este más cerca el Rey oponente).
+
+Por ejemplo en esta posición el peón blanco se coloca en la casilla f5, en dónde si trazamos esta diagonal llegaría hasta c8, con esta diagonal podemos formar el "Cuadrado del Peón".
+
+Si el Rey oponente llega a entrar a este cuadrado no podremos coronar este peón, si no, lograremos coronar.
+
+Si fuera turno de blancas, el peón coronaría, pero si fuera turno de negras el peón caería. Veremos el ejemplo si le tocará a las blancas. } { [%csl Rc8,Rf8,Rf5,Rc5][%cal Rf5c8,Rc8f8,Rf8f5,Rf5c5,Rc5c8] } 1. f6 { En este ejemplo el peón avanza y el cuadrado se hace más chiquito, y como vemos el Rey no logra entrar en este cuadrado. } { [%csl Rd8,Rf8,Rd6][%cal Rf6d8,Rd8f8,Rf8f6,Rf6d6,Rd6d8] } 1... Kc6 2. f7 { [%csl Re8,Rf8,Re7][%cal Rf7e8,Re8f8,Rf8f7,Rf7e7,Re7e8] } 2... Kd7 3. f8=Q! { & logramos coronar el peón. } *
+
+
+[Event "15 Finales de PEONES | Finales: 🏹 / Final #2: Cuadrado del Peón II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🏹 / Final #2: Cuadrado del Peón II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/cgL8KXsR"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/8/1k3P2/8/1K6/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "19:40:58"]
+[Orientation "white"]
+
+{ Ahora veremos este mismo ejemplo, pero esta vez si le tocara a las negras. } 1... Kc5 { Como vemos el Rey oponente lográ entrar al Cuadrado. } { [%csl Bc8,Bf8,Bc5][%cal Bf5c8,Bc8f8,Bf8f5,Bf5c5,Bc5c8] } 2. f6 { [%csl Bd8,Bd6,Bf8][%cal Bf6d8,Bd8f8,Bf8f6,Bf6d6,Bd6d8] } (2. Kc3 { En este caso si intenta acercar el Rey sería lo mismo. } 2... Kd5 3. Kd3 Ke5 4. Ke3 Kxf5 { Capturamos el peón e igual sería Tablas. }) 2... Kd6 3. f7 { [%csl Be7,Be8,Bf8][%cal Bf7e8,Be8f8,Bf8f7,Bf7e7,Be7e8] } 3... Ke7 4. f8=Q+ Kxf8 { Este final llegá a Tablas. } *
+
+
+[Event "15 Finales de PEONES | Finales: ☘ / Final #3: Trío de Peones"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "☘ / Final #3: Trío de Peones"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/n0BPImaF"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/5ppp/8/5PPP/8/1k6/8/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "19:44:53"]
+[Orientation "white"]
+
+{ Este final dónde se enfrentan 3 vs. 3 peones es muy famoso, y muy sencillo de aprender. } 1. g6! { Lo primero que tenemos qué hacer es avanzar el peón del medio, provocando una ruptura. } (1. Kc1 { Si intentamos acercar el Rey lo que pasará es que perderemos nuestros peones. } 1... Kc3 2. Kd1 Kd3 3. Ke1 Ke4 4. Ke2 Kxf5 5. Kf3 Kxg5 6. Kg3 Kxh5) 1... fxg6 { Si capturan lo que haremos es sacrificar nuestro peón, en este caso el de h. } (1... fxg6 { Si capturan lo que haremos es sacrificar nuestro peón, en este caso el de h. } 2. h6! gxh6 (2... gxf5 3. hxg7 { [%csl Gg8][%cal Gg7g8] }) 3. f6 { Ahora nuestro peón coronará si o si. } { [%csl Gf8][%cal Gf6f7,Gf7f8] }) (1... hxg6 { Ahora hacemos lo mismo pero del otro lado. } 2. f6! gxf6 (2... gxh5 3. fxg7 { [%csl Gg8][%cal Gg7g8] }) 3. h6 { [%csl Gh7,Gh8][%cal Gh6h7,Gh7h8] }) (1... h6 2. gxf7 { [%csl Gf8][%cal Gf7f8] }) (1... f6 2. gxh7 { [%csl Gh8][%cal Gh7h8] }) 2. h6! gxh6 (2... gxf5 3. hxg7 { [%csl Gg8][%cal Gg7g8] }) 3. f6 { Ahora nuestro peón coronará si o si. } { [%csl Gf8][%cal Gf6f7,Gf7f8] } *
+
+
+[Event "15 Finales de PEONES | Finales: 👁 / Final #4: Distracción I"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "👁 / Final #4: Distracción I"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/8Q783KtU"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/5kpp/5p2/5P2/5KPP/P7/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "19:51:02"]
+[Orientation "white"]
+
+{ Una de las cosas que hay qué tener en cuenta en los finales son el poder qué tienen peones pasados alejados del Rey oponente, ya qué los podemos usar como una distracción para ganar un final.
+
+Por ejemplo, en esta posición tenemos un peón muy alejado & pasado que lo podemos usar como distracción para qué el Rey oponente se aleje de la protección de sus 3 peones. } { [%csl Ga8][%cal Ga2a8] } 1. a4 { [%csl Ga8][%cal Ga4a8] } 1... Ke6 2. a5 { [%csl Ga8][%cal Ga5a8] } 2... Kd6 3. Ke3 { Lo que intentamos hacer es entrar por detrás de los peones para capturarlos y ganar este final. } { [%csl Re3,Rd4,Re5,Rf6][%cal Rf3e3,Re3d4,Rd4e5,Re5f6] } 3... Kc6 (3... Kc6 4. Kd4 Kb5 5. Ke5 Kxa5 6. Kf6 Kb5 7. Kxg6 Kc5 8. Kxh6 Kd5 9. Kg6 Ke6 10. h4 { Ahora tenemos un peón que va a coronar. } { [%csl Gh8][%cal Gh4h8] }) (3... Ke6 { Si el Rey oponente no nos deja entrar por los peones, simplemente coronamos el de a. } 4. a6 Kd7 5. a7 Kc8 6. a8=Q+ { Ya ganamos el final. }) 4. Kd4 Kb5 5. Ke5 Kxa5 6. Kf6 Kb5 7. Kxg6 Kc5 8. Kxh6 Kd5 9. Kg6 Ke6 10. h4 { Ahora tenemos un peón que va a coronar. } { [%csl Gh8][%cal Gh4h8] } *
+
+
+[Event "15 Finales de PEONES | Finales: 👁 / Final #5: Distracción II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "👁 / Final #5: Distracción II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/N0DZVUHn"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/8/p4k2/P4P2/5K2/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "19:57:00"]
+[Orientation "white"]
+
+{ Ahora que ya conocemos la Distracción, es hora de aplicarlo en otro ejemplo, en esta posición tenemos un peón de más, lo cuál hay qué saber aprovecharlo, nuestras 2 ideas en mente serían, o capturar el peón de a5 y luego coronar el de a4, o simplemente coronar el de f, según elija el Rey oponente. } { [%csl Ra5,Rb5,Rc5,Rd5,Re4][%cal Rf3e4,Re4d5,Rd5c5,Rc5b5,Rb5a5,Ba4a8,Bf4f8] } 1. Ke3 (1. Ke3 Ke6 2. Ke4 Kd6 3. Kd4 Kc6 4. f5 (4. Kc4 Kb6 5. f5 Ka6 6. f6 Kb6 7. f7 Kc6 8. f8=Q! { Ya ganamos el final! }) 4... Kd6 5. Kc4 Kc6 6. f6 Kd7 7. Kb5 Ke8 8. Kxa5 Kf7 9. Kb6 Kxf6 10. a5 Ke7 11. a6 Kd8 12. a7 Kc8 13. a8=Q+! { Ya ganamos el final! }) 1... Ke6 2. Ke4 Kd6 3. Kd4 Kc6 4. f5 (4. Kc4 Kb6 5. f5 Ka6 6. f6 Kb6 7. f7 Kc6 8. f8=Q! { Ya ganamos el final! }) 4... Kd6 5. Kc4 Kc6 6. f6 Kd7 7. Kb5 Ke8 8. Kxa5 Kf7 9. Kb6 Kxf6 10. a5 Ke7 11. a6 Kd8 12. a7 Kc8 13. a8=Q+! { Ya ganamos el final! } *
+
+
+[Event "15 Finales de PEONES | Finales: 🔒 / Final #6: Oposición I"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🔒 / Final #6: Oposición I"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/i3FpkcH6"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/3k4/8/4K3/3P4/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:02:22"]
+[Orientation "white"]
+
+1. Kd4 { La Oposición hace referencia cuándo estamos directamente enfrentados al Rey contrario, lo cuál nos garantiza en esta posición que ganaremos el final. } { [%csl Rc5,Rd5,Re5,Bd6][%cal Rd4c5,Rd4d5,Rd4e5] } 1... Kc6 (1... Ke6 2. Kc5! { [%csl Ge6][%cal Gc5e6] }) 2. Ke5! { Cuándo el Rey se vaya a un lado de nuestro rey, haremos un salto de Caballo en el lado contrario. } { [%csl Gc6][%cal Ge5c6] } 2... Kd7 3. Kd5! { Ganamos la Oposición. } 3... Ke7 (3... Kc7 4. Ke6 { [%csl Gc7][%cal Ge6c7] }) 4. Kc6 { [%csl Ge7][%cal Gc6e7] } 4... Kd8 5. Kd6 { [%csl Gc7,Gd7,Ge7] } 5... Ke8 { Si nuestro peón esta en 3ra ya directamente lo podemos avanzar. } 6. d4 Kd8 7. d5 Kc8 (7... Ke8 8. Kc7 { [%csl Ge8][%cal Gc7e8] }) 8. Ke7 { [%csl Gc8][%cal Ge7c8] } 8... Kc7 9. d6+ Kc6 10. d7 Kc5 11. d8=Q { Ganamos el final! } *
+
+
+[Event "15 Finales de PEONES | Finales: 🔒 / Final #7: Oposición II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🔒 / Final #7: Oposición II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/sggA1Ztb"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/3k4/8/3K4/3P4/8/8 b - - 0 11"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:06:45"]
+[Orientation "white"]
+
+11... Ke6 12. Kc5 { [%csl Ge6][%cal Gc5e6] } 12... Ke5 { Si el Rey se va hacia abajo pareciendo que gano la oposición (en realidad no), simplemente daremos un jaque. } { [%csl Rd4,Rd5,Rd6] } 13. d4+ { [%csl Ge5][%cal Gd4e5] } 13... Ke6 14. Kc6 { Ahora nosotros ganamos la oposición. } { [%csl Rd5,Rd6,Rd7] } 14... Ke7 15. d5 { Avanzamos nuestro peón. } 15... Kd8 (15... Ke8 16. Kc7 Ke7 17. d6+ Ke8 18. d7+ Ke7 19. d8=Q+) 16. Kd6 { [%csl Gc7,Gd7,Ge7] } 16... Kc8 (16... Ke8 17. Kc7 { [%csl Ge8][%cal Gc7e8] }) 17. Ke7 { [%csl Gc8][%cal Ge7c8] } 17... Kc7 18. d6+ Kc6 19. d7 Kc5 20. d8=Q { Ganamos el final! } *
+
+
+[Event "15 Finales de PEONES | Finales: 🔒 / Final #8: Oposición III"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🔒 / Final #8: Oposición III"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/PgqomEIe"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/4k3/8/3K4/3P4/8/8 b - - 0 11"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:10:19"]
+[Orientation "black"]
+
+11... Kd6! { Cuándo somos el bando defensor y ganamos la oposición, este final se convierte en Tablas. } { [%csl Be5,Bd5,Bc5] } 12. Kc4 (12. Kc3 Kc5 { [%csl Bd4,Bc4,Bb4] }) (12. Ke3 Ke5 { [%csl Bf4,Be4,Bd4] }) 12... Kc6 { [%csl Bd5,Bc5,Bb5] } 13. d4 (13. Kd4 Kd6 14. Ke4 Ke6 { Siempre intentaremos ganarle la oposición si no avanza el peón. } { [%csl Bf5,Be5,Bd5] }) 13... Kd6 { Siempre intentaremos con nuestro Rey estar en la misma columna qué el peón, si el Rey no se acerca. } { [%cal Rd6d1,Rd6d8] } 14. d5 Kd7 { [%cal Rd7d8,Rd7d1] } 15. Kc5 (15. Kd4 Kd6 { [%cal Rd6d8,Rd6d1] }) 15... Kc7 { [%csl Bd6,Bc6,Bb6] } 16. d6+ Kd7 17. Kd5 Kd8 18. Ke6 (18. Kc6 Kc8 { [%csl Bd7,Bc7,Bb7] }) 18... Ke8 { [%csl Bf7,Be7,Bd7] } 19. d7+ Kd8 20. Kd6 { Queda Tablas por Rey Ahogado. } { [%cal Bd6e7,Bd7e8,Bd7c8,Bd6c7] } *
+
+
+[Event "15 Finales de PEONES | Finales: ⏫ / Final #9: Oposición en Columnas de Torre"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "⏫ / Final #9: Oposición en Columnas de Torre"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/I1IS2OXZ"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/k7/8/1K6/P7/8/8/8 w - - 2 20"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:15:17"]
+[Orientation "white"]
+
+{ Cuándo tengamos una posición en dónde nuestro peón este en las columnas de Torre (a & h), no importa de quién sea el turno, será tablas igualmente. } { [%cal Ya1a8,Yh1h8] } 20. Ka5 { [%csl Ba6,Bb6] } 20... Kb7 21. Kb5 Ka7 22. a5 Kb7 23. a6+ Ka8 24. Kb6 Kb8 25. a7+ Ka8 26. Ka6 { Tablas por Rey Ahogado. } { [%cal Ba7b8,Ba6b7] } *
+
+
+[Event "15 Finales de PEONES | Finales: 🍽 / Final #10: Peón Incomestible"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🍽 / Final #10: Peón Incomestible"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/0P8bMruM"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/1K6/ppp5/8/6P1/5PkP/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:27:01"]
+[Orientation "white"]
+
+{ En esta posición, parece que el final va a quedar Tablas, ya que las blancas y las negras pueden comer los 3 peones restantes, pero hay veces en dónde un peón no se puede comer porque le crearía un peón pasado al rival. Esto es un ejemplo de ello en dónde el Rey negro no debe capturar los peones de f2 o h2 porque el peón de g se convertiría en uno pasado. Ganaremos el final con blancas, ya qué prácticamente el Rey oponente no puede capturar ningún peón. } 1. Kxb5 (1. Kxb5 a4 (1... Kxf2 2. g4 a4 3. Kxa4 Kf3 4. g5 c4 5. Kb4 Ke4 6. g6 Kf5 7. g7 Kg6 8. g8=Q+ { Coronamos! }) (1... Kxh2 2. g4 Kh3 3. g5 Kh4 4. g6 Kh5 5. g7 Kh6 6. g8=Q { Coronamos! }) 2. Kxa4 Kf1 3. Kb5 Ke2 4. Kxc5 Kf3 5. h4 Ke4 6. h5 Kf5 7. g4+ Kg5 8. f4+ Kxf4 9. h6 Ke3 10. h7 Kd2 11. h8=Q { Coronamos! }) 1... a4 (1... Kxf2 2. g4 a4 3. Kxa4 Kf3 4. g5 c4 5. Kb4 Ke4 6. g6 Kf5 7. g7 Kg6 8. g8=Q+ { Coronamos! }) (1... Kxh2 2. g4 Kh3 3. g5 Kh4 4. g6 Kh5 5. g7 Kh6 6. g8=Q { Coronamos! }) 2. Kxa4 Kf1 3. Kb5 Ke2 4. Kxc5 Kf3 5. h4 Ke4 6. h5 Kf5 7. g4+ Kg5 8. f4+ Kxf4 9. h6 Ke3 10. h7 Kd2 11. h8=Q { Coronamos! } *
+
+
+[Event "15 Finales de PEONES | Finales: 🍽 / Final #11: Peón Incomestible II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "🍽 / Final #11: Peón Incomestible II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/usCBuUBr"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "1k6/8/1P5p/P6p/7K/8/8/8 b - - 8 6"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:33:52"]
+[Orientation "white"]
+
+{ En este final, en la cantidad de material sería Tablas perfectamente, pero la posición dice otra cosa. La debilidad de las negras en esta posición serían los peones doblados de la columna h, lo cuál hacen qué las negras pierdan este final. El Rey oponente no puede ir a capturar el peón de a5, ya qué generaría un peón pasado (el de b). } { [%csl Bb6,Ba5][%cal Rh8h1,Ba5b6] } 6... Kb7 (6... Kb7 7. Kxh5 Ka6 8. Kxh6 Kxa5 9. b7 Kb6 10. b8=Q+ { Coronamos! }) (6... Kc8 7. Kxh5 Kd7 8. Kxh6 Ke7 9. b7 Kd7 10. b8=Q { Coronamos! }) 7. Kxh5 Ka6 8. Kxh6 Kxa5 9. b7 Kb6 10. b8=Q+ { Coronamos! } *
+
+
+[Event "15 Finales de PEONES | Finales: ↗ / Final #12: Cuadrado del Peón Avanzado I"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "↗ / Final #12: Cuadrado del Peón Avanzado I"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/ZnTsgsdR"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/8/8/8/8/P1k1K3/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:38:30"]
+[Orientation "white"]
+
+{ Según la Teoría del Cuadrado del Peón, en esta posición el peón no corona, pero el peón se ubica en 2da fila, así que el cuadrado del peón se puede hacer pequeño muy rápido, lo que provoca qué el Rey oponente no lo capture. } 1. a4 { [%csl Re8,Re4,Ra8,Ra4][%cal Ra4e8,Re8e4,Re4a4,Ra4a8,Ra8e8] } (1. a3?? { [%csl Ra8,Rf8,Rf3,Ra3][%cal Ra3f8,Ra3a8,Ra8f8,Rf8f3,Rf3a3,Rf8f7] } 1... Kb3 2. a4 { [%csl Ra8,Re8,Re4,Ra4][%cal Ra4e8,Ra4a8,Ra8e8,Re8e4,Re4a4] } 2... Kxa4) (1. Ke3?? Kc3 2. a4 (2. Ke2 Kb4 3. Kd2 Ka3 4. Kc2 Kxa2) 2... Kb4 3. a5 Kxa5) 1... Kb3 2. a5 { [%csl Rd8,Ra8,Ra5,Rd5][%cal Ra5d8,Rd8d5,Rd5a5,Ra5a8,Ra8d8] } 2... Ka4 3. a6 { [%csl Ra8,Rc8,Rc6,Ra6][%cal Ra6c8,Rc8c6,Rc6a6,Ra6a8,Ra8c8] } 3... Ka5 4. a7 { [%csl Rb8,Ra8,Ra7,Rb7][%cal Ra7b8,Rb8b7,Rb7a7,Ra7a8,Ra8b8] } 4... Ka6 5. a8=Q+ { Coronamos! } *
+
+
+[Event "15 Finales de PEONES | Finales: ↗ / Final #13: Cuadrado del Peón Avanzado II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "↗ / Final #13: Cuadrado del Peón Avanzado II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/nF7puHZ1"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/8/8/4K3/7P/4k3/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:42:56"]
+[Orientation "white"]
+
+{ En esta posición, según la teoría del Cuadrado del Peón, el Rey oponente si lo podría capturar, pero en este caso tenemos nuestro Rey haciendo la oposición, por lo cuál no lo podrá capturar. } { [%csl Bc8,Bh8,Bc3,Bh3,Gd3,Ge3,Gf3][%cal Bh3c8,Bc8c3,Bc3h3,Bh3h8,Bh8c8] } 1... Kf2 2. Kf4 { [%csl Be3,Bf3,Bg3] } 2... Kg2 3. Kg4 { [%csl Bf3,Bg3,Bh3] } 3... Kh2 4. h4 { [%csl Rh8][%cal Rh4h8] } 4... Kg2 5. h5 Kf2 6. h6 Ke3 7. h7 Ke4 8. h8=Q { Coronamos! } *
+
+
+[Event "15 Finales de PEONES | Finales: ♟ / Final #14 (Bonus): Subpromoción I"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "♟ / Final #14 (Bonus): Subpromoción I"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/LV2AgjSj"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/5P1k/8/7K/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "20:47:06"]
+[Orientation "white"]
+
+{ Uno de los conceptos que debemos de aprender es la Subpromoción, es decir, promocionar algo que no sea una Dama. Por ejemplo en esta posición coronar Dama sería un error grave porque sería Rey Ahogado, por eso debemos buscar otra opción paa subcoronar. } 1. f8=Q?? { [%csl Rg6,Rh6,Rg7,Rg8,Rh8][%cal Rf8h8,Rf8h6] } (1. f8=N+?? { Si Coronamos Caballo serían Tablas por Insuficiencia de Material, así que está no es la respuesta. }) (1. f8=B?? { Si coronamos Alfil, también serían Tablas por Insuficiencia de Material. }) (1. f8=R! { Con la Torre no dejamos al Rey Ahogado, y si se puede hacer jaque mate con ella. La Torre es lo que debemos subcoronar. } { [%cal Gf8h8,Gh5g6,Gh5h6,Bh7g7] }) *
+
+
+[Event "15 Finales de PEONES | Finales: ♟ / Final #15 (Bonus): Subpromoción II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "♟ / Final #15 (Bonus): Subpromoción II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/h3RgElBz"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/1P1q4/k7/8/8/4BK2/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:15:14"]
+[Orientation "white"]
+
+{ Este es otro ejemplo de Subpromoción, en dónde las blancas tienen la ventaja ganadora, solo hay qué saber qué coronar. } 1. b8=Q?? { Coronar Dama sería un error grave ya qué queremos ganar, no hacer Tablas. } (1. b8=Q?? { Coronar Dama sería un error grave ya qué queremos ganar, no hacer Tablas. } 1... Qb7+ 2. Qxb7+ Kxb7) (1. b8=B?? { Ahora la ventaja la tienen las negras. } 1... Qb7+ 2. Kf4 Qxb8+) (1. b8=R?? { Este final queda Tablas, pero no es lo que queremos. }) (1. b8=N+! { Coronamos Caballo y atacamos Rey & Dama a la vez! } { [%csl Ga6,Gd7][%cal Gb8a6,Gb8d7] } 1... Kb7 2. Nxd7 { Ahora solo basta en dar el Mate de Alfil y Caballo. }) 1... Qb7+ 2. Qxb7+ Kxb7 *
+
+
+[Event "15 Finales de PEONES | Finales: ✔ / Práctica #1: Oposición I"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "✔ / Práctica #1: Oposición I"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/4doLBGN8"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/3k4/8/4K3/3P4/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:19:32"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Intenta coronar el peón utilizando la Oposición! } 1. Kd4 { [%csl Bc5,Bd5,Be5] } 1... Ke6 2. Kc5 { [%csl Ge6][%cal Gc5e6] } 2... Kd7 3. Kd5 { [%csl Bc6,Bd6,Be6] } 3... Ke7 4. Kc6 { [%csl Ge7][%cal Gc6e7] } 4... Kd8 5. Kd6 { [%csl Bc7,Bd7,Be7] } 5... Ke8 6. d4 Kd8 7. d5 { [%csl Bc7,Bd7,Be7] } 7... Kc8 8. Ke7 { [%csl Gc8][%cal Ge7c8] } 8... Kc7 9. d6+ Kc8 10. d7+ Kc7 11. d8=Q+ *
+
+
+[Event "15 Finales de PEONES | Finales: ✔ / Práctica #2: Oposición II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "✔ / Práctica #2: Oposición II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/9iahl6fO"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/4k3/8/3K4/4P3/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:21:40"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Haz la oposición! } 1. Ke4 { [%csl Bd5,Be5,Bf5] } 1... Kd6 2. Kf5 { [%csl Gd6][%cal Gf5d6] } 2... Kd5 3. e4+ { [%csl Bd5][%cal Be4d5] } 3... Kd6 4. Kf6 { [%csl Be5,Be6,Be7] } 4... Kd7 5. e5 { [%csl Bd6,Be6,Be7] } 5... Ke8 6. Ke6 { [%csl Bd7,Be7,Bf7] } 6... Kf8 7. Kd7 { [%csl Gf8][%cal Gd7f8] } 7... Kf7 8. e6+ Kf8 9. e7+ Kf7 10. e8=Q+ *
+
+
+[Event "15 Finales de PEONES | Finales: ✔ / Práctica #3: Oposición III"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "✔ / Práctica #3: Oposición III"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/CkADcpEL"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/8/6k1/8/5K2/5P2/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:23:51"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Ahora práctica la Defensa, en este caso con negras, gana la oposición! } 1... Kf6 { [%csl Bg5,Bf5,Be5] } 2. Ke4 Ke6 { [%csl Bf5,Be5,Bd5] } 3. f4 Kf6 { [%cal Rf6f8,Rf6f1] } 4. f5 Kf7 { [%cal Rf7f8,Rf7f1] } 5. Ke5 Ke7 { [%csl Bf6,Be6,Bd6] } 6. f6+ Kf7 { [%cal Rf7f8,Rf7f1] } 7. Kf5 Kf8 { [%cal Rf8f1] } 8. Ke6 Ke8 { [%csl Bf7,Be7,Bd7] } 9. f7+ Kf8 { [%cal Rf8f1] } 10. Kf6 { [%cal Bf6g7,Bf7g8,Bf7e8,Bf6e7] } *
+
+
+[Event "15 Finales de PEONES | Finales: ✔ / Práctica #4: Trío de Peones"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "✔ / Práctica #4: Trío de Peones"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/zRW1AO5p"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/5ppp/8/5PPP/8/1k6/8/1K6 w - - 2 10"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:26:22"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Ahora práctica el final con 3 vs. 3 peones, haz la ruptura! } 10. g6! fxg6 11. h6 gxh6 12. f6 g5 13. f7 g4 14. f8=Q *
+
+
+[Event "15 Finales de PEONES | Finales: ✔ / Práctica #5: Trío de Peones II"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "✔ / Práctica #5: Trío de Peones II"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/NmOJmmon"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[FEN "8/5ppp/8/5PPP/8/1k6/8/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:33:30"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Prácticalo por segunda vez! } 1. g6! hxg6 2. f6 gxh5 3. fxg7 h4 4. g8=Q *
+
+
+[Event "15 Finales de PEONES | Finales: 📕 // Desenlace - 15 Finales de Peones // 📕"]
+[Date "2023.08.21"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "📕 // Desenlace - 15 Finales de Peones // 📕"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/Ze45SOcn"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[UTCDate "2023.08.21"]
+[UTCTime "21:37:14"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Espero les haya gustado este estudio, aquí está el link por si lo quieren compartir: https://lichess.org/study/xyh8OC06/9jhjMKye. } *
+
+
+[Event "15 Finales de PEONES | Finales: Chapter 23"]
+[Date "2024.05.18"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "15 Finales de PEONES | Finales"]
+[ChapterName "Chapter 23"]
+[ChapterURL "https://lichess.org/study/xyh8OC06/lSDSGyQe"]
+[Annotator "https://lichess.org/@/JesusArriChess"]
+[UTCDate "2024.05.18"]
+[UTCTime "16:25:01"]
+[Orientation "white"]
+
+ *
+
+

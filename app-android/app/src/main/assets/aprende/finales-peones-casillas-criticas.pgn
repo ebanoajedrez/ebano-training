@@ -1,0 +1,324 @@
+[Event "Finales de peones - Casillas críticas/oposición: Peon: el cuadrado"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: el cuadrado"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/sso6VnmM"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "6k1/8/8/8/8/P7/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] La regla del cuadrado: para saber si un peon corona imaginamos un cuadrado desde la casilla que coronaria hasta la casilla donde moveria. Si el rey adversario no entraria en ese cuadrado coronaria. Hay que tener en cuenta que si nuestro peon esta en la casilla de origen, puede avanzar dos casillas, } { [%csl Gb4,Ga7,Ga6,Ga5,Gc4,Gd4,Ge4,Ge5,Ge6,Ge7,Ge8,Gd8,Gc8,Gb8,Ga8,Ga4,Gg8][%cal Gg8e8] } 1. a4 Kf8 2. a5 Ke8 3. a6 Kd8 4. a7 Kc8 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: con triangulo"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: con triangulo"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/IlWijdIM"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "6k1/8/8/2P5/8/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Otra forma de verlo, es con un triangulo, mas rapido de ver y de calcular.
+Para ello trazamos la diagonal desde la casilla donde coronariamos y hariamos la diagonal hacia el rey advedsario y luego lo bajamos para saber si entraria o no. Es mas esquematico. } { [%cal Gg8d5,Gg8c8] } 1. c6 { [%csl Gc8,Gd7,Gd8] } 1... Kf8 2. c7 { [%csl Gc8,Gd7,Gd8] } 2... Ke8 3. c8=Q+ *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: el cuadrado o triangulo, antes de mover"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: el cuadrado o triangulo, antes de mover"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/SQ3uWUkY"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "6k1/8/8/8/2P5/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Algunos autores lo explican antes de mover, indicando si el adversario esta no esta dentro del cuadrado o triangulo. Aquí lo voy a combinar ambos métodos para que sea mas visible. En este caso no podría coronar } { [%csl Gc8,Gc7,Gc6,Gc5,Gc4,Gd4,Ge4,Gf4,Gg4,Gg5,Gg6,Gg7,Gg8,Gd8,Ge8,Gf8][%cal Gg8c8,Gg8c4,Gg8f7,Gf7e8,Ge8d7,Gd7c8] } 1. c5 { [%csl Gc8,Gd7,Ge6,Gf5,Gf6,Gf7,Gf8,Gd8,Ge8] } 1... Kf8 2. c6 { [%csl Gc8,Gc7,Gc6,Gd6,Ge6,Ge7,Ge8,Gd8] } 2... Ke8 3. c7 { [%csl Gc8,Gd7,Gd8] } 3... Kd7 4. c8=Q+ Kxc8 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: cuadrado o triangulo, posiciones criticas."]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: cuadrado o triangulo, posiciones criticas."]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/cuPU7UXg"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/8/8/8/8/1P5k/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Por el metodo del triangulo, podemos crear el anterior, o el triangulo inverso. Al mover blancas corona. } 1. b4 { [%anno "Tinotin", tinotin] Y ahora, con el cuadrado una vez movido el peon. } { [%csl Gb4,Gb5,Gb6,Gb7,Gb8,Gc8,Gd8,Ge8,Gf8,Gf7,Gf6,Gf5,Gf4,Ge4,Gd4,Gc4] } 1... Kg4 { [%csl Gb8,Gc7,Gd6,Ge5,Gd5,Gc5,Gb5] } 2. b5 { [%csl Gb8,Gc7,Gd6,Ge5,Gd5,Gc5,Gb5] } 2... Kf5 { [%csl Gb8,Gc7,Gd6,Gc6,Gb6] } 3. b6 { [%csl Gb8,Gc7,Gd6,Gc6,Gb6] } 3... Ke6 { [%csl Gb8,Gc7,Gb7] } 4. b7 { [%csl Gb8,Gc7,Gc8] } 4... Kd7 5. b8=Q *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Bloqueo del camino."]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Bloqueo del camino."]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/yLZ7atZM"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/8/8/8/5p2/1P4k1/8/5K2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Aqui si aplicamos la regla del tringulo o del cuadrado, sin el peon negro no coronaria, pero el camino directo para la captura, esta bloqueado por su propia pieza. En el momento de entrar en un final de peon, ver primero si nuestras propias piezas pueden bloquearnos, } { [%csl Gf1][%cal Gf4f1,Gg3f3,Gf3e4] } 1. b4 { [%cal Gf4f3,Gg3g4] } 1... f3 (1... Kf3) (1... Kg4 2. b5 Kf5 3. b6 Ke6 4. b7 Kd7 5. b8=Q) 2. b5 Kf4 3. b6 Ke5 4. b7 Kd6 5. b8=Q+ *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Apoyo del Rey (Caminito del Rey)"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Apoyo del Rey (Caminito del Rey)"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/wreaSjpb"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/8/3K1k2/8/4P3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] El caminito del Rey, es el que formamos con una alfombra para coronarlo al altar. } { [%cal Gd6f6] } 1. e5+ Kf7 { [%csl Ge8] } 2. Kd7 { [%anno "Tinotin", tinotin] Y haga lo que haga el adversario, el peon corona. } { [%csl Ge8,Ge7,Ge6] } 2... Kf8 3. e6 Kg7 4. e7 Kf7 5. e8=Q+ *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Las Tablas"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Las Tablas"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/ajKAlTGZ"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/3k4/3P4/3K4/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Las tablas se consiguen haciendo la oposicion al rey, y en el momento que se pueda ir a atacar al peon. Lo primero que tiene que tener en cuenta el rey es ir a la casilla que a la siguiente jugada logre la oposicion. } 1. Kc5 (1. Ke5 { [%anno "Tinotin", tinotin] No hagais la oposicion antes de tiempo, porque os pueden hacer lo siuiente } { [%csl Re8] } 1... Ke8 { [%anno "Tinotin", tinotin] Nunca hacer la oposicion antes de tiempo, porque os ocurrira lo siguiente } { [%csl Ge7,Ge6][%cal Ge7e6] } (1... Kd8 2. Ke6 (2. Kd4 Kd7 (2... Kc8 3. Kc4 Kd8 4. Kd5 Kd7 { [%csl Gd6] } 5. Ke5 Ke8 (5... Kd8 6. Ke6 { [%csl Gb7] } 6... Ke8 7. d7+ { [%csl Gb7] } 7... Kd8 8. Kd6)) 3. Kd5 Kd8 4. Ke6 Ke8 5. d7+ Kd8 6. Kd6) 2... Ke8 3. d7+ (3. Kd5 Kd7) 3... Kd8 4. Kd6) 2. Ke6 Kd8 3. d7 Kc7 4. Ke7) 1... Kd8 2. Kb6 Kd7 3. Kc5 Kd8 4. Kc6 Kc8 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: El peon de caballo"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: El peon de caballo"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/KNu7ZnL8"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/7k/5KP1/8/8/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] La posicion critica del peon de caballo, aqui se produce una oposicion diagonal curiosa. } 1... Kh8 { [%anno "Tinotin", tinotin] En cualquier caso, o ahogado o en la posicion que se consigue el ahogado. } { [%cal Gf6h8] } 2. Kf7 (2. g7+ Kg8 3. Kg6) *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Oposicion"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Oposicion"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/2FaRYo97"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "1k6/8/3P4/1K6/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Eejmplo de oposicion distante, el otro ejemplo es para darse cuenta de este detalle. } 1. Kc5 (1. Kc6 Kc8 2. d7+ Kd8) (1. Kb6 Kc8 2. Kc6 Kd8 3. d7 Ke7 4. Kc7) 1... Kc8 2. Kc6 Kd8 3. d7 Ke7 4. Kc7 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Casillas criticas"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Casillas criticas"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/IV7aiqlP"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Quien consiga las casiila criticas en el caso del blanco, gana, en el caso del negro si consigue las casillas criticas es tablas.
+Importante, si nuestro peon esta en sexta, las casillas criticas estan a un solo paso, en cambio, si estan en segunda, tercera, cuarta o quinta, esta a una distacia de 2 casillas } { [%csl Gd6,Ge6,Gf6] } 1. Kf6 (1. Kd6 Kf8 { [%cal Gd6f8] } (1... Kd8 2. e6 Ke8 3. e7 Kf7 4. Kd7) 2. Kd7 { [%cal Ge5e8] } 2... Kf7 3. e6+) 1... Kf8 2. e6 Ke8 3. e7 Kd7 4. Kf7 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Casillas criticas Caballo"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Casillas criticas Caballo"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/q1UclMdZ"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "7k/5K2/8/6P1/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Solo hay que tener en cuenta el recurso de ahogado del rey. } { [%csl Rg6,Rh6,Rf6][%cal Gh8h7,Gh7g8,Gg8f8] } 1. g6 (1. Kf8 Kh7 2. Kf7 Kh8 { [%csl Gf6,Gg6,Gh6] } 3. Kf6 (3. Kg6 Kg8 4. Kh6 Kh8 5. g6 Kg8 6. g7 Kf7 7. Kh7) 3... Kg8 4. Kg6 Kh8 5. Kh6 Kg8 6. g6 Kh8 7. g7+ Kg8) (1. Kg6 Kg8 2. Kh6 Kh8 3. g6 Kg8 4. g7 { [%cal Gg8h8,Gg8h7] } 4... Kf7 5. Kh7) *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Oposicion distante Casillas Criticas"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Oposicion distante Casillas Criticas"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/2zb6v2Xc"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/8/8/1kp5/8/8/8/2K5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Lo primero que tenemos que ver son las casillas criticas asociadas a ese peon, y ver cual es la casilla donde hagamos oposicion distante, para que el rey adversario no nos consiga coger algunas de las casillas criticas. } { [%csl Rb3,Rc3,Rd3] } 1. Kb1 (1. Kb2 Kb4 2. Kc2 Kc4 3. Kb2 Kd3 4. Kb1 Kd2 5. Kb2 c4) (1. Kc2 Kc4) (1. Kd2 Kb4 2. Kc2 Kc4) 1... Kc4 (1... Kb4 { [%csl Rb3,Rc3,Rd3] } 2. Kb2 { [%csl Rb3,Rc3,Rd3] } 2... Kc4 3. Kc2 { [%csl Rb3,Rc3,Rd3] } 3... Kd4 4. Kd2 { [%csl Rc3,Rd3,Re3] }) 2. Kc2 { [%csl Rb3,Rc3,Rd3] } 2... Kd4 3. Kd2 Kd5 4. Kd3 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Tiempo de reserva."]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Tiempo de reserva."]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/xgj57Jtg"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/8/3k4/8/3K4/8/3P4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Cuanto tengamos un tirmpo de reserva para apartar al rey adversario de su oposicion. } 1. d3 Kc6 2. Ke5 Kd7 3. Kd5 Ke7 4. Kc6 Kd8 5. Kd6 Kc8 6. d4 Kd8 7. d5 Kc8 8. Ke7 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Peon de Torre."]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Peon de Torre."]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/KnmXX1VD"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "6k1/8/6KP/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Hay que irse al rincon, y es tablas. } 1. h7+ Kh8 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peon: Encierro del rey fuerte."]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peon: Encierro del rey fuerte."]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/kKUKA1z0"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/8/8/p7/8/1k6/3K4/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Caso especial, donde se produce el encarcelamiento del rey contrario, o consigue el rincon. } { [%csl Rc1,Rc2] } 1. Kc1 Ka2 (1... Kc3 2. Kb1 a4 3. Ka1) (1... a4 2. Kb1 a3 3. Ka1 a2) 2. Kc2 Ka3 3. Kc3 Ka2 4. Kc2 Ka1 5. Kc1 a4 6. Kc2 Ka2 7. Kc1 Kb3 8. Kb1 a3 9. Ka1 a2 *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Peones: el peon pasado"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Peones: el peon pasado"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/d1JR9DE1"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[FEN "8/5ppp/8/5PPP/k7/8/K7/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+{ [%anno "Tinotin", tinotin] Esta es la posicion mas conocida de creacion del peon pasado. Siempre hay que pensar en eliminar los peones laterales que impiden que pueda coronar.
+Tambien hay que tener en cuenta, que el resto de peones del adversario no pueda coronar a su vez } 1. g6 hxg6 2. f6 gxf6 3. h6 g5 4. h7 g4 5. h8=Q *
+
+
+[Event "Finales de peones - Casillas críticas/oposición: Chapter 17"]
+[Date "2019.08.01"]
+[Result "*"]
+[Variant "From Position"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Finales de peones - Casillas críticas/oposición"]
+[ChapterName "Chapter 17"]
+[ChapterURL "https://lichess.org/study/MdAZDAAv/k3rNX7N2"]
+[Annotator "https://lichess.org/@/QuieroAJedrez"]
+[UTCDate "2019.08.01"]
+[UTCTime "20:15:50"]
+[Orientation "white"]
+
+1. e4 e5 (1... d5 2. exd5 g6 (2... Qxd5 3. Nc3 Qd8 4. Nf3 g6 5. d4 Bg7 6. Be2 c6 7. Be3 Nd7 8. Qd2 e6 9. O-O-O Ne7) 3. Nc3 Bg7 4. Nf3) (1... c5 2. Nf3 g6 3. d4 cxd4 4. Nxd4 Bg7 5. Nc3 Nc6 6. Be3 Nf6 { [%cal Gd7d5] } 7. Bc4 Ng4 { [%cal Gg4e3] } 8. Qxg4 Nxd4 9. Bxd4 Bxd4 { [%cal Gc8d7] }) *
+
+

@@ -17,6 +17,11 @@ class EstudioActivity : Activity() {
     private lateinit var partida: Partida
     private var capitulo: Aprende.Capitulo? = null
 
+    // capítulos interactivos: el alumno juega su bando y la app contesta con la línea del estudio
+    private var practicando = false
+    private var ladoUsuario = com.github.bhlangonijr.chesslib.Side.WHITE
+    private var esperado = 0
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_estudio)
@@ -52,7 +57,53 @@ class EstudioActivity : Activity() {
         findViewById<Button>(R.id.btnAdelante).setOnClickListener { if (partida.adelante()) refrescar() }
         findViewById<Button>(R.id.btnFin).setOnClickListener { partida.irAlFinal(); refrescar() }
 
+        if (cap.interactivo) empezarPractica()
+
         refrescar()
+    }
+
+    /** Los capítulos con [ChapterMode gamebook] se practican: tú mueves, la app responde. */
+    private fun empezarPractica() {
+        val cap = capitulo ?: return
+        practicando = true
+        esperado = 0
+        ladoUsuario = partida.turno
+        tablero.alPedirJugada = { d, h -> intentar(d, h) }
+        pasarTurnosDeLaApp()
+    }
+
+    private fun leToca(j: Aprende.Jugada): Boolean =
+        j.blancas == (ladoUsuario == com.github.bhlangonijr.chesslib.Side.WHITE)
+
+    /** La app juega sus jugadas seguidas hasta que vuelve a tocarle al alumno. */
+    private fun pasarTurnosDeLaApp() {
+        val cap = capitulo ?: return
+        while (esperado < cap.jugadas.size && !leToca(cap.jugadas[esperado])) {
+            if (!partida.adelante()) break
+            esperado++
+        }
+        refrescar()
+    }
+
+    private fun intentar(desde: com.github.bhlangonijr.chesslib.Square, hasta: com.github.bhlangonijr.chesslib.Square) {
+        val cap = capitulo ?: return
+        val j = cap.jugadas.getOrNull(esperado) ?: return
+        val nodo = partida.jugarDesdeHasta(desde, hasta)
+        if (nodo == null) {
+            Sonidos.error()
+            return
+        }
+        if (nodo.san != j.san) {
+            partida.atras()
+            Sonidos.error()
+            comentario.text = "Esa no es la jugada del estudio. Prueba otra."
+            tablero.invalidate()
+            return
+        }
+        Sonidos.jugada(partida.board, nodo.san, nodo.jugada)
+        esperado++
+        comentario.text = j.comentario.ifBlank { "Bien." }
+        pasarTurnosDeLaApp()
     }
 
     private fun refrescar() {
@@ -61,6 +112,11 @@ class EstudioActivity : Activity() {
         val k = partida.profundidad
         comentario.movementMethod = android.text.method.ScrollingMovementMethod.getInstance()
         comentario.scrollTo(0, 0)
+        if (practicando && k == 0) {
+            comentario.text = "Capítulo interactivo: juega tú las jugadas de tu bando.\n\n" +
+                cap.intro.ifBlank { "Empieza cuando quieras: mueve la pieza." }
+            return
+        }
         comentario.text = when {
             k == 0 -> cap.intro.ifBlank { "Pulsa ▶ para empezar el capítulo." }
             else -> {

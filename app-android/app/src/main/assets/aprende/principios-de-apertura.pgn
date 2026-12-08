@@ -1,0 +1,230 @@
+[Event "Principios de apertura: Principios de apertura"]
+[Date "2016.10.23"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "Principios de apertura"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/lGzqJJTv"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[UTCDate "2016.10.23"]
+[UTCTime "19:32:32"]
+[Orientation "white"]
+
+{ La primera etapa del juego, la apertura, es la parte en la que se comienza con la movilización de las piezas. Para que esta movilización sea efectiva, se debe tratar de cumplir con lo siguiente:
+
+A) Poner en acción y en los mejores lugares, la mayor cantidad de piezas en el menor número de jugadas posibles. En términos generales, los mejores lugares para las piezas estarán dados por la ubicación de las mismas en casillas que le permitan tener una mayor movilidad y/o desarrollar un mayor poder agresivo.
+
+Para llevar esto a la práctica, de modo general, se debe: 1) Iniciar el juego movimiento los peones centrales (e y/o d). 2) Desplazar luego los caballos; porque su corto alcance deben ser llegados al campo de acción para que sean efectivos y, además, porque las casillas f3 y c3 (ó f6 y c6 para las negras) son, generalmente, las mejores caisllas de que disponen al comienzo de la partida. 3) Movilizar después los alfiles especialmente el alfil rey; porque no solamente se ampliará su efectividad, sino que, al mismo tiempo, permitirá poner el rey en seguridad. 4) Finalmente, debe enrocarse: con ello se asegurará al rey y se pondrá en juego la torre-rey o la torre-dama, dependiendo esto último de que el jugador haya efectuado el enroque corto o el enroque largo.
+
+B) El primer objetivo de la apertura debe ser el dominio del centro del tablero. El desarrollo de las piezas debe tener un objetivo determinado, es decir, que no se les debe mover a cualquier lugar, sino que dicho movimiento tiene que tener algún fin. Al buscar dominar el centro del tablero, se asegura mayor espacio, o lo que es igual, una mayor libertad de acción para las propias piezas. No debe olvidarse que la cooperación entre las piezas cuando se concentran teniendo como objetivo el rey adversario, se realizar a través del centro del tablero.
+
+C) El objetivo del dominio del centro debe cumplirse sin pérdida de tiempos. Los factores que caracterizar una posición son el espacio o territorio en el que están distribuidas las piezas, la cantidad de tiempos útiles que utilizaron dichos trebejos para arribar a esa posición y la relación material existente entre las fuerzas combativas de ambos bandos. } { [%csl Gd5,Gd4,Ge4,Ge5] } *
+
+
+[Event "Principios de apertura: Tipos de ventajas"]
+[Date "2016.10.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "Tipos de ventajas"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/b0zW7rlz"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[FEN "8/8/8/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2016.10.24"]
+[UTCTime "00:55:30"]
+[Orientation "white"]
+
+{ Existen tres tipos de ventajas: el espacial, el tiempo y el material. Si un bando tiene ventaja en estos tres elementos, en términos generales, tiene asegurada la victoria. Sin embargo, lo que normalmente ocurre en la práctica, de no mediar un grave error por parte de un jugador, es que estos factores se contrapongan y compensen, es decir, que por ejemplo un bando tiene ventaja material y el otro, como compensación, posee más espacio y está mejor desarrollado. } *
+
+
+[Event "Principios de apertura: La iniciativa y el desarrollo"]
+[Date "2016.10.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "La iniciativa y el desarrollo"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/cJqPJ23s"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[FEN "r2qkb1r/1ppb1p2/n2pp1pn/p7/2BPPB1p/2N2N2/PPP1QPPP/3RR1K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2016.10.24"]
+[UTCTime "00:44:50"]
+[Orientation "white"]
+
+{ Quien tenga más piezas en acción estará en condiciones de asumir el comando de la lucha y por consiguiente, poseerá una innegable ventaja: la iniciativa.
+
+La iniciativa, que es el equivalente al saque en otros deportes (como por ejemplo el tenis), es la que determina qué bando marca la dinámica de lucha al obligar a su rival a responder a sus movimientos.
+
+La puesta al juego es lo que se conoce con el nombre de desarrollo. Debido a que ambos tienen igual fuerza y están distribuidos en el territorio de la misma forma, al iniciarse la partida se ponen las fuerzas en movimiento, tratando cuanto antes de llegar al límite del territorio propio y penetrar, si es posible, con las piezas en el área rival. Por eso es fundamental evitar la pérdida de tiempos (de jugadas) al realizar, por ejemplo, jugadas con la misma pieza varias veces. } { [%csl Gc3,Gc4,Gf3,Gf4,Ge2,Gd1,Ge1] } *
+
+
+[Event "Principios de apertura: Ejercicio de \"tiempos útiles\""]
+[Date "2016.10.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "Ejercicio de \"tiempos útiles\""]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/Zzm9y0ol"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[FEN "r2qk2r/2p2ppp/p1np1n2/bp1Np3/4P1b1/1BP2N2/PP1P1PPP/R1BQ1RK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2016.10.24"]
+[UTCTime "00:32:27"]
+[Orientation "white"]
+
+{ Los tiempos útiles son los movimientos mínimos indispensables para llegar a una posición determinada y contarlos sirve para determinar si un jugador ha ganado o perdido tiempos en su juego. Por lo tanto, si un jugador mueve varias veces una misma pieza para ir a un lugar determinado al que podría llegar en un número menor de jugadas, pierde tiempos. Ejercicio: cuente las "Jugadas útiles" realizadas por ambos bandos. ¿Alguno de los dos perdió tiempo/s? } { [%cal Ge2e4,Gc2c3,Gf1c4,Gc4b3,Ge1g1,Gf3g1,Gd5c3,Gc3b1,Gb7b5,Ge7e5,Gd7d6,Gc6b8,Gf6g8,Gc8g4,Gf8b4,Gb4a5,Ga7a6] } *
+
+
+[Event "Principios de apertura: El centro"]
+[Date "2016.10.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "El centro"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/rKeBKoVX"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[FEN "8/8/8/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2016.10.24"]
+[UTCTime "01:04:11"]
+[Orientation "white"]
+
+{ Las casillas del tablero no son equivalentes unos a otros y su valor depende del lugar en que se desarrolla la lucha. Pero la importancia del centro es enorme.
+
+El mismo lo forman el conjunto de cuadro casillas: d4, e4, d5 y e5. Esto es lo que se conoce con el nombre de centro pequeño o microcentro (verde).
+
+Las doce casillas que rodean a las anteriores se conocen con el nombre de centro ampliado, centro grande o macrocentro (azul).
+
+La importancia de las casillas centrales radica en que toda pieza situada allí (sea en el micro o macrocentro) ejerce una presión máxima en la posición del contrario y, además, puede ser llevada rápidamente al sector en que sea necesario. } { [%csl Gd5,Gd4,Ge4,Ge5,Bc5,Bc3,Bc4,Bd3,Be3,Bf3,Bf4,Bf5,Bf6,Be6,Bd6,Bc6] } *
+
+
+[Event "Principios de apertura: Solución al ejercicio de \"tiempos útiles\""]
+[Date "2016.10.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "Solución al ejercicio de \"tiempos útiles\""]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/LeWNk1ag"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[FEN "r2qk2r/2p2ppp/p1np1n2/bp1Np3/4P1b1/1BP2N2/PP1P1PPP/R1BQ1RK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2016.10.24"]
+[UTCTime "00:34:40"]
+[Orientation "white"]
+
+{ Aquí podemos comprobar que, para alcanzar esta posición, el blanco necesita hacer ocho jugadas a partir de la posición inicial de las piezas, mientras que las negras deben hacer nueve jugadas para el mismo fin. Esto significa que el blanco ha perdido un tiempo. } { [%cal Gc2c3,Gb1c3,Gc3d5,Ge2e4,Gg1f3,Ge1g1,Gf1c4,Gc4b3,Ga7a6,Gb7b5,Gb8c6,Gg8f6,Gd7d6,Ge7e5,Gc8g4,Gf8b4,Gb4a5] } *
+
+
+[Event "Principios de apertura: Función de los peones y piezas"]
+[Date "2016.10.24"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Principios de apertura"]
+[ChapterName "Función de los peones y piezas"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/1S5hOG1e"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[FEN "8/pppppppp/8/8/8/8/PPPPPPPP/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2016.10.24"]
+[UTCTime "01:00:08"]
+[Orientation "white"]
+
+{ Los movimientos de peones no son considerados como jugada de desarrollo, pero son considerados como auxiliares del mismo, ya que sin su participación, el movimiento de las piezas, salvo el caballo, no sería posible.
+
+Por lo tanto, la función principal que cumplen los peones en la apertura es la de ganar espacio como para poder movilizar convenientemente el resto de las piezas propias y quitárselo a las piezas rivales.
+
+De todos esto podemos sacar una importante conclusión: en la apertura, los peones (sobre todo los centrales) sirven para ganar espacio, mientras que las piezas sirven para ganar tiempos. } { [%csl Gd2,Ge2] } *
+
+
+[Event "Paris"]
+[Site "Paris FRA"]
+[Date "1858.??.??"]
+[White "Paul Morphy"]
+[Black "Duke Karl / Count Isouard"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "C41"]
+[Opening "Philidor Defense"]
+[StudyName "Principios de apertura"]
+[ChapterName "Morphy vs Duque y Conde"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/njCWiswS"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[Orientation "white"]
+
+{ A continuación, analizaremos partidas donde se ponen en juego los principios de la apertura citados previamente. } 1. e4 { [%csl Ge4,Gf1][%cal Ge2e4] } 1... e5 2. Nf3 { [%csl Ge5][%cal Gf3e5] } 2... d6 3. d4 { [%cal Ge5d4,Gf3d4,Gd1d4] } 3... Bg4 { This is a weak move
+already.--Fischer } 4. dxe5 { [%csl Ge5,Gf7][%cal Gd6e5,Gf7d8,Gf7h8] } 4... Bxf3 { [%cal Gg2f3,Gd1f3] } (4... dxe5 5. Qxd8+ Kxd8 6. Nxe5 { [%csl Gf7][%cal Gf7d8,Gf7h8,Ge5g4,Ge5f7] } 6... Be6 { [%cal Gc8e6,Gg1f3,Gf3e5,Ge2e4] }) (4... Bh3) 5. Qxf3 (5. gxf3 { [%csl Gf2,Gf3,Ge4,Gh2] }) 5... dxe5 { [%csl Gf7,Ge8][%cal Gf3f7,Ge8f7,Gf1c4] } 6. Bc4 { [%csl Gf3,Gc4][%cal Gc4f7,Gf3f7] } 6... Nf6 { [%csl Gf7][%cal Gc4f7] } (6... h6 7. Qxf7#) 7. Qb3 { [%csl Gb3,Gc4,Gf7][%cal Gc4f7,Gb3f7] } 7... Qe7 { [%csl Gb7][%cal Gb3b7] } (7... Qd7 8. Qxb7 Bc5 9. Qxa8) 8. Nc3 { [%csl Gb7,Gc3] } (8. Qxb7 Qb4+ { [%cal Gb4e1,Gb4b7] } 9. Qxb4 Bxb4+ (9... Bc5) 10. Bd2 Bxd2+ 11. Nxd2) 8... c6 { [%csl Gc3,Gd5,Gc6][%cal Ge7b7,Gc3d5] } 9. Bg5 { Black is in what's like a zugzwang position
+here. He can't develop the [Queen's] knight because the pawn
+is hanging, the bishop is blocked because of the
+Queen.--Fischer } { [%csl Gb3,Gc3,Gc4,Gg5] } 9... b5 10. Nxb5!? cxb5 11. Bxb5+ { [%csl Ge8][%cal Gb5e8] } 11... Nbd7 { [%csl Gb5,Gb3,Gg5] } 12. O-O-O { [%csl Gb3,Gb5,Gg5,Gd7] } 12... Rd8 13. Rxd7! { [%csl Gh1,Gf6,Gf8,Gh8][%cal Gg5e7] } 13... Rxd7 { [%cal Gb5e8] } 14. Rd1 { [%csl Gb5,Gd1,Gg5,Gb3,Gf8,Gh8,Gf6,Gd7] } 14... Qe6 { [%csl Gf8,Gh8][%cal Ge7e6] } 15. Bxd7+ Nxd7 { [%csl Gd8][%cal Gd1d8] } 16. Qb8+!! { [%cal Ge8e7,Ge8d8] } 16... Nxb8 { [%cal Gd7b8] } 17. Rd8# { [%csl Gg5,Gd8,Gd4][%cal Gd8h8] } 1-0
+
+
+[Event "Skopje"]
+[Site "Skopje"]
+[Date "1972.??.??"]
+[White "Lajos Portisch"]
+[Black "Milko Bobotsov"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "E41"]
+[Opening "Nimzo-Indian Defense: Rubinstein System"]
+[StudyName "Principios de apertura"]
+[ChapterName "Portisch vs Bobotsov"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/5wuqA3N1"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[Orientation "white"]
+
+{ El plan de acción consistió en abrir el centro y obligar al rey rival a permanecer en él, hasta lograr el objetivo final. } { [%csl Ge8] } 1. d4 { [%cal Gd2d4] } 1... Nf6 { [%csl Gd5,Ge4] } 2. c4 e6 { [%csl Gd5,Ge4][%cal Gf8b4] } (2... g6 { [%cal Gd7d6,Gf8g7,Ge8g8] }) 3. Nc3 { [%csl Ge4,Gd5] } 3... Bb4 { [%csl Gc3,Ge4][%cal Gb4e1,Gf8b4,Gf6e4] } 4. e3 { [%csl Gf1,Gd3,Ge4,Gh7][%cal Gf1d3,Gd3h7] } (4. e4) 4... c5 5. Bd3 b6 { [%csl Ge6,Gd7][%cal Gc8b7] } (5... cxd4 6. exd4 { [%csl Gd4,Gc4] }) 6. Ne2 { [%csl Gb4][%cal Gb4c3,Ge2c3] } 6... Bb7 7. O-O { [%csl Gg1][%cal Ge1g1] } 7... cxd4 8. exd4 Be7 9. d5 exd5 10. cxd5 { [%csl Ge8,Gf6] } 10... Nxd5 11. Nxd5 Bxd5 { [%csl Gd5,Gd4,Ge4,Ge5][%cal Ge1e8] } 12. Nf4 { [%csl Gd5][%cal Gf4d5] } 12... Bb7 (12... Be6 { [%csl Ge6] }) 13. Re1 { [%csl Ge2,Ge7,Gd5,Gd4,Ge4,Ge5][%cal Ge1e8] } 13... Nc6 { [%csl Gc6][%cal Gb8c6] } (13... O-O { [%csl Gh7] } 14. Qh5 { [%csl Gf6][%cal Gd3h7,Gf4g6] } (14. Bxh7+ Kxh7 15. Qh5+ Kg8) 14... g6 (14... h6 { [%csl Gf5][%cal Gd3h7] } 15. Qf5 { [%cal Gf5h7] } 15... g6 16. Nxg6 fxg6 17. Qxg6+ Kh8 18. Qh7#) 15. Nxg6 fxg6 16. Bxg6 hxg6 17. Qxg6+ { [%cal Ge1e5,Ge5h5] } 17... Kh8 18. Re5 Bg5 19. Rxg5 (19. Bxg5) 19... Qxg5 20. Qxg5) 14. Nh5 { [%csl Gg7][%cal Gh5g7] } 14... Kf8 (14... O-O 15. Nxg7 Kxg7 16. Qg4+ Kh8 { [%csl Gh7][%cal Gd3h7] } 17. Qf5 { [%csl Gh7,Gf6][%cal Gf5h7] }) (14... g6 15. Nf6+ { [%csl Gf6,Ge8][%cal Ge7f6,Ge1e8] } 15... Kf8 16. Bh6#) 15. Nxg7 h6 (15... Kxg7 16. Qg4+ { [%csl Gg4] } 16... Kf8 17. Bh6+ Ke8 18. Qg7 { [%csl Ge7,Gh8,Gg8,Gf8][%cal Ge1e7] } (18. Qg8+) 18... Rf8 (18... Rg8 19. Qxg8#) (18... d6 19. Qxh8+ Kd7) (18... d5 19. Qxh8+) 19. Qxf8# { [%cal Ge7f8] }) 16. Nf5 Bg5 17. Nd6 { [%csl Ge8][%cal Ge1e8,Ge8f8,Ge8d8] } 17... Qc7 18. Bg6 Ne7 (18... fxg6 { [%csl Gd1] } 19. Qf3+ Kg7 (19... Kg8 20. Qf7#) 20. Qf7#) 19. Bxf7 Rh7 20. Bb3 { [%csl Gf7,Gg8][%cal Gb3g8] } 20... Qc6 { [%csl Gg2,Gb7,Gc6][%cal Gc6g2] } 21. Nxb7 Qxb7 22. Bxg5 hxg5 23. Qd3 { [%csl Gf8,Gg1,Gd3,Gh7][%cal Ge1e7,Gd3d7,Gb3g8] } 23... Rg7 { [%csl Ge7,Gb7,Ga8,Gd5][%cal Gb3d5,Gd5a8] } 24. Rxe7 Kxe7 (24... Rxe7 25. Bd5 { [%csl Ga8][%cal Gd5a8] } 25... Qb8 { [%csl Ga8][%cal Gd5a8] } 26. Bxa8 (26. Qf3+ Ke8 27. Bxa8 { [%csl Ga8] }) 26... Qxa8) 25. Bd5 Qb8 { [%csl Gd5] } 26. Qe4+ { [%csl Ge7] } (26. Bxa8 Qxa8) 26... Kd8 27. Bxa8 Qxa8 (27... Qc8) 28. Qxa8+ 1-0
+
+
+[Event "Simultan"]
+[Site "Internet"]
+[Date "1995.??.??"]
+[Round "1"]
+[White "Garry Kasparov"]
+[Black "Sunil Matabeek"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Giuoco Pianissimo"]
+[StudyName "Principios de apertura"]
+[ChapterName "Kasparov vs Matabeek"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/kWdpQUC3"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[Orientation "white"]
+
+{ Tal como se vio en la partida anterior, puede ser muy peligroso quedarse mucho tiempo con el rey en el centro sin hacer el enroque, pero el hacer un enroque prematuro es igualmente inseguro. } 1. e4 e5 2. Nf3 { [%csl Ge5][%cal Gg1f3,Gf3e5] } 2... Nc6 { [%csl Gc6][%cal Gb8c6] } 3. Bc4 Bc5 4. c3 Nf6 { [%csl Gc6,Gc5,Gf6,Gd4][%cal Gf6e4,Gd2d4] } 5. d3 d6 6. Bb3 { [%cal Gb3g8] } 6... Bg4 7. h3 Bh5 8. Nbd2 h6 9. Nf1 O-O 10. g4 Bg6 11. Ng3 { [%csl Gg8] } 11... Re8 { [%csl Gf3,Gg3,Gb3,Gc1,Gh1,Gg8,Ga8,Ge8,Gd8,Gc6,Gc5] } 12. g5 { [%csl Gg5][%cal Gh6g5] } 12... Nh5 13. Nh4 { [%cal Gg5h6] } 13... Nxg3 14. fxg3 Kh7 15. gxh6 gxh6 { [%csl Gg7,Gf7,Gh7] } 16. Rf1 { [%csl Gf7][%cal Gf1f7] } 16... Rf8 17. Qg4 { [%csl Gf1,Gc1,Gg4,Gh4] } 17... Qc8 18. Nf5 Bxf5 { [%csl Gf5][%cal Gf1f5] } 19. Rxf5 { [%csl Gg4] } 19... Ne7 20. Qh5 { [%csl Gf7][%cal Gc1h6,Gf5f7,Gb3f7,Gh5f7] } 20... Nxf5 21. exf5 Qd8 22. Qxh6+ Kg8 { [%csl Gh6][%cal Gb3g8,Gc1h6] } 23. f6 { [%cal Gh6g7] } 23... Qxf6 24. Qxf6 { [%cal Gf6g7] } 1-0
+
+
+[Event "telex"]
+[Site "telex"]
+[Date "1977.09.24"]
+[White "Garry Kasparov"]
+[Black "Guy West"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "B40"]
+[Opening "Sicilian Defense: Pin Variation, Koch Variation"]
+[StudyName "Principios de apertura"]
+[ChapterName "Kasparov vs West"]
+[ChapterURL "https://lichess.org/study/I1ioUo1w/8LKMkqWg"]
+[Annotator "https://lichess.org/@/cocoarg"]
+[Orientation "white"]
+
+1. e4 { Recomiendo este video para un comentario de la partida: https://youtu.be/rQCuqp3NDec } { [%csl Ge4] } 1... c5 { [%csl Gc5,Ge4][%cal Gc7c5,Ge2e4] } 2. Nf3 Nf6 3. Nc3 e6 { [%csl Gc3,Gf3,Gf6][%cal Gc5d4,Ge4d5,Ge4f5] } 4. d4 cxd4 5. Nxd4 { [%csl Gd4,Gc3] } 5... Bb4 { [%csl Gb4,Ge4,Gc3][%cal Gb4e1] } 6. e5 Nd5 7. Bd2 Nxc3 8. bxc3 Bf8 (8... Be7 { Es mejor que 8..., Af8. } { [%cal Ge7h4,Ge7a3] } 9. Qg4 O-O { No es buena. } (9... Kf8 10. Bd3) (9... g6 { Quizás, la mejor opción. } 10. Qg3 Nc6 (10... h5 11. Bd3) 11. Bd3) 10. Bh6 g6 11. Bxf8) 9. Bd3 { [%csl Gd3,Gd2][%cal Gd3h7,Gd2h6] } 9... d6 10. Qe2 Nd7? (10... dxe5 11. Qxe5 Nd7 12. Qg3) 11. Nxe6! Qb6 (11... fxe6 12. Qh5+ g6 (12... Ke7 13. Bg5+ Nf6 14. exf6+ gxf6) 13. Bxg6+ hxg6 14. Qxg6+ (14. Qxh8) 14... Ke7 15. Bg5+ Nf6 16. Qxf6+ Ke8 17. Qxd8+) 12. Nc7+ { Las negras abandonaron. } { [%csl Gc7] } 12... Qxc7 { [%csl Ge8] } (12... Kd8 13. Nxa8 Qc5 14. O-O Qxe5) 13. exd6+ { [%csl Ge8][%cal Ge2e8,Gd6c7] } 1-0
+
+

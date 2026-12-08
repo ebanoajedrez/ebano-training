@@ -16,8 +16,12 @@ object Aprende {
         val url: String,
         val fen: String,
         val intro: String,
-        val jugadas: List<Jugada>
+        val jugadas: List<Jugada>,
+        /** «normal», «gamebook» o «play»: los interactivos se pueden practicar en el tablero. */
+        val modo: String = "normal"
     ) {
+        val interactivo: Boolean get() = (modo == "gamebook" || modo == "play") && jugadas.isNotEmpty()
+
         /** «1. e4 e5 2. Nf3 …» */
         val movetext: String
             get() = jugadas.joinToString(" ") {
@@ -111,13 +115,14 @@ object Aprende {
         val estudio = cabeceras["StudyName"] ?: titulo
         val fen = cabeceras["FEN"] ?: FEN_INICIAL
         val url = cabeceras["ChapterURL"] ?: ""
+        val modo = cabeceras["ChapterMode"] ?: "normal"
 
         val jugadas = ArrayList<Jugada>()
         val intro = StringBuilder()
         parsear(resto.toString(), jugadas, intro)
 
         if (jugadas.isEmpty() && intro.isBlank()) return null
-        return Capitulo(estudio, titulo, url, fen, intro.toString().trim(), jugadas)
+        return Capitulo(estudio, titulo, url, fen, intro.toString().trim(), jugadas, modo)
     }
 
     /** Movetext → jugadas + comentarios (las variantes se descartan). */

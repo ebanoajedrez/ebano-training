@@ -1,0 +1,1025 @@
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Introduction 📚 and Credits ©️"]
+[Date "2024.10.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Introduction 📚 and Credits ©️"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/8mArY2vL"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.01"]
+[UTCTime "15:07:51"]
+[Orientation "white"]
+
+{ This study is inspired by my friend, @Venoo0m.
+Check out his study too!
+Link : https://lichess.org/study/A8qEZGPx
+Please drop a like (Can we try 100 likes pls) ❤❤ } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 🚀 Guide!  🚀"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "🚀 Guide!  🚀"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/jpIwd709"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:30:45"]
+[Orientation "white"]
+
+{ Hello everyone, and welcome to this study!
+This is the guide to the study!
+
+There are 42 positions and 35 checkmate patterns.
+Please try to look at each position carefully and analyze it without the use of a computer, it is not recommended for anybody to use a computer in these positions, as it wont help your growth in chess in real matches. Thank you for visiting!
+
+Note: Some of these positions have been taken from Lichess study's and Venoo0m's.
+Note: These positions may look easy but board positions are much more complex. } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 🚀 Point System! 🚀"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "🚀 Point System! 🚀"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/Jy7UMXNC"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.03"]
+[UTCTime "04:52:10"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ So for the 42 positions
+2 Points if you got it correct completely
+1.5 Points if you used a hint and got it correct completely
+1 Point if you got it partially correct (1 out of 3 moves)
+0.5 Points if you got is partially correct while using a hint
+0 Points if you got it wrong } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): Differences between mine and Venoo0m's Study!"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "Differences between mine and Venoo0m's Study!"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/mIZkmgUy"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.03"]
+[UTCTime "05:56:55"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ PATTERNS: I have "Cozio Mate" which he does not.
+POSITIONS / CHAPTERS: He has 37 I have 50
+EXPLANATION: I dont think he has that many explanations, but he has made positions on his own which I will give him credit for.
+LINES: I am not sure, but he does not have any lines other than the winning line. I don't have that many but DM me if you have a question!
+LIKES: Venoo0m currently has roundabout 127 likes. I have 90!(gogogo)
+POINT SYSTEM: He has 3 (2,1,0) I have 5 (2,1.5,1,0.5 0) } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Ladder Mate/Lawnmower Mate 📚"]
+[Date "2024.10.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Ladder Mate/Lawnmower Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/poL3J5I8"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "8/8/8/8/8/5k2/RQ6/5K2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.01"]
+[UTCTime "15:11:31"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ This checkmate is called a ladder mate, it is normally done, when you are winning. By giving checks } 1. Qb3+! { Correct! The idea is to give checks and checkmate the king! } (1. Ra3+! { Also works, but why not with the strongest chess piece of all? }) 1... Kf4 { Running } 2. Ra4+! { Again! Reason being he cannot attack us on time } 2... Ke5 3. Qb5+! { Now you get the pattern! } 3... Ke6 4. Ra6+! Ke7 5. Qb7+! Kd8 6. Ra8# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Anastasia's Mate 📚"]
+[Date "2024.10.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Anastasia's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/HHWXpM11"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1q3rk1/2p2ppp/8/3N4/8/3Q4/PPP3P1/1KR5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.01"]
+[UTCTime "15:28:44"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Often, Anastasia's mate is preceded by a check with the knight, followed by a rook or queen sacrifice to open up a file. } 1. Ne7+! { check } 1... Kh8 2. Qxh7+!! { Queen sac to checkmate } 2... Kxh7 3. Rh1# { Congratulations } { [%csl Bg6,Bg8][%cal Be7g6,Be7g8] } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Scholars Mate 📚"]
+[Date "2024.10.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Scholars Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/NpCkYg6h"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.01"]
+[UTCTime "15:17:18"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ This is a common trick by beginners to checkmate, so find the Mate in 1! } 1. Qxf7# (1. Bxf7+? { This is the wrong move } 1... Ke7 { And hes winning! Your queen has to run and you lose your bishop! }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Back Rank Mate 📚"]
+[Date "2024.10.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Back Rank Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/PZaM251d"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "6k1/4rppp/7q/8/8/8/5PPP/R2Q2K1 w Q - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.01"]
+[UTCTime "15:19:42"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ This is a common checkmating pattern, usually arising very frequently. The idea is to checkmate the king and it is usually done when he "not smartly" does not push his h pawn. It is sometimes precedes a queen sacrifice. } 1. Ra8+! { The correct idea, the king cant move now! } (1. Qd8+! { Also works, but normally it comes with the rook. } 1... Re8 2. Qxe8# { Congrats :) }) 1... Re8 { only move } 2. Rxe8# { Congratulations } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Back Rank Mate 2 📚"]
+[Date "2024.10.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Back Rank Mate 2 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/r9Xd499W"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1r4k1/5ppp/1n5q/1P6/8/P4Q2/6PP/5R1K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.01"]
+[UTCTime "15:24:45"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Right now, white is down a piece for a pawn. How can he win this? } 1. Qxf7+! { This move is easy to find, but the next one is missed. } 1... Kh8 { only move } 2. Qf8+!! { Now he has to take an then he gets mated } 2... Rxf8 3. Rxf8# { Congrats } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Smothered Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Smothered Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/J75jTv8Y"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "6rk/6pp/8/6N1/8/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:25:54"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ This is called a "smothered checkmate" it is usually done by a knight to a king trapped by its own pieces. } 1. Nf7#! { Well played } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Smothered Mate 2 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Smothered Mate 2 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/XyvUFY7C"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "r5rk/6pp/6q1/6N1/8/7Q/6PP/7K w - - 1 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:27:15"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ This is now a bit tricky, try a smothered mate again! } 1. Qxh7+!! { Sacrificing the queen! } (1. Nf7+?? { Is a useless move. } 1... Qxf7 2. g3 Qf3+ 3. Kg1 Ra1+) 1... Qxh7 2. Nf7#! { Dont be greedy!! } (2. Nxh7?? { Is incorrect, hunt the king not the queen. } 2... Ra1# { OOF }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Smothered Mate 3 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Smothered Mate 3 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/aV9RHuXb"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "r1k4r/ppp1bqpp/2n1N3/6B1/3p2Q1/8/PPP2PPP/R5K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:31:06"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ This is the common smothered mate pattern, it is first followed by a discovered check by the night, a check again, another discovered check, queen sac and mate. } 1. Nc5+! { Discovered check } (1. Nf8+ { also works. }) 1... Kb8 2. Nd7+! { Check him!! } 2... Kc8 { He can only run } 3. Nb6+! $18 { The night is slowly moving front! } 3... Kb8 4. Qc8+!! { Boom! The queen sac } 4... Rxc8 5. Nd7# { Smothered checkmate } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Smothered Mate Game 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Smothered Mate Game 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/cqsUvu8i"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "2kr4/ppq2pp1/4bb1p/P3P3/Q1p2P2/2Pn2P1/6BP/4R1K1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:59:12"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ In this current position, I am playing as black vs CM @AmbartsumianTyhran [2745] . I have 5.8 seconds left, and now its your turn to think! It took me 1.5 seconds to make my move and 2.3 seconds to win the game. Find the Mate in 5! } 1... Qc5+! { Good job } (1... Nxe1?! { this also wins but we need a checkmate! }) 2. Kh1 Nf2+! { And now the pattern is visible } 3. Kg1 Nh3+! 4. Kh1 Qg1+!! 5. Rxg1 Nf2# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Hook Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Hook Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/tYsE5CL6"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1R6/4kp2/5N2/4P3/8/8/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:37:36"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Hook Mate involves the use of a rook, knight, and pawn along with one blockading piece to limit the opponent's king's escape. In this mate, the rook is protected by the knight and the knight is protected by the pawn. } 1. Re8# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Blind Swine Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Blind Swine Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/BmeZQj7g"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "5rk1/1R1R2pp/8/8/8/8/8/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:38:42"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The name of this pattern was coined by Polish master Dawid Janowski, referring to coupled rooks on a player's 7th rank as swine. For this type of mate, the rooks on white's 7th rank can start out on any two of the files from a to e, and although black pawns are commonly present, they are not necessary to affect the mate. } 1. Rxg7+! { Obviously } 1... Kh8 2. Rxh7+ { Again obvious } 2... Kg8 3. Rbg7# (3. Rhg7+? { You trying a draw?? }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Boden's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Boden's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/e0H4XDkp"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "2kr4/3p4/8/8/5B2/8/8/5BK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:40:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ In Boden's Mate, two attacking bishops on criss-crossing diagonals deliver mate to a king obstructed by friendly pieces, usually a rook and a pawn. } 1. Ba6#! { Congratulations! } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Balestra Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Balestra Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/8PbWmb3z"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "4k3/8/5Q2/8/8/5B2/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "03:42:07"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ A balestra mate is similar to the "Boden's Mate", but instead of 2 bishops, its a Queen and Bishop and there are no obstructing pieces. } 1. Bc6# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Arabian Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Arabian Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/drW5YACS"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "7k/R7/5N2/8/8/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "04:04:23"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ In the Arabian Mate, the knight and the rook team up to trap the opposing king on a corner of the board. The rook sits on a square adjacent to the king both to prevent escape along the diagonal and to deliver checkmate while the knight sits two squares away diagonally from the king to prevent escape on the square next to the king and to protect the rook. } 1. Rh7# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Corner Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Corner Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/cXkd8rkw"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "7k/7p/8/6N1/8/8/8/6RK w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "04:05:45"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Corner Mate works by confining the king to the corner using a rook or queen and using a knight to engage the checkmate. } 1. Nf7# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Corner Mate 2 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Corner Mate 2 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/yQTMaHSa"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "5rk1/3Q1p2/6p1/P5r1/R1q1n3/7B/7P/5R1K b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "04:11:59"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Corner mate time! } 1... Qxf1+!! { Boom, removal of defender } 2. Bxf1 Nf2# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Morphy's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Morphy's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/OQ2yA6gh"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "3B3k/5p1p/8/8/6R1/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "04:13:26"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Morphy's Mate is named after Paul Morphy. It works by using the bishop to attack the enemy king while your rook and an enemy pawn helps to confine it. } 1. Bf6# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Opera Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Opera Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/5TgUHvnW"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "04:22:58"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Opera Mate works by attacking the king on the back rank with a rook using a bishop to protect it. A pawn or other piece other than a knight of the enemy king's is used to restrict its movement. The checkmate was named after its implementation by Paul Morphy in 1858 at a game at the Paris opera against Duke Karl of Brunswick and Count Isouard, known as the "The Opera Game".
+It is sometimes preceded by a queen sacrifice } 1. Qb8+!! { Gorgeous Q sac } (1. Qxe6+?? { And with takes black is up material }) 1... Nxb8 2. Rd8#! *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Pillsbury Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Pillsbury Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/cQOE3vQj"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "5rk1/5p1p/8/8/8/8/1B6/3K3R w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "13:32:17"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Pillsbury's Mate is named for Harry Nelson Pillsbury and is a variation of Morphy's Mate. The rook delivers checkmate while the bishop prevents the King from fleeing to the corner square. } 1. Rg1#! { Checkmate } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Damiano's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Damiano's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/OcNHzbRr"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "5rk1/6p1/6P1/8/7Q/8/8/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "13:33:56"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ A Damiano mate is a basic checkmate pattern, where a pawn "wedge" is either on the g or b files and helps a queen deliver a checkmate on the diagonally adjacent square (eg g6 h7) } 1. Qh7# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Damiano's Mate 2 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Damiano's Mate 2 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/YkIW1LU9"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "13:39:51"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ This is a very interesting position, where the pawn wedge for black had come a few moves ago with Ng3+! hxg3 hxg3. Now find a way to bring the queen to h2 } { [%csl Bf2,Bh1,Bh2,Ya1,Yf1,Ye1][%cal Bg3f2,Bg3h2,Bh8h1] } 1... Rh1+! { Sacrificing a rook! } 2. Kxh1 Rh8+! { And now the pattern is easy } 3. Kg1 Rh1+! 4. Kxh1 Qh8+ 5. Kg1 Qh2# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Lolli's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Lolli's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/yLLS8guU"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "5rk1/5p2/5PpQ/8/8/8/8/2K5 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "13:59:11"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Lolli's Mate involves infiltrating Black's fianchetto position using both a pawn and queen. The queen often gets to the h6 square by means of sacrifices on the h-file. It is named after Giambattista Lolli. } 1. Qg7# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Anderssen's Mate  📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Anderssen's Mate  📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/aLe2vH9r"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "6k1/6P1/5K1R/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:00:31"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ In Anderssen's mate, named for Adolf Anderssen, the rook or queen is supported by a diagonally-attacking piece such as a pawn or bishop as it checkmates the opposing king along the eighth rank. } 1. Rh8# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Dovetail Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Dovetail Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/pPuTH246"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1r6/1k6/5Q2/3P4/r7/8/8/5K2 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:01:21"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Black for a matter of fact is equal, but now he does } 1... Ra7?? { In the Dovetail Mate, the mating queen is one square diagonally from the mated king which escape is blocked by two of its own color pieces(which are not a night) . } 2. Qc6# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Cozio's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Cozio's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/nMquxozz"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "8/8/1Q6/8/6pk/5q2/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:04:25"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Is a fascinating study by Carlo Cozio which was published in 1766, it is like an upside down, mirror version of the Dovetail Mate. } 1. Qh6+! { Run } 1... Kg3 2. Qh2# { And this becomes the "Dovetails Mate" but in a different area! } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Swallow Tail's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Swallow Tail's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/mi0DW52Z"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "3r1r2/4k3/R7/3Q4/8/8/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:09:40"]
+[Orientation "white"]
+
+{ This is like the Epaulette mate (see chapter 31) but the king came forward and you have another piece to checkmate. } 1. Qe6# (1. Re6+ { .... }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Epaulette Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Epaulette Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/za0O9xXV"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "3rkr2/8/8/3Q4/8/8/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:10:55"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Epaulette Mate is a checkmate where two parallel retreat squares for a checked king are occupied by its own pieces, preventing its escape. } 1. Qe6# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Pawn Mate / David And Goliath Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Pawn Mate / David And Goliath Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/oiMqDj9T"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1rq1nrk1/5p1p/5PpQ/8/6N1/8/1B6/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:12:47"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Although the Pawn Mate can take many forms, it is generally characterized as a mate in which a pawn is the final attacking piece and where enemy pawns are nearby. The Pawn Mate is sometimes also called the David and Goliath Mate, named after the biblical account of David and Goliath as the underdog (pawn/David) checkmates/beats the stronger piece/person (the king / Goliath } 1. Qg7+!! { Idea: We need the pawn!! } 1... Nxg7 2. Nh6+! Kh8 3. fxg7# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Suffocation Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Suffocation Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/CuyX8RPQ"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "r4rk1/5p1p/8/3N4/8/8/1B6/6K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:16:28"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Suffocation Mate works by using the knight to attack the enemy king and the bishop to confine the king's escape routes. } 1. Ne7#! { Congratulations } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Greco's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Greco's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/JJ2xEhOw"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "r4r1k/ppn1NBpp/4b3/4P3/3p1R2/1P6/P1P3PP/R5K1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:19:22"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Greco's Mate is named after the famous Italian checkmate cataloguer Gioachino Greco. It works by using the bishop to contain the black king by use of the black g-pawn and subsequently using the queen or a rook to checkmate the king by moving it to the edge of the board. } 1. Ng6+! { Night sac } 1... hxg6 2. Rh4# { [%csl Bg8][%cal Bf7g8,Bh8g8] } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Max Lange Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Max Lange Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/2NsS1wT7"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "7k/6p1/7q/3B4/8/8/8/1K2Q3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:21:48"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Max Lange's Mate is named after German chess player and problem composer Max Lange. It works by using the bishop and queen in combination to checkmate the king. } 1. Qe8+ Kh7 2. Bg8+! Kh8 3. Bf7+! { Now bishop controls g6 } 3... Kh7 4. Qg8# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Reti's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Reti's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/yQYWQgPt"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1bn5/1pk5/2p5/8/7B/8/8/3R3K w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:24:00"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Réti's Mate is named after Richard Réti, who delivered it in an 11-move game against Savielly Tartakower in 1910 in Vienna. It works by trapping the enemy king with four of its own pieces that are situated on flight squares and then attacking it with a bishop that is protected by a rook or queen. } 1. Bd8# (1. Bg3+?! { Ofcourse, you are winning a piece, but there is a mate in 1 }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Legal's Mate  📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Legal's Mate  📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/JKGfPEBX"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "3qkb2/5p2/3p4/4n3/2B1P1b1/2N2N2/5P2/3QK3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:27:19"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Legal’s mate is preceded by a knight capture, ignoring the relative pin and thus sacrificing the queen who is still on her starting square. If the sacrifice is accepted, 2 or 3 minor pieces work together to checkmate the king. Make sure the knight capture is a solid move even if your opponent does not accept the sacrifice! } 1. Nxe5!! { Trying the Legals Mate trap } (1. Qd5?? { Nxf3 and the issue for you is, its a check! }) (1. Be2? { Too passive. }) 1... Bxd1?? 2. Bxf7+! Ke7 3. Nd5#! { BRUTAL
+In Legal’s mate, in most cases a knight delivers checkmate to the king, while other minor pieces (usually the other knight and a bishop) block all escape squares with the help of the opponent's pieces.
+Legal’s mate is an opening trap, named after the French chess player François Antoine de Kermur Sire de Legal (1702–1792) . } { [%csl Bf6,Be7,Be6,Be8,Bd7,Bf7][%cal Bd5f6,Bd5e7,Bf7e6,Bf7e8,Be5d7,Be5f7] } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Fool's Mate 📚"]
+[Date "2024.10.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "A00"]
+[Opening "Barnes Opening: Fool's Mate"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Fool's Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/drkJuf0K"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.02"]
+[UTCTime "14:29:25"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+1. f3? { [%cal Be7e5] } 1... e5 2. g4?? { FIND MATE IN 1 } 2... Qh4# { In Fool’s mate, a queen or a bishop delivers checkmate. All flight squares are occupied by friendly pieces.
+The original Fool's mate, also known as two-move checkmate, is the quickest possible checkmate in chess. } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Vukovic Mate 📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Vukovic Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/fm65njYw"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "4k3/R7/4N3/4r3/8/B7/8/5K2 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "04:33:58"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ In the Vukovic Mate, a rook and knight team up to mate the king on the edge of the board. The rook delivers mate while supported by a third piece, and the knight is used to block the king's escape squares. } 1. Re7#! (1. Ra8+? { This is a good thinking process, giving a check, but the king can run to d7/f7. }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Vukovic Mate 2 📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Vukovic Mate 2 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/YQDhkz14"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "8/8/R7/7p/6n1/6k1/3r4/5K2 b - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "04:37:54"]
+[Orientation "black"]
+[ChapterMode "gamebook"]
+
+{ Mate in 3! } 1... Nh2+! { Is the correct move, idea being that the night is too far away on g4 (as it is a short ranged piece) , so we need to maneuver it in such a way that we give checks, as well as improve the night and then checkmate. } (1... Ne3+? { Is a candidate, but the king escapes easily after Ke1 }) (1... Rd1+? { Ke2 and the king is running. }) 2. Ke1 { Is the only move.
+Have you calculated Kg1 as well?
+If you thought Kg1,Nf3+,Kf1,Rf2# you are correct (as you got mate congrats) but there is a faster checkmate. Click the hint box to find out! } 2... Nf3+! { Now the night is successfully remaneuvered. } 3. Kf1 Rf2# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Kill Box Mate 📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Kill Box Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/FjiNB3TT"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "2kr4/5ppp/1Q6/5q2/6r1/8/5PPP/3R1RK1 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "04:43:55"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ The Kill Box Mate occurs when a rook is next to the enemy king and supported by a queen that also blocks the king's escape squares. The rook and the queen catch the enemy king in a 3 by 3 "kill box". } 1. Rxd8#! (1. Rc1+! { If you got this, you are too creative, there is a mate in 1. (I will acknowledge that you found a mate.) }) (1. Qc6+! { Ok, this is checkmate but find a faster way! }) (1. Qc5+?? { Dont blunder your queen! Qxc5 }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Triangle Mate 📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Triangle Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/RIuT4Cxo"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "8/3p4/3k4/2R3Q1/8/8/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "04:50:33"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ A Triangle Mate is delivered by a queen attacking an enemy king, while it is supported by a rook. The queen and rook are one square away from the enemy king. They are on the same rank or file, separated by one square, with the enemy king being between them one square away, forming a triangle. The king must be restricted from escaping to the middle square behind it away from the queen and rook, by the edge of the board, a piece blocking it, or by controlling that square with a third piece. } 1. Qe5# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Damiano Bishop Mate  📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Damiano Bishop Mate  📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/tsdCym3J"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1rq2r1k/5pp1/7p/8/8/8/1B1Q4/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "05:00:52"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Sometimes, Damiano’s bishop mate is preceded by a queen check. The opponent can't take the queen due to a pin with the bishop. } 1. Qxh6+! { Because the pawn cant capture because its pinned by a bishop which is also pinned! } 1... Kg8 2. Qxg7# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Double Night Mate  📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Double Night Mate  📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/nXlqT6QX"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1qr2bk1/6nr/8/4N3/6N1/8/1B6/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "05:11:29"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ A double night checkmate is a fascinating checkmate with checks from the nights, and the king is surrounded by friendly (its own pieces) } 1. Nf6+! { idea: make the king run } 1... Kh8 2. Nf7#! (2. Ng6#! { also wins }) *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Double Bishop Mate 📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Double Bishop Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/RfbvmsCp"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "1r5k/7p/3q4/3B4/7Q/4b3/1P3B2/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "12:31:14"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Sometimes, Double bishops mate is preceded by a queen sacrifice to lure the opponent’s bishop/queen on another square along the same diagonal of his own bishop } 1. Qd4+!! Bxd4 2. Bxd4+ Qe5 3. Bxe5# *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 📚 Blackburne Mate 📚"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "📚 Blackburne Mate 📚"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/vVn5PEaY"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[FEN "r4rk1/pb1qbp2/1p2p1p1/6Np/3B4/3B4/PPP4Q/1K6 w - - 0 1"]
+[SetUp "1"]
+[UTCDate "2024.10.03"]
+[UTCTime "05:36:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Often, Blackburne’s mate is preceded by a queen sacrifice on h4 or h5, to open up a diagonal for a bishop. If the sacrifice is accepted, Blackburne’s mate will be the result. If the sacrifice is not accepted, the king will usually get checkmated in less spectacular way.
+This is a spectacular position, All the best in solving it. } 1. Qxh5!! { The idea is that we are threatening 2 mates at once! Qh8 and Qh7! } 1... gxh5 { PUZZLE : Did you calculate Bxg5 and Qxd4 as well? } 2. Bh7#! { Another brutal checkmate, this pattern is very similar to the "Legals Mate" and "Bodens Mate" } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): ❓❓ How many points did you get? ❓❓"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "❓❓ How many points did you get? ❓❓"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/BxRP6kTB"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.03"]
+[UTCTime "05:53:12"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ If you got 84 points: Great job! Check my next studies which will come out on 8th June 2025 and 2nd January 2025 (as I have an important tournament on 1st January)
+If you got 65-83 points: You are doing very well! Take a break of a day, and come back to these positions to try to get them correct!
+If you got 42-64 points: Dont give up! Your are doing a decent job! Try to do puzzles on Lichess and come back to these puzzles and try to become better!
+If you got 30-41 points: I would recommended you to increase playing games and solving puzzles, come back after a week to get full!
+If you got below 30: You are not great in tactics, and these might be complex for you, so try solving a lot of puzzles and play more games (around 20 games and 50 puzzles) and come back to this study in a month or whenever you think you are ready! } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): 🚀 Improvement 🚀"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "🚀 Improvement 🚀"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/YkJC8g52"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.03"]
+[UTCTime "06:01:53"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Check out Lichess studies
+SIMPLE PIECE CHECKMATES
+https://lichess.org/practice/checkmates/piece-checkmates-i/BJy6fEDf
+CHALLENGING CHECKMATES
+https://lichess.org/practice/checkmates/piece-checkmates-ii/Rg2cMBZ6
+CHECKMATE PATTERS 1 (I would highly recommended to see these as they contain many positions for each checkmate)
+https://lichess.org/practice/checkmates/checkmatepatternsi/fE4k21MW
+CHECKMATE PATTERNS 2
+https://lichess.org/practice/checkmates/checkmate-patterns-ii/8yadFPpU
+CHECKMATE PATTERNS 3
+https://lichess.org/practice/checkmates/checkmate-patterns-iii/PDkQDt6u
+CHECKMATE PATTERNS 4
+https://lichess.org/practice/checkmates/checkmate-patterns-iv/96Lij7wH
+If you are an intermediate (1600-2000) and you need help in Night+Bishop Checkmate view Lichess Study
+https://lichess.org/practice/checkmates/knight--bishop-mate/ByhlXnmM/D23EYigW } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): ❤️ Thank you! ❤️Also please drop a like!"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "❤️ Thank you! ❤️Also please drop a like!"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/P5gvpwg7"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.03"]
+[UTCTime "05:54:32"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+{ Thank you for visiting this study! Please drop a like ❤️
+And if you have any questions in the positions please DM me in my inbox! } *
+
+
+[Event "Basic Checkmate Patterns (Rating Level 400-1400): Before Leaving, Write Down Your Points in the chatbox! ⬇️⬇️⬇️"]
+[Date "2024.10.03"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "Basic Checkmate Patterns (Rating Level 400-1400)"]
+[ChapterName "Before Leaving, Write Down Your Points in the chatbox! ⬇️⬇️⬇️"]
+[ChapterURL "https://lichess.org/study/8P6I2GuM/zhiQNTE5"]
+[Annotator "https://lichess.org/@/ILikeEatingChips"]
+[UTCDate "2024.10.03"]
+[UTCTime "06:10:19"]
+[Orientation "white"]
+[ChapterMode "gamebook"]
+
+ *
+
+

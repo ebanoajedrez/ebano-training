@@ -3,6 +3,37 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.1 — 8 de diciembre de 2026 · Quién entrena desde el primer minuto y los estudios buenos
+
+**Las dos ventanas de la primera vez**
+- Al instalar: sale la ventana de **preparación** que baja Maia, la red de análisis y los ejercicios
+  (ya estaba; ahora es la primera parada obligatoria).
+- Después, cuando ya hay datos, sale **«¿Quién va a entrenar?»**: nombre y apellidos y **FIDE ID**
+  (opcional). Si pones el FIDE, la app busca la ficha, guarda los tres Elo y pone el **EBANELO en tu
+  Elo** (si todavía no habías hecho nada). Probado con un FIDE real: trajo nombre y 2073/2028/2028.
+
+**Aprende con los estudios del club**
+- Se sustituyen los 7 packs antiguos por **6 estudios de Lichess** (175 capítulos) elegidos para
+  canterano de ~1500:
+  | Pack | Capítulos |
+  |---|---|
+  | Principios de apertura | 11 |
+  | Cómo jugar la apertura de ajedrez (con tests) | 53 |
+  | 15 Finales de PEONES | 22 |
+  | Finales de peones — casillas críticas/oposición | 17 |
+  | Rook Endgames: Philidor y Lucena | 14 |
+  | Basic Checkmate Patterns (400-1400) | 49 |
+- **Capítulos interactivos**: los que en Lichess son `gamebook`/`play` se abren en modo práctica: juegas
+  tú las jugadas de tu bando y la app contesta con la línea del estudio; si te equivocas te lo dice y
+  vuelves a la posición.
+
+**Lo que no se pudo traer**
+- Tres de los estudios que pediste (**10 Estrategias** `BH77hfeU`, **Finales de Torres interactivo**
+  `ODogHzJ4` y **Patrones de mate típicos** `V3QYACxP`) son privados: la exportación pública devuelve
+  la página de bloqueo de Lichess, no el PGN. Se han puesto equivalentes públicos (Philidor/Lucena y
+  Basic Checkmate Patterns). Para tener los originales hay que exportarlos desde tu cuenta y pasarlos
+  como PGN propio.
+
 ## 0.62.0 — 8 de diciembre de 2026 · El análisis evalúa solo al alumno
 
 **Solo se analiza al alumno**
