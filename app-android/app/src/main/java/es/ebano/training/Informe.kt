@@ -24,7 +24,8 @@ object Informe {
         val resultado = cabeceras["Result"] ?: "*"
         val gano = (resultado == "1-0" && jugador == Side.WHITE) || (resultado == "0-1" && jugador == Side.BLACK)
 
-        val peores = mios.sortedByDescending { it.pierde }.filter { it.pierde >= 5 }.take(3)
+        // a partir de medio peón perdido, para que la lista no llene de ruido
+        val peores = mios.sortedByDescending { it.pierde }.filter { it.pierde >= 50 }.take(3)
         val buenas = mios.count { it.clasificacion == "buena" }
         val brillantes = mios.count { it.clasificacion == "brillante" }
         val grandes = mios.count { it.clasificacion == "gran jugada" }
@@ -71,8 +72,9 @@ object Informe {
                     "### ${j.numero}${if (j.color == Side.WHITE) "." else "..."} $jugada$marca · ${j.clasificacion}"
                 )
                 sb.appendLine()
-                sb.appendLine("La probabilidad de ganar cayó ${j.pierde.toInt()} puntos " +
-                    "(de ${j.ganAntes.toInt()} % a ${j.ganDespues.toInt()} %).")
+                // en peones, como se dice en el club: +3,2 o −1,5, no tanto por ciento
+                sb.appendLine("De ${formatear(j.cpAntes)} a ${formatear(j.cpDespues)} " +
+                    "(se pierden ${String.format("%.1f", j.pierde / 100.0)} peones).")
                 if (j.mejor != null && j.mejor != j.san && j.detalle.isEmpty()) {
                     sb.appendLine("Lo que pedía la posición era **${Simbolos.san(j.mejor, j.color == Side.BLACK)}**.")
                 }

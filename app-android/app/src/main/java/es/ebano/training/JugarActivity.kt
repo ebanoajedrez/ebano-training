@@ -344,7 +344,19 @@ class JugarActivity : Activity() {
             android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
             android.view.ViewGroup.LayoutParams.WRAP_CONTENT
         )
-        dialogo?.window?.setGravity(android.view.Gravity.CENTER)
+        // sobre el centro del tablero, no sobre la pantalla: así no tapa los peones blancos
+        dialogo?.window?.setGravity(android.view.Gravity.TOP or android.view.Gravity.START)
+        dialogo?.window?.decorView?.post {
+            val ventana = dialogo?.window ?: return@post
+            val sitio = IntArray(2)
+            tablero.getLocationOnScreen(sitio)
+            val ancho = ventana.decorView.width
+            val alto = ventana.decorView.height
+            val atributos = ventana.attributes
+            atributos.x = sitio[0] + (tablero.width - ancho) / 2
+            atributos.y = sitio[1] + (tablero.height - alto) / 2
+            ventana.attributes = atributos
+        }
     }
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()

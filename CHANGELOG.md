@@ -3,6 +3,18 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.5 — 8 de diciembre de 2026 · Peones en el informe, marcas que no se quedan y color centrado
+
+- **El selector de color sale sobre el centro del tablero**, no sobre la pantalla: ya no tapa los peones
+  blancos de la fila 1.
+- **El informe habla en peones**, como en el club: «De +3,2 a −1,4 (se pierden 4,6 peones)» en vez de
+  «de 61 % a 22 %». La lista de momentos costosos pide al menos medio peón para no llenarse de ruido.
+- **Las marcas ya no se quedan pegadas**: la insignia solo se pinta si el tablero está exactamente en la
+  jugada analizada. Al ir atrás o adelante con los botones, o al salirse de una variante, desaparece.
+- **Marcas también en las variantes**: cuando mueves tú en el análisis y la jugada pierde material o
+  posición, se juzga con las mismas reglas y sale su símbolo sobre la casilla («En tu variante: ? se
+  pierden 1,2 peones»).
+
 ## 0.62.4 — 8 de diciembre de 2026 · Estudios del club, sin nombres de autor
 
 - **Seis estudios nuevos** con nombres del club, sacados de los que pediste (los públicos):

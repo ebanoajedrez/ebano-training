@@ -62,6 +62,13 @@ class AnalisisActivity : Activity() {
     private var mostrarMotor = false
     private var motorLibre: MotorStockfish? = null   // para evaluar las variantes que muevas tú
     private var cpLibre: Int? = null
+    private var cpAntesVariante: Int? = null
+    private var mejorAntesVariante: String? = null
+    /** Marca propuesta para la jugada de la variante que acabas de hacer. */
+    private var insigniaVariante: Pair<com.github.bhlangonijr.chesslib.Square, String>? = null
+    private var juicioPendiente: com.github.bhlangonijr.chesslib.Square? = null
+    private var ladoJuicio = Side.WHITE
+    private var numeroJuicio = 0
     private var mejorLibre: String? = null
     private var pensandoLibre = false
 
@@ -208,7 +215,15 @@ class AnalisisActivity : Activity() {
         hasta: com.github.bhlangonijr.chesslib.Square,
         corona: com.github.bhlangonijr.chesslib.Piece?
     ) {
+        // lo que valía la posición y lo que pedía el motor, antes de mover
+        cpAntesVariante = cpLibre
+        mejorAntesVariante = mejorLibre
+        insigniaVariante = null
+        juicioPendiente = null
         val nodo = partida.jugarDesdeHasta(desde, hasta, corona) ?: return
+        juicioPendiente = nodo.jugada!!.to
+        ladoJuicio = nodo.color
+        numeroJuicio = nodo.numero
         Sonidos.jugada(partida.board, nodo.san, nodo.jugada)
         cpLibre = null
         mejorLibre = null
@@ -233,6 +248,7 @@ class AnalisisActivity : Activity() {
                         // el motor da la nota desde el lado que mueve: con negras hay que girarla
                         cpLibre = if (partida.turno == Side.WHITE) ev.cp else ev.cp?.let { -it }
                         mejorLibre = ev.mejor
+                        juzgarVariante()
                         refrescar()
                     }
                 }
@@ -246,6 +262,29 @@ class AnalisisActivity : Activity() {
         }
     }
 
+    /**
+     * Juzga la jugada que acabas de hacer en la variante con las mismas reglas que el análisis y, si
+     * merece marca, la deja puesta sobre la casilla.
+     */
+    private fun juzgarVariante() {
+        val casilla = juicioPendiente ?: return
+        juicioPendiente = null
+        val antesBlancas = cpAntesVariante ?: return
+        val despuesBlancas = cpLibre ?: return
+        fun delLado(v: Int) = if (ladoJuicio == Side.WHITE) v else -v
+        val antes = delLado(antesBlancas)
+        val despues = delLado(despuesBlancas)
+        val juicio = Analisis.juzgar(
+            cpPv1 = antes, cpPv2 = null, cpDespues = despues, numero = numeroJuicio,
+            unicaLegal = false, recaptura = false, capturaColgada = false, sacrificio = false
+        )
+        if (juicio.marca.isEmpty()) return
+        insigniaVariante = casilla to juicio.marca
+        val perdida = (antes - despues).coerceAtLeast(0) / 100.0
+        comentario.text = "En tu variante: ${juicio.marca} ${juicio.clasificacion} · " +
+            String.format("se pierden %.1f peones.", perdida)
+    }
+
     /** e2e4 → jugada legal de verdad. */
     private fun movimientoUci(
         board: com.github.bhlangonijr.chesslib.Board,
@@ -254,12 +293,19 @@ class AnalisisActivity : Activity() {
         board.legalMoves().firstOrNull { it.toString() == uci }
 
     private fun refrescar() {
+        // si se sale de la variante, la marca de la variante se va con ella
+        if (!partida.enVariante) insigniaVariante = null
         // la insignia (!!, !, ??...) va sobre la casilla de la jugada, y solo en las del alumno
         val jugadasHechas = partida.profundidad
-        val actual = resultado?.jugadas?.getOrNull(jugadasHechas - 1)
-        tablero.insigniaJugada = if (actual != null && actual.esUsuario && actual.marca.isNotEmpty() &&
-            actual.destino != null
-        ) actual.destino to actual.marca else null
+        val enVariante = partida.enVariante
+        val ultimaJugada = partida.camino().lastOrNull()?.san
+        val actual = if (enVariante) null else resultado?.jugadas?.getOrNull(jugadasHechas - 1)
+        // la insignia solo vale si el tablero está justo en esa jugada del análisis
+        tablero.insigniaJugada = insigniaVariante ?: (
+            if (actual != null && actual.esUsuario && actual.marca.isNotEmpty() &&
+                actual.destino != null && actual.san == ultimaJugada
+            ) actual.destino to actual.marca else null
+            )
         tablero.invalidate()
         // si estás en una variante tuya, manda la evaluación del motor de esa posición
         if (partida.enVariante) {
