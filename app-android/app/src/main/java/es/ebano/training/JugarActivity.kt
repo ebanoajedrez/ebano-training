@@ -283,53 +283,68 @@ class JugarActivity : Activity() {
     }
 
     /**
-     * El color, como en Lichess: tres iconos en vertical (rey blanco, mitad y mitad, rey negro).
-     * El del medio echa una moneda al aire.
+     * El color, como en Lichess: una tira pequeña y translúcida con tres reyes en horizontal
+     * (blanco, mitad y mitad, negro). El del medio echa una moneda al aire.
      */
     private fun elegirColor(alElegir: (Side) -> Unit) {
-        var dialogo: AlertDialog? = null
-        val caja = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            gravity = android.view.Gravity.CENTER_HORIZONTAL
-            setPadding(dp(40), dp(18), dp(40), dp(18))
+        // fondo redondeado, oscuro y translúcido
+        val fondo = android.graphics.drawable.GradientDrawable().apply {
+            cornerRadius = dp(22).toFloat()
+            setColor(0xAA17171C.toInt())
+            setStroke(dp(1), 0x55C8A24A.toInt())
         }
-        fun opcion(glifo: String, pie: String, accion: () -> Unit) {
-            val fila = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                gravity = android.view.Gravity.CENTER_HORIZONTAL
-                setPadding(0, dp(10), 0, dp(10))
-                isClickable = true
-                setOnClickListener {
-                    dialogo?.dismiss()
-                    accion()
-                }
+        val tira = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = android.view.Gravity.CENTER_VERTICAL
+            setPadding(dp(8), dp(6), dp(8), dp(6))
+            background = fondo
+        }
+
+        var dialogo: android.app.Dialog? = null
+
+        fun celda(vista: android.view.View, accion: () -> Unit) {
+            vista.isClickable = true
+            vista.setOnClickListener {
+                dialogo?.dismiss()
+                accion()
             }
-            fila.addView(TextView(this).apply {
-                text = glifo
-                textSize = 46f
-                gravity = android.view.Gravity.CENTER
-                setTextColor(getColor(R.color.texto))
-            })
-            fila.addView(TextView(this).apply {
-                text = pie
-                textSize = 11f
-                gravity = android.view.Gravity.CENTER
-                setTextColor(getColor(R.color.texto_suave))
-            })
-            caja.addView(fila)
+            val params = LinearLayout.LayoutParams(dp(46), dp(46))
+            params.marginStart = dp(3)
+            params.marginEnd = dp(3)
+            tira.addView(vista, params)
         }
-        opcion("♔", "Blancas") { alElegir(Side.WHITE) }
-        opcion("♔♚", "Al azar") {
+
+        celda(android.widget.ImageView(this).apply {
+            setImageResource(R.drawable.piece_white_king)
+            setPadding(dp(4), dp(4), dp(4), dp(4))
+        }) { alElegir(Side.WHITE) }
+
+        celda(ReyMitadView(this)) {
             alElegir(if (Math.random() < 0.5) Side.WHITE else Side.BLACK)
         }
-        opcion("♚", "Negras") { alElegir(Side.BLACK) }
 
-        dialogo = AlertDialog.Builder(this)
-            .setTitle("¿Con qué color juegas?")
-            .setView(caja)
-            .setNegativeButton("Cancelar", null)
-            .create()
+        celda(android.widget.ImageView(this).apply {
+            setImageResource(R.drawable.piece_black_king)
+            setPadding(dp(4), dp(4), dp(4), dp(4))
+        }) { alElegir(Side.BLACK) }
+
+        // un Dialog pelado (no AlertDialog): así el ancho se ajusta a la tira
+        tira.layoutParams = android.view.ViewGroup.LayoutParams(
+            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+            android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+        )
+        dialogo = android.app.Dialog(this).apply {
+            requestWindowFeature(android.view.Window.FEATURE_NO_TITLE)
+            setContentView(tira)
+            setCanceledOnTouchOutside(true)
+        }
+        dialogo?.window?.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(0x00000000))
         dialogo?.show()
+        dialogo?.window?.setLayout(
+            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+            android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+        )
+        dialogo?.window?.setGravity(android.view.Gravity.CENTER)
     }
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()

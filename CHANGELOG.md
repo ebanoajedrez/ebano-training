@@ -3,6 +3,13 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.3 — 8 de diciembre de 2026 · El selector de color, pequeño y como Lichess
+
+- Ya no sale una ventana con título ni texto: es una **tira pequeña, redondeada y translúcida** con tres
+  reyes en horizontal (blanco, mitad blanco/negro y negro). Se toca uno y empieza; tocar fuera la cierra.
+- Los iconos son las piezas de verdad, no símbolos de texto: el rey negro sale negro con su perfil
+  blanco y el del medio está partido en dos.
+
 ## 0.62.2 — 8 de diciembre de 2026 · Configuración al empezar, estudios descargados y práctica
 
 - **Primera vez**: en lugar de rellenar campos a ciegas, se abre la **pantalla de Configuración** para
