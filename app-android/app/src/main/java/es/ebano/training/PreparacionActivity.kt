@@ -50,7 +50,8 @@ class PreparacionActivity : Activity() {
                 this,
                 progreso = { texto, hecho, total ->
                     runOnUiThread {
-                        tarea.text = "Descargando $texto"
+                        // sin el «Descargando» delante: el texto ya dice qué se está haciendo
+                        tarea.text = texto
                         if (total > 0) {
                             barra.progress = (100.0 * hecho / total).toInt()
                             detalle.text = "%d de %d MB · %d %%".format(

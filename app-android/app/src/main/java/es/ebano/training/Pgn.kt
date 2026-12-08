@@ -26,7 +26,16 @@ object Pgn {
 
     fun hoy(): String = SimpleDateFormat("yyyy.MM.dd", Locale.US).format(Date())
 
-    fun construir(partida: Partida, extra: Map<String, String> = emptyMap()): String {
+    /** NAG de cada marca, para el PGN (solo se ponen en las jugadas del alumno). */
+    private val NAG = mapOf(
+        "!!" to "$3", "!" to "$1", "!?" to "$5", "?!" to "$6", "?" to "$2", "??" to "$4"
+    )
+
+    fun construir(
+        partida: Partida,
+        extra: Map<String, String> = emptyMap(),
+        marcas: Map<Partida.Nodo, String> = emptyMap()
+    ): String {
         val h = LinkedHashMap<String, String>()
         h["Event"] = extra["Event"].orEmpty().ifBlank { "ÉbanoTraining" }
         h["Site"] = extra["Site"].orEmpty().ifBlank { "Club Ajedrez Ébano" }
@@ -47,7 +56,10 @@ object Pgn {
         h.forEach { (k, v) -> sb.append('[').append(k).append(" \"").append(v).append("\"]\n") }
         sb.append('\n')
 
-        val movetext = partida.movetext()
+        // las marcas del análisis se convierten en NAG (solo las del alumno, que vienen ya filtradas)
+        val conNag = marcas.filterValues { it.isNotEmpty() }.mapValues { (_, m) -> NAG[m] ?: "" }
+            .filterValues { it.isNotEmpty() }
+        val movetext = partida.movetext(conNag)
         val tokens = ArrayList<String>()
         if (movetext.isNotEmpty()) tokens.addAll(movetext.split(' ').filter { it.isNotEmpty() })
         tokens.add(h["Result"]!!)

@@ -219,6 +219,24 @@
             android:textColor="@color/texto"
             android:textSize="15sp" />
 
+        <Button
+            android:id="@+id/btnExportar"
+            style="@style/BotonEbano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/exportar_datos"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnImportar"
+            style="@style/BotonEbano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/importar_datos"
+            android:textSize="14sp" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

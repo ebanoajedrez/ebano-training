@@ -47,7 +47,13 @@ class MotorStockfish(ruta: String, var profundidad: Int = 12, red: String? = nul
         }
     }
 
-    data class Evaluacion(val cp: Int?, val mate: Int?, val mejor: String?)
+    data class Evaluacion(
+        val cp: Int?,
+        val mate: Int?,
+        val mejor: String?,
+        /** Segunda jugada de la línea principal (para MultiPV). */
+        val respuesta: String? = null
+    )
 
     private fun enviar(linea: String) {
         try {
@@ -111,6 +117,52 @@ class MotorStockfish(ruta: String, var profundidad: Int = 12, red: String? = nul
             throw IllegalStateException("El motor no respondió")
         }
         return Evaluacion(cp, mate, mejor)
+    }
+
+    /**
+     * Las dos mejores jugadas de una posición (MultiPV = 2): sirve para saber si la jugada del alumno
+     * era la única buena y cuánto se separa de la segunda.
+     */
+    fun evaluarMultiPv(fen: String, multiPv: Int = 2): List<Evaluacion> {
+        enviar("setoption name MultiPV value $multiPv")
+        enviar("isready")
+        esperar("readyok")
+        enviar("position fen $fen")
+        enviar("go depth $profundidad")
+        val porLinea = HashMap<Int, Evaluacion>()
+        try {
+            while (true) {
+                val linea = entrada.readLine() ?: break
+                if (linea.startsWith("bestmove")) break
+                if (!linea.startsWith("info ") || !linea.contains(" score ")) continue
+                val trozos = linea.split(" ").filter { it.isNotBlank() }
+                val indice = trozos.indexOf("multipv").let { if (it >= 0) trozos.getOrNull(it + 1)?.toIntOrNull() ?: 1 else 1 }
+                var cp: Int? = null
+                var mate: Int? = null
+                val iScore = trozos.indexOf("score")
+                if (iScore >= 0) {
+                    when (trozos.getOrNull(iScore + 1)) {
+                        "cp" -> cp = trozos.getOrNull(iScore + 2)?.toIntOrNull()
+                        "mate" -> mate = trozos.getOrNull(iScore + 2)?.toIntOrNull()
+                    }
+                }
+                val iPv = trozos.indexOf("pv")
+                val jugadas = if (iPv >= 0) trozos.drop(iPv + 1) else emptyList()
+                porLinea[indice] = Evaluacion(
+                    cp = cp,
+                    mate = mate,
+                    mejor = jugadas.firstOrNull(),
+                    respuesta = jugadas.getOrNull(1)
+                )
+            }
+        } catch (e: java.io.IOException) {
+            throw IllegalStateException("El motor se cerró durante el análisis (poca memoria libre)")
+        } finally {
+            enviar("setoption name MultiPV value 1")
+            enviar("isready")
+            esperar("readyok")
+        }
+        return (1..multiPv).mapNotNull { porLinea[it] }
     }
 
     override fun close() {

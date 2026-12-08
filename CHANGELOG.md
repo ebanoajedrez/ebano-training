@@ -3,6 +3,50 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.0 — 8 de diciembre de 2026 · El análisis evalúa solo al alumno
+
+**Solo se analiza al alumno**
+- El informe y el tablero juzgan **únicamente las jugadas del alumno**. Las de Maia, Stockfish o el
+  rival no se evalúan, no llevan marca y no entran en la precisión (antes se medía a los dos).
+- El color del alumno se detecta comparando las cabeceras White/Black con el nombre del perfil; si no
+  coincide ninguno, la app pregunta «¿Con qué color jugaste?» antes de analizar.
+- La tabla del informe pasa a una sola fila (jugadas, precisión, imprecisiones, errores y graves del
+  alumno) con la nota «Solo se analiza tu juego».
+
+**Motor**
+- `evaluarMultiPv()`: se piden las **dos mejores jugadas** de cada posición (MultiPV = 2) y se restaura
+  MultiPV a 1 al terminar.
+- **Bug de mates**: cuando había mate, `cp` se tomaba como 0 y la jugada salía como un desastre. Ahora
+  el mate se convierte en ±(10000 − jugadas×10); si tras mover hay mate o tablas se resuelve sin
+  llamar al motor.
+- **Coronación de negras** en el análisis: se devuelven piezas negras (antes siempre blancas).
+- **La mitad de tiempo**: si la jugada es una de las dos mejores, se reutiliza su evaluación en vez de
+  lanzar otra búsqueda.
+
+**Errores y aciertos nuevos**
+- Umbrales en centipeones desde el punto de vista del alumno: imprecisión 0,80-1,49 (`?!`), error
+  1,50-2,99 (`?`), error grave 3,00 o más (`??`), entrar en mate forzado o tirar una partida ganada.
+- **No se regañan** las posiciones ya decididas: muy perdida (≤ −3,50), simplificación ganando, o mate
+  largo cambiado por ventaja clara.
+- Aciertos con sentido: `!!` brillante (con sacrificio real), `!` gran jugada (remate, única que
+  sostiene o salvación) y `!?` defensa tenaz. **Nunca** por lo obvio: única jugada legal, recaptura,
+  capturar una pieza colgada o las cuatro primeras jugadas.
+
+**En pantalla**
+- **Insignia sobre la casilla**: círculo de color con `!!` (turquesa), `!` (verde), `!?` (índigo),
+  `?!` (ámbar), `?` (naranja) o `??` (rojo), con un tinte suave en la casilla, sin cortarse en los
+  bordes ni con el tablero girado.
+- Las marcas salen pegadas a la jugada en la lista y como **NAG** al exportar el PGN, solo en las del
+  alumno.
+
+**Otros**
+- **Copia de seguridad**: en Ajustes, «Exportar mis datos (.zip)» e «Importar mis datos (.zip)» con
+  perfil, progreso, ajustes, partidas guardadas y PGN de Aprende.
+- En la preparación inicial ya no pone «Descargando» delante de «Preparando los ejercicios».
+- Créditos en el repositorio (no en el APK): **Juan Febles**, monitor y responsable de la Cantera del
+  Club de Ajedrez Ébano. Las reglas del proyecto están en `REGLAS.md`.
+- **44 tests** en verde, con 11 nuevos de juicios y 3 de descarga.
+
 ## 0.61.1 — 7 de diciembre de 2026 · Limpieza del repositorio y catálogo automático
 
 - **Capturas en .webp y a la mitad de tamaño**: 13 MB → 2,5 MB. Las 12 más recientes se quedan en

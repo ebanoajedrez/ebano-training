@@ -18,13 +18,17 @@ object Informe {
         val graves = mios.filter { it.clasificacion == "error grave" }
         val rival = if (jugador == Side.WHITE) negras else blancas
         val yo = if (jugador == Side.WHITE) blancas else negras
-        val miPrecision = if (jugador == Side.WHITE) r.precisionBlancas else r.precisionNegras
-        val suPrecision = if (jugador == Side.WHITE) r.precisionNegras else r.precisionBlancas
+        // solo se analiza al alumno: la precisión del rival no existe (no se evalúa)
+        val miPrecision = r.precisionUsuario
+        val suPrecision = 0.0
         val resultado = cabeceras["Result"] ?: "*"
         val gano = (resultado == "1-0" && jugador == Side.WHITE) || (resultado == "0-1" && jugador == Side.BLACK)
 
         val peores = mios.sortedByDescending { it.pierde }.filter { it.pierde >= 5 }.take(3)
         val buenas = mios.count { it.clasificacion == "buena" }
+        val brillantes = mios.count { it.clasificacion == "brillante" }
+        val grandes = mios.count { it.clasificacion == "gran jugada" }
+        val tenaces = mios.count { it.clasificacion == "defensa tenaz" }
 
         val sb = StringBuilder()
         sb.appendLine("# Informe: $blancas – $negras")
@@ -34,19 +38,26 @@ object Informe {
         sb.appendLine()
         sb.appendLine("## Cómo fue, en una frase")
         sb.appendLine()
-        sb.appendLine(cuandoGano(yo, miPrecision, suPrecision, graves, gano))
+        sb.appendLine(cuandoGano(yo, miPrecision, graves, gano))
         sb.appendLine()
         sb.appendLine("## Los números")
         sb.appendLine()
-        sb.appendLine("| | Jugadas | Precisión | Errores | Graves |")
+        val imprecisiones = mios.count { it.clasificacion == "imprecisión" }
+        sb.appendLine("| Jugadas | Precisión | Imprecisiones | Errores | Graves |")
         sb.appendLine("|---|---|---|---|---|")
-        sb.appendLine("| $yo (tú) | ${mios.size} | ${miPrecision.toInt()} % | ${errores.size} | ${graves.size} |")
-        sb.appendLine("| $rival | ${suyos.size} | ${suPrecision.toInt()} % | " +
-            "${suyos.count { it.clasificacion == "error" || it.clasificacion == "error grave" }} | " +
-            "${suyos.count { it.clasificacion == "error grave" }} |")
+        sb.appendLine("| ${mios.size} | ${miPrecision.toInt()} % | $imprecisiones | ${errores.size} | ${graves.size} |")
         sb.appendLine()
+        sb.appendLine("*Solo se analiza tu juego: las jugadas de $rival no se evalúan.*")
         sb.appendLine("*Precisión con la fórmula de Lichess, para que los números te suenen.*")
         sb.appendLine()
+        if (brillantes + grandes + tenaces > 0) {
+            sb.appendLine("**Aciertos:** " + listOfNotNull(
+                if (brillantes > 0) "$brillantes brillante(s) !!" else null,
+                if (grandes > 0) "$grandes gran(des) jugada(s) !" else null,
+                if (tenaces > 0) "$tenaces defensa(s) tenaz(es) !?" else null
+            ).joinToString(" · "))
+            sb.appendLine()
+        }
 
         sb.appendLine("## Los momentos que más costaron")
         sb.appendLine()
@@ -101,15 +112,19 @@ object Informe {
         return sb.toString()
     }
 
-    private fun cuandoGano(yo: String, miPrecision: Double, suPrecision: Double,
-                           graves: List<Analisis.Eval>, gano: Boolean): String = when {
+    private fun cuandoGano(
+        yo: String,
+        miPrecision: Double,
+        graves: List<Analisis.Eval>,
+        gano: Boolean
+    ): String = when {
         graves.isNotEmpty() ->
             "La partida se decidió en la jugada ${graves.first().numero}: un error grave cambió el signo. " +
-                "Precisión ${miPrecision.toInt()} % frente a ${suPrecision.toInt()} %."
+                "Tu precisión fue del ${miPrecision.toInt()} %."
         gano -> "Partida controlada: ${miPrecision.toInt()} % de precisión y ningún error grave."
-        miPrecision >= suPrecision ->
-            "Jugaste mejor de lo que dice el resultado (${miPrecision.toInt()} % frente a " +
-                "${suPrecision.toInt()} %), pero se escapó por detalles."
+        miPrecision >= 70 ->
+            "Jugaste con un ${miPrecision.toInt()} % de precisión y sin errores graves: se escapó por " +
+                "detalles, no por el juego."
         else -> "Partida igualada que se escapó: ${miPrecision.toInt()} % de precisión y un error de más " +
             "en los momentos que no admitían uno."
     }

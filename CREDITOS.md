@@ -5,6 +5,8 @@
 **Club de Ajedrez Ébano** (Tenerife), a través de su monitor de ajedrez: la idea, las decisiones, las
 pruebas en el emulador y la corrección del rumbo. El club presta su nombre y su escudo.
 
+**Autor**: Juan Febles, monitor y responsable de la Cantera del Club de Ajedrez Ébano (Tenerife).
+
 **Desarrollo asistido por IA**: [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous
 Research) con el modelo **DeepSeek Flash**, que escribe el código, compila, prueba en el emulador y
 saca capturas a partir de lo que se le pide en castellano. Sin un agente así esto no existiría: el

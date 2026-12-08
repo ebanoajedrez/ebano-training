@@ -28,6 +28,35 @@ class AnalisisActivity : Activity() {
     private var resultado: Analisis.Resultado? = null
     private var informe = ""
     private var jugador = Side.WHITE
+    private var bandoPreguntado = false
+
+    /**
+     * El color del alumno mirando las cabeceras: si su nombre está en White o en Black. Null si no se
+     * puede saber (entonces se pregunta antes de analizar).
+     */
+    /** Las marcas del informe, atadas a cada nodo de la línea principal. */
+    private fun marcasPorNodo(): Map<Partida.Nodo, String> {
+        val r = resultado ?: return emptyMap()
+        val salida = LinkedHashMap<Partida.Nodo, String>()
+        partida.lineaPrincipal.zip(r.jugadas).forEach { (nodo, eval) ->
+            if (eval.esUsuario && eval.marca.isNotEmpty()) salida[nodo] = eval.marca
+        }
+        return salida
+    }
+
+    private fun detectarBando(cab: Map<String, String>): Side? {
+        val yo = Perfil.leer(this).nombre.trim().lowercase()
+        if (yo.isBlank()) return null
+        val blancas = cab["White"].orEmpty().lowercase()
+        val negras = cab["Black"].orEmpty().lowercase()
+        val enBlancas = blancas.contains(yo)
+        val enNegras = negras.contains(yo)
+        return when {
+            enBlancas && !enNegras -> Side.WHITE
+            enNegras && !enBlancas -> Side.BLACK
+            else -> null
+        }
+    }
     private var cabeceras = LinkedHashMap<String, String>()
     private var rutaMotor = ""
     private var mostrarMotor = false
@@ -108,8 +137,32 @@ class AnalisisActivity : Activity() {
                     runOnUiThread { progreso.text = "La partida no tiene jugadas" }
                     return@execute
                 }
+                // sin pista del intent, el bando sale de las cabeceras; si no, se pregunta
+                if (intent.getStringExtra("jugador") == null && !bandoPreguntado) {
+                    val detectado = detectarBando(cabeceras)
+                    if (detectado == null) {
+                        runOnUiThread {
+                            progreso.text = "¿Con qué color jugaste?"
+                            android.app.AlertDialog.Builder(this)
+                                .setTitle("¿Con qué color jugaste?")
+                                .setPositiveButton("Blancas") { _, _ ->
+                                    jugador = Side.WHITE
+                                    analizar(pgn)
+                                }
+                                .setNegativeButton("Negras") { _, _ ->
+                                    jugador = Side.BLACK
+                                    analizar(pgn)
+                                }
+                                .setCancelable(false)
+                                .show()
+                            bandoPreguntado = true
+                        }
+                        return@execute
+                    }
+                    jugador = detectado
+                }
                 MotorStockfish(rutaMotor, 12, Modelos.red(this)?.absolutePath).use { motor ->
-                    val r = Analisis(nueva, motor).ejecutar { hechas, total ->
+                    val r = Analisis(nueva, motor, jugador).ejecutar { hechas, total ->
                         runOnUiThread { progreso.text = "Analizando $hechas de $total…" }
                     }
                     val texto = Informe.markdown(r, cabeceras, jugador)
@@ -201,6 +254,12 @@ class AnalisisActivity : Activity() {
         board.legalMoves().firstOrNull { it.toString() == uci }
 
     private fun refrescar() {
+        // la insignia (!!, !, ??...) va sobre la casilla de la jugada, y solo en las del alumno
+        val jugadasHechas = partida.profundidad
+        val actual = resultado?.jugadas?.getOrNull(jugadasHechas - 1)
+        tablero.insigniaJugada = if (actual != null && actual.esUsuario && actual.marca.isNotEmpty() &&
+            actual.destino != null
+        ) actual.destino to actual.marca else null
         tablero.invalidate()
         // si estás en una variante tuya, manda la evaluación del motor de esa posición
         if (partida.enVariante) {
@@ -209,7 +268,7 @@ class AnalisisActivity : Activity() {
             if (mejor != null) tablero.mostrarFlecha(mejor.from, mejor.to)
             barra.cp = cpLibre ?: 0
             valor.text = cpLibre?.let { evalTexto(it) } ?: "…"
-            lista.text = ListaJugadas.construir(partida)
+            lista.text = ListaJugadas.construir(partida, marcasPorNodo())
             progreso.text = "Variante · jugada ${partida.profundidad}" +
                 if (pensandoLibre) " · Stockfish mirando…" else ""
             comentario.text = buildString {
@@ -245,7 +304,7 @@ class AnalisisActivity : Activity() {
         val mate = r.jugadas.getOrNull(k - 1)?.mate
         barra.cp = cp
         valor.text = evalTexto(cp, mate)
-        lista.text = ListaJugadas.construir(partida)
+        lista.text = ListaJugadas.construir(partida, marcasPorNodo())
         progreso.text = "Jugada $k de $total · usa los momentos para ir a lo importante"
 
         comentario.text = when {

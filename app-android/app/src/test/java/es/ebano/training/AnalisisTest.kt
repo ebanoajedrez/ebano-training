@@ -27,11 +27,14 @@ class AnalisisTest {
         ).forEach { (d, h) -> p.jugarDesdeHasta(d, h) }
 
         MotorStockfish(motorEscritorio.absolutePath, 8).use { motor ->
-            val r = Analisis(p, motor).ejecutar()
+            val r = Analisis(p, motor, Side.WHITE).ejecutar()
             assertEquals(6, r.jugadas.size)
-            assertTrue("precisión blanca ${r.precisionBlancas}", r.precisionBlancas in 40.0..100.0)
-            assertTrue("precisión negra ${r.precisionNegras}", r.precisionNegras in 40.0..100.0)
+            // solo se evalúa al alumno: las jugadas de las negras no llevan nota ni marca
+            assertTrue("precisión del alumno ${r.precisionUsuario}", r.precisionUsuario in 40.0..100.0)
             assertEquals(Side.WHITE, r.jugadas.first().color)
+            assertTrue(r.jugadas.first { it.color == Side.BLACK }.esUsuario == false)
+            assertTrue(r.jugadas.filter { !it.esUsuario }.all { it.marca.isEmpty() && it.clasificacion.isEmpty() })
+            assertEquals(0.0, r.precisionNegras, 0.001)
 
             val texto = Informe.markdown(
                 r,
@@ -50,8 +53,9 @@ class AnalisisTest {
         assertTrue(Analisis.ganancia(-300) < 30.0)
         assertTrue(Analisis.precision(0.0) > 99.0)
         assertTrue(Analisis.precision(30.0) < 30.0)
-        assertEquals("error grave", Analisis.clasificar(25.0))
-        assertEquals("buena", Analisis.clasificar(1.0))
+        // los umbrales nuevos, en centipeones y desde el punto de vista del alumno
+        assertEquals("error grave", Analisis.juzgar(300, 300, 0, 12, false, false, false, false).clasificacion)
+        assertEquals("buena", Analisis.juzgar(300, 300, 295, 12, false, false, false, false).clasificacion)
     }
 
     @Test

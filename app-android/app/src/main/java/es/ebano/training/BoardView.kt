@@ -46,6 +46,13 @@ class BoardView @JvmOverloads constructor(
     /** La coronación en el tablero, como en Lichess: cuatro piezas encima de la columna de destino. */
     data class Promocion(val desde: Square, val hasta: Square, val lado: com.github.bhlangonijr.chesslib.Side)
 
+    /** Insignia de la jugada del alumno: casilla de destino y marca (!!, !, !?, ?!, ?, ??) . */
+    var insigniaJugada: Pair<Square, String>? = null
+        set(valor) {
+            field = valor
+            invalidate()
+        }
+
     var promocion: Promocion? = null
         set(valor) {
             field = valor
@@ -215,6 +222,43 @@ class BoardView @JvmOverloads constructor(
                 d.bounds = caja
                 d.draw(canvas)
             }
+        }
+
+        // insignia de la jugada del alumno, en la esquina de la casilla de destino
+        insigniaJugada?.let { (casilla, marca) ->
+            val c = centro(casilla, celda)
+            val color = when (marca) {
+                "!!" -> 0xFF1BACA6
+                "!" -> 0xFF2E7D32
+                "!?" -> 0xFF5C6BC0
+                "?!" -> 0xFFE6A100
+                "?" -> 0xFFEF6C00
+                else -> 0xFFC62828
+            }.toInt()
+            // tinte suave en toda la casilla
+            pMarca.color = conAlfa(color, 0.20f)
+            canvas.drawRect(
+                c.x - celda / 2, c.y - celda / 2, c.x + celda / 2, c.y + celda / 2, pMarca
+            )
+            // el círculo, dentro de los bordes: nunca se sale del tablero
+            val radio = celda * 0.19f
+            val bx = (c.x + celda / 2 - radio).coerceIn(radio, lado - radio)
+            val by = (c.y - celda / 2 + radio).coerceIn(radio, lado - radio)
+            pBorde.color = color
+            pBorde.style = Paint.Style.FILL
+            canvas.drawCircle(bx, by, radio, pBorde)
+            pBorde.color = 0xFFFFFFFF.toInt()
+            pBorde.style = Paint.Style.STROKE
+            pBorde.strokeWidth = celda * 0.025f
+            canvas.drawCircle(bx, by, radio, pBorde)
+            pBorde.style = Paint.Style.FILL
+            pTexto.color = 0xFFFFFFFF.toInt()
+            pTexto.textAlign = Paint.Align.CENTER
+            pTexto.textSize = radio * 1.5f
+            pTexto.isFakeBoldText = true
+            canvas.drawText(marca, bx, by + radio * 0.5f, pTexto)
+            pTexto.isFakeBoldText = false
+            pTexto.textAlign = Paint.Align.LEFT
         }
 
         // coronación: los cuatro círculos con la pieza, encima de la columna de destino

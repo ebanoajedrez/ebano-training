@@ -146,7 +146,14 @@ object Explicar {
         val materialAntes = material(antes, lado)
         val materialDespues = material(despues, lado)
 
-        if (clasificacion == "buena") {
+        val positivo = clasificacion == "buena" || clasificacion == "brillante" ||
+            clasificacion == "gran jugada" || clasificacion == "defensa tenaz"
+        if (positivo) {
+            when (clasificacion) {
+                "brillante" -> frases.add("Jugada brillante: lo mejor y con sacrificio.")
+                "gran jugada" -> frases.add("Gran jugada: la única que sostenía la posición.")
+                "defensa tenaz" -> frases.add("Defensa tenaz: aguantas en una posición difícil.")
+            }
             val que = queHace(antes, jugada)
             if (que.isNotEmpty()) frases.add(que.replaceFirstChar { it.uppercase() } + ".")
             if (materialDespues > materialAntes) {

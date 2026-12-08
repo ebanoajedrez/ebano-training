@@ -136,6 +136,12 @@ Los estudios que el club quiera añadir sin publicar una versión nueva van en `
 (un `.pgn` por pack). `tools/actualizar_catalogo.py` genera `catalogo-club/catalogo.json` (lo hace solo
 GitHub Actions al subir un PGN) y la app los encuentra con **Aprende → Buscar nuevos del club ↻**.
 
+## Autor
+
+**Juan Febles** — monitor y responsable de la Cantera del **Club de Ajedrez Ébano** (Tenerife).
+La app nace de su trabajo con los chavales del club: los ejercicios, los finales y la gamificación
+están pensados para lo que pasa en las clases, no para una tienda de aplicaciones.
+
 ## Licencia
 
 [GNU Affero General Public License v3.0](LICENSE). Puedes usarla, copiarla, modificarla y

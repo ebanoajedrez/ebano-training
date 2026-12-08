@@ -221,10 +221,10 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
 
     // ------------------------------------------------------------------ PGN
     /** Movetext con variantes entre paréntesis y números de jugada donde toca. */
-    fun movetext(): String {
+    fun movetext(marcas: Map<Nodo, String> = emptyMap()): String {
         val primera = raiz.hijos.firstOrNull() ?: return ""
         val sb = StringBuilder()
-        escribir(primera, sb, true, false)
+        escribir(primera, sb, true, false, marcas)
         return sb.toString().trim().replace(" )", ")")
     }
 
@@ -232,14 +232,23 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
      * Escribe una línea (la principal o una variante). Las alternativas de cada posición se
      * escriben una sola vez, como hermanos posteriores: así no se muerde la cola.
      */
-    private fun escribir(nodo: Nodo, sb: StringBuilder, inicioDeLinea: Boolean, esVariante: Boolean) {
+    private fun escribir(
+        nodo: Nodo,
+        sb: StringBuilder,
+        inicioDeLinea: Boolean,
+        esVariante: Boolean,
+        marcas: Map<Nodo, String> = emptyMap()
+    ) {
         var n: Nodo? = nodo
         var primero = inicioDeLinea
         var primeraDeVariante = esVariante
         while (n != null) {
             if (n.color == Side.WHITE) sb.append("${n.numero}. ")
             else if (primero) sb.append("${n.numero}... ")
-            sb.append(n.san).append(' ')
+            sb.append(n.san)
+            // el NAG de la jugada, si el análisis se lo puso
+            marcas[n]?.let { if (it.isNotEmpty()) sb.append(' ').append(it) }
+            sb.append(' ')
             primero = false
 
             if (!primeraDeVariante) {
@@ -247,7 +256,7 @@ class Partida(private val fenInicial: String = FEN_INICIAL) {
                 val desde = padre.hijos.indexOf(n) + 1
                 for (i in desde until padre.hijos.size) {
                     sb.append('(')
-                    escribir(padre.hijos[i], sb, true, true)
+                    escribir(padre.hijos[i], sb, true, true, marcas)
                     sb.append(") ")
                     primero = true              // tras una variante, la negra repite el número
                 }

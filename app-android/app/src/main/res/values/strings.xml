@@ -55,6 +55,8 @@
     <string name="guardar_ajustes">Guardar</string>
     <string name="aprende">Aprende</string>
     <string name="preparando">Preparando ÉbanoTraining</string>
+    <string name="exportar_datos">Exportar mis datos (.zip)</string>
+    <string name="importar_datos">Importar mis datos (.zip)</string>
     <string name="club_auto">Mirar los PGN nuevos del club al abrir Aprende (3 s como mucho)</string>
     <string name="buscar_club">Buscar nuevos del club ↻</string>
     <string name="anadir_pgn">Añadir un PGN propio</string>

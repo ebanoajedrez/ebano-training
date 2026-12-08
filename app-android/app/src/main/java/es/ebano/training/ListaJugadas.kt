@@ -19,9 +19,9 @@ class SpanJugada(val nodo: Partida.Nodo, val esActual: Boolean) : CharacterStyle
  */
 object ListaJugadas {
 
-    fun construir(partida: Partida): SpannableStringBuilder {
+    fun construir(partida: Partida, marcas: Map<Partida.Nodo, String> = emptyMap()): SpannableStringBuilder {
         val sb = SpannableStringBuilder()
-        partida.raiz.hijos.firstOrNull()?.let { escribir(partida, it, sb, true, false) }
+        partida.raiz.hijos.firstOrNull()?.let { escribir(partida, it, sb, true, false, marcas) }
         return sb
     }
 
@@ -30,7 +30,8 @@ object ListaJugadas {
         nodo: Partida.Nodo,
         sb: SpannableStringBuilder,
         inicioDeLinea: Boolean,
-        esVariante: Boolean
+        esVariante: Boolean,
+        marcas: Map<Partida.Nodo, String> = emptyMap()
     ) {
         var n: Partida.Nodo? = nodo
         var primero = inicioDeLinea
@@ -46,6 +47,8 @@ object ListaJugadas {
                 SpanJugada(n, n === partida.actual),
                 desde, sb.length, SpannableStringBuilder.SPAN_EXCLUSIVE_EXCLUSIVE
             )
+            // la marca del análisis (!!, !, ??...) va pegada a la jugada, como en Lichess
+            marcas[n]?.let { if (it.isNotEmpty()) sb.append(it) }
             sb.append(' ')
             primero = false
 
@@ -55,7 +58,7 @@ object ListaJugadas {
                 for (i in siguiente until padre.hijos.size) {
                     while (sb.isNotEmpty() && sb[sb.length - 1] == ' ') sb.delete(sb.length - 1, sb.length)
                     sb.append(" (")
-                    escribir(partida, padre.hijos[i], sb, true, true)
+                    escribir(partida, padre.hijos[i], sb, true, true, marcas)
                     while (sb.isNotEmpty() && sb[sb.length - 1] == ' ') sb.delete(sb.length - 1, sb.length)
                     sb.append(") ")
                     primero = true

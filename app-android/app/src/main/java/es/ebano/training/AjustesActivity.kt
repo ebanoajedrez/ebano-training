@@ -1,6 +1,7 @@
 package es.ebano.training
 
 import android.app.Activity
+import android.content.Intent
 import android.app.AlertDialog
 import android.os.Bundle
 import android.widget.Button
@@ -42,6 +43,8 @@ class AjustesActivity : Activity() {
         blitz = findViewById(R.id.eloBlitz)
         estadoFide = findViewById(R.id.estadoFide)
         estadoDescargas = findViewById(R.id.estadoDescargas)
+        findViewById<Button>(R.id.btnExportar).setOnClickListener { exportar() }
+        findViewById<Button>(R.id.btnImportar).setOnClickListener { importar() }
         findViewById<CheckBox>(R.id.clubAuto).isChecked =
             getSharedPreferences("ajustes", MODE_PRIVATE).getBoolean("club_auto", true)
         findViewById<CheckBox>(R.id.sonidos).isChecked =
@@ -118,6 +121,47 @@ class AjustesActivity : Activity() {
                     .setNegativeButton("Ninguno", null)
                     .show()
             }
+        }
+    }
+
+    /** Copia de seguridad: el usuario elige dónde guardar el .zip. */
+    private val CODIGO_CREAR = 41
+    private val CODIGO_ABRIR = 42
+
+    private fun exportar() {
+        val i = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "application/zip"
+            putExtra(Intent.EXTRA_TITLE, "ebanotraining-datos.zip")
+        }
+        startActivityForResult(i, CODIGO_CREAR)
+    }
+
+    private fun importar() {
+        val i = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "application/zip"
+        }
+        startActivityForResult(i, CODIGO_ABRIR)
+    }
+
+    @Deprecated("API antigua a propósito: sin AndroidX")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (resultCode != RESULT_OK) return
+        val uri = data?.data ?: return
+        try {
+            if (requestCode == CODIGO_CREAR) {
+                val n = contentResolver.openOutputStream(uri)?.use { Copia.exportar(this, it) } ?: 0
+                Toast.makeText(this, "Copia guardada ($n archivos)", Toast.LENGTH_LONG).show()
+            } else if (requestCode == CODIGO_ABRIR) {
+                val n = contentResolver.openInputStream(uri)?.use { Copia.importar(this, it) } ?: 0
+                Toast.makeText(
+                    this, "Datos importados ($n archivos). Cierra y abre la app.", Toast.LENGTH_LONG
+                ).show()
+            }
+        } catch (e: Exception) {
+            Toast.makeText(this, "No se pudo: ${e.message}", Toast.LENGTH_LONG).show()
         }
     }
 
