@@ -21,6 +21,7 @@ class EstudioActivity : Activity() {
     private var practicando = false
     private var ladoUsuario = com.github.bhlangonijr.chesslib.Side.WHITE
     private var esperado = 0
+    private var aviso: String? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -66,6 +67,12 @@ class EstudioActivity : Activity() {
     /** Pasa la posición a práctica: tú juegas tu bando y la app contesta con la línea del estudio. */
     private fun practicarDeNuevo() {
         val cap = capitulo ?: return
+        if (cap.jugadas.isEmpty()) {
+            android.widget.Toast.makeText(
+                this, "Este capítulo no tiene jugadas: es solo texto", android.widget.Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
         if (cap.interactivo) {
             // el estudio trae su propia línea interactiva: se juega desde el principio del capítulo
             partida = Partida(cap.fen)
@@ -109,14 +116,15 @@ class EstudioActivity : Activity() {
         if (nodo.san != j.san) {
             partida.atras()
             Sonidos.error()
-            comentario.text = "Esa no es la jugada del estudio. Prueba otra."
-            tablero.invalidate()
+            aviso = "Esa no es la jugada del estudio. Prueba otra."
+            refrescar()
             return
         }
         Sonidos.jugada(partida.board, nodo.san, nodo.jugada)
         esperado++
-        comentario.text = j.comentario.ifBlank { "Bien." }
+        aviso = null
         pasarTurnosDeLaApp()
+        comentario.text = j.comentario.ifBlank { "Bien: es la jugada del estudio." }
     }
 
     private fun refrescar() {
@@ -125,6 +133,10 @@ class EstudioActivity : Activity() {
         val k = partida.profundidad
         comentario.movementMethod = android.text.method.ScrollingMovementMethod.getInstance()
         comentario.scrollTo(0, 0)
+        aviso?.let { mensaje ->
+            comentario.text = mensaje + "\n\n" + cap.intro.ifBlank { "" }
+            return
+        }
         if (practicando && k == 0) {
             comentario.text = "Capítulo interactivo: juega tú las jugadas de tu bando.\n\n" +
                 cap.intro.ifBlank { "Empieza cuando quieras: mueve la pieza." }

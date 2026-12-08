@@ -3,6 +3,19 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.62.2 — 8 de diciembre de 2026 · Configuración al empezar, estudios descargados y práctica
+
+- **Primera vez**: en lugar de rellenar campos a ciegas, se abre la **pantalla de Configuración** para
+  buscar la ficha por apellidos y nombre (o por FIDE) y elegir la tuya de la lista.
+- **Aprende arranca vacío**: los estudios ya no van dentro del APK. La app mira el catálogo del club al
+  abrirse y **se descarga sola los seis** (175 capítulos). Fuera el pack de ejemplo «Mates básicos del
+  club».
+- **Botón «Practicar»** en cada capítulo: pasa la posición al tablero para jugarla. En los capítulos
+  interactivos se juega la línea del estudio (tú mueves, la app contesta); si te equivocas te lo dice y
+  vuelves atrás. Si un capítulo no tiene jugadas, avisa de que es solo texto.
+- **Selector de color como en Lichess**: tres iconos en vertical — rey blanco, dos reyes (al azar) y rey
+  negro. Se toca uno y empieza la partida.
+
 ## 0.62.1 — 8 de diciembre de 2026 · Quién entrena desde el primer minuto y los estudios buenos
 
 **Las dos ventanas de la primera vez**
