@@ -36,9 +36,37 @@ class InformeActivity : Activity() {
                 .fullScroll(android.view.View.FOCUS_UP)
         }
 
+        val grafica = findViewById<GraficaEvalView>(R.id.grafica)
+        val btnRevisar = findViewById<Button>(R.id.btnRevisar)
+        val ganancias = intent.getDoubleArrayExtra("ganancias")
+        if (ganancias != null && ganancias.size >= 2) {
+            grafica.puntos = ganancias.toList()
+            grafica.medio = intent.getIntExtra("medio", 0)
+            grafica.final = intent.getIntExtra("final", 0)
+            grafica.visibility = android.view.View.VISIBLE
+            // tocar la gráfica lleva a esa jugada del análisis
+            grafica.alTocar = { ply -> volverAPly(ply) }
+
+            val errores = intent.getIntArrayExtra("errores") ?: intArrayOf()
+            val yoBlancas = intent.getBooleanExtra("yoBlancas", true)
+            btnRevisar.text = if (yoBlancas) "Revisar mis errores (blancas)" else "Revisar mis errores (negras)"
+            btnRevisar.visibility = android.view.View.VISIBLE
+            btnRevisar.setOnClickListener {
+                if (errores.isEmpty()) {
+                    Toast.makeText(this, "No hay errores que revisar", Toast.LENGTH_SHORT).show()
+                } else volverAPly(errores.first())
+            }
+        }
+
         findViewById<Button>(R.id.btnGuardarInforme).setOnClickListener { guardar() }
         findViewById<Button>(R.id.btnCompartirInforme).setOnClickListener { compartir() }
         findViewById<Button>(R.id.btnCompartirPgn).setOnClickListener { pgnConMarcas() }
+    }
+
+    /** Cierra el informe y deja el análisis situado en esa jugada. */
+    private fun volverAPly(ply: Int) {
+        setResult(RESULT_OK, Intent().putExtra("irAPly", ply))
+        finish()
     }
 
     private fun guardar() {

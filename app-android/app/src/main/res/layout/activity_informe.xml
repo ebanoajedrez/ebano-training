@@ -15,6 +15,22 @@
         android:textSize="13sp"
         android:textStyle="bold" />
 
+    <es.ebano.training.GraficaEvalView
+        android:id="@+id/grafica"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnRevisar"
+        style="@style/BotonPrincipal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
     <ScrollView
         android:id="@+id/scrollInforme"
         android:layout_width="match_parent"

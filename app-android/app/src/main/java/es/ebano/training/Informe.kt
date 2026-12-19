@@ -49,13 +49,31 @@ object Informe {
         val imprecisiones = mios.count { it.clasificacion == "imprecisión" }
         // la barra y la precisión se miden en los dos lados; las notas y marcas, solo en las tuyas
         val precisionRival = if (jugador == Side.WHITE) r.precisionNegras else r.precisionBlancas
-        sb.appendLine("**$yo (tú)** · ${mios.size} jugadas · precisión **${miPrecision.toInt()} %**")
+        fun pct(v: Double?) = if (v == null) "—" else "${v.toInt()} %"
+        val exactitudMia = if (jugador == Side.WHITE) r.exactitudBlancas else r.exactitudNegras
+        val exactitudRival = if (jugador == Side.WHITE) r.exactitudNegras else r.exactitudBlancas
+        val acplMio = if (jugador == Side.WHITE) r.acplBlancas else r.acplNegras
+        val acplRival = if (jugador == Side.WHITE) r.acplNegras else r.acplBlancas
+        val fasesMias = if (jugador == Side.WHITE) r.exactitudFaseBlancas else r.exactitudFaseNegras
+        val fasesRival = if (jugador == Side.WHITE) r.exactitudFaseNegras else r.exactitudFaseBlancas
+
+        sb.appendLine("**$yo (tú)** · ${mios.size} jugadas · precisión **${exactitudMia.toInt()} %**")
         sb.appendLine("· $imprecisiones imprecisiones · ${errores.size} errores · ${graves.size} graves")
+        sb.appendLine("· pérdida media **$acplMio centipeones**")
+        if (fasesMias.isNotEmpty()) {
+            sb.appendLine("· apertura ${pct(fasesMias["apertura"])} · medio juego " +
+                "${pct(fasesMias["medio juego"])} · final ${pct(fasesMias["final"])}")
+        }
         sb.appendLine()
-        sb.appendLine("**$rival** · ${suyos.size} jugadas · precisión ${precisionRival.toInt()} %")
+        sb.appendLine("**$rival** · ${suyos.size} jugadas · precisión ${exactitudRival.toInt()} %")
         sb.appendLine("· ${suyos.count { it.clasificacion == "imprecisión" }} imprecisiones · " +
             "${suyos.count { it.clasificacion == "error" || it.clasificacion == "error grave" }} errores · " +
             "${suyos.count { it.clasificacion == "error grave" }} graves")
+        sb.appendLine("· pérdida media **$acplRival centipeones**")
+        if (fasesRival.isNotEmpty()) {
+            sb.appendLine("· apertura ${pct(fasesRival["apertura"])} · medio juego " +
+                "${pct(fasesRival["medio juego"])} · final ${pct(fasesRival["final"])}")
+        }
         sb.appendLine()
         sb.appendLine("*Precisión con la fórmula de Lichess, para que los números te suenen. Las marcas " +
             "(!!, ?, ??) solo se ponen en tus jugadas.*")

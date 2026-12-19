@@ -57,8 +57,178 @@ class Analisis(
         val precisionBlancas: Double,
         val precisionNegras: Double,
         val bandoUsuario: Side = Side.WHITE,
-        val precisionUsuario: Double = 0.0
+        val precisionUsuario: Double = 0.0,
+        // --- estadísticas al estilo de Lichess ---
+        val exactitudBlancas: Double = 0.0,
+        val exactitudNegras: Double = 0.0,
+        val acplBlancas: Int = 0,          // pérdida media en centipeones
+        val acplNegras: Int = 0,
+        val faseMedio: Int? = null,        // ply en el que empieza el medio juego
+        val faseFinal: Int? = null,        // ply en el que empieza el final
+        val exactitudFaseBlancas: Map<String, Double> = emptyMap(),
+        val exactitudFaseNegras: Map<String, Double> = emptyMap()
     )
+
+    /**
+     * Lo mismo que hace Lichess en su informe (scalachess/Divider y lila/AccuracyPercent):
+     *  - Divide la partida en apertura / medio juego / final por lo que hay en el tablero.
+     *  - Exactitud global = media entre la media ponderada por volatilidad y la media armónica.
+     *  - Pérdida media en centipeones (ACPL) con las evaluaciones limitadas a ±10 peones.
+     */
+    object Metricas {
+
+        /** Rasgos del tablero que usa Lichess para separar las fases. */
+        data class Rasgo(val mayoresYMenores: Int, val traseraVacia: Boolean, val mezcla: Int)
+
+        data class Division(val medio: Int?, val final: Int?)
+
+        fun rasgo(t: Board): Rasgo {
+            var mm = 0
+            var traseraBlanca = 0
+            var traseraNegra = 0
+            for (sq in Square.values()) {
+                if (sq == Square.NONE) continue
+                val p = t.getPiece(sq) ?: continue
+                if (p == Piece.NONE) continue
+                val tipo = p.pieceType
+                if (tipo != PieceType.PAWN && tipo != PieceType.KING) mm++
+                if (sq.rank == com.github.bhlangonijr.chesslib.Rank.RANK_1 && p.pieceSide == Side.WHITE) traseraBlanca++
+                if (sq.rank == com.github.bhlangonijr.chesslib.Rank.RANK_8 && p.pieceSide == Side.BLACK) traseraNegra++
+            }
+            return Rasgo(mm, traseraBlanca < 4 || traseraNegra < 4, mezcla(t))
+        }
+
+        /** Peones repartidos de cualquier manera (calco de mixedness de scalachess). */
+        private fun mezcla(t: Board): Int {
+            var acc = 0
+            for (y in 0..6) {
+                for (x in 0..6) {
+                    var w = 0
+                    var b = 0
+                    for (dy in 0..1) for (dx in 0..1) {
+                        val casilla = Square.values()[((y + dy) * 8) + (x + dx)]
+                        val p = t.getPiece(casilla) ?: continue
+                        if (p == Piece.NONE) continue
+                        if (p.pieceSide == Side.WHITE) w++ else b++
+                    }
+                    acc += puntuacion(y + 1, w, b)
+                }
+            }
+            return acc
+        }
+
+        private fun puntuacion(y: Int, white: Int, black: Int): Int = when (white) {
+            0 -> when (black) {
+                1 -> 1 + y
+                2 -> if (y < 6) 2 + (6 - y) else 0
+                3 -> if (y < 7) 3 + (7 - y) else 0
+                4 -> if (y < 7) 3 + (7 - y) else 0
+                else -> 0
+            }
+            1 -> when (black) {
+                0 -> 1 + (8 - y)
+                1 -> 5 + Math.abs(4 - y)
+                2 -> 4 + (7 - y)
+                3 -> 5 + (7 - y)
+                else -> 0
+            }
+            2 -> when (black) {
+                0 -> if (y > 2) 2 + (y - 2) else 0
+                1 -> 4 + (y - 1)
+                2 -> 7
+                else -> 0
+            }
+            3 -> when (black) {
+                0 -> if (y > 1) 3 + (y - 1) else 0
+                1 -> 5 + (y - 1)
+                else -> 0
+            }
+            4 -> when (black) {
+                0 -> if (y > 1) 3 + (y - 1) else 0
+                else -> 0
+            }
+            else -> 0
+        }
+
+        /** Índices en plies (1..n) donde empiezan el medio juego y el final, o null si no llegan. */
+        fun dividir(rasgos: List<Rasgo>): Division {
+            val iMedio = rasgos.indexOfFirst { it.mayoresYMenores <= 10 || it.traseraVacia || it.mezcla > 150 }
+            if (iMedio < 0) return Division(null, null)
+            val iFinal = rasgos.indexOfFirst { it.mayoresYMenores <= 6 }
+            val medio = iMedio + 1
+            val fin = if (iFinal >= 0 && iFinal + 1 > medio) iFinal + 1 else null
+            return Division(medio, fin)
+        }
+
+        fun fase(ply: Int, d: Division): String = when {
+            d.medio == null -> "apertura"          // la partida no llegó a salir de la apertura
+            ply < d.medio -> "apertura"
+            d.final != null && ply >= d.final -> "final"
+            else -> "medio juego"
+        }
+
+        /**
+         * Exactitud de un bando al estilo de Lichess: media entre la media ponderada por lo que
+         * se movía la evaluación alrededor de cada jugada y la media armónica de las jugadas.
+         * [ganancias] son las probabilidades de ganar de las blancas en cada posición (0 = inicial).
+         */
+        fun exactitud(colores: List<Side>, ganancias: List<Double>, lado: Side): Double? {
+            val n = colores.size
+            if (n == 0 || ganancias.size != n + 1) return null
+            val ventana = ((ganancias.size - 1) / 10).coerceIn(2, 8).coerceAtMost(ganancias.size)
+            val relleno = (minOf(ventana, ganancias.size) - 2).coerceAtLeast(0)
+            val primera = ganancias.take(ventana)
+            val ventanas = ArrayList<List<Double>>()
+            repeat(relleno) { ventanas.add(primera) }
+            for (i in 0..ganancias.size - ventana) ventanas.add(ganancias.subList(i, i + ventana))
+            val pesos = DoubleArray(n) { i ->
+                desviacion(ventanas.getOrElse(i) { primera }).coerceIn(0.5, 12.0)
+            }
+
+            val exactitudes = ArrayList<Double>()
+            val conPeso = ArrayList<Double>()
+            for (i in 0 until n) {
+                if (colores[i] != lado) continue
+                val antes = ganancias[i]
+                val despues = ganancias[i + 1]
+                val perdida = if (lado == Side.WHITE) antes - despues else despues - antes
+                exactitudes.add(precision(perdida))
+                conPeso.add(precision(perdida) * pesos[i])
+            }
+            if (exactitudes.isEmpty()) return null
+            val sumaPesos = pesos.sumOf { it } // solo para dimensión
+            val totalPeso = (0 until n).filter { colores[it] == lado }.sumOf { pesos[it] }
+            val ponderada = if (totalPeso > 0) conPeso.sum() / totalPeso else exactitudes.average()
+            val armónica = armonica(exactitudes)
+            return ((ponderada + armónica) / 2).coerceIn(0.0, 100.0)
+        }
+
+        private fun armonica(v: List<Double>): Double {
+            val validas = v.filter { it > 0 }
+            if (validas.isEmpty()) return 0.0
+            return validas.size / validas.sumOf { 1.0 / it }
+        }
+
+        private fun desviacion(v: List<Double>): Double {
+            if (v.size < 2) return 0.0
+            val m = v.average()
+            return Math.sqrt(v.sumOf { (it - m) * (it - m) } / v.size)
+        }
+
+        /** Pérdida media en centipeones de un bando (ACPL), como Lichess. */
+        fun acpl(cps: List<Int>, colores: List<Side>, lado: Side): Int {
+            if (cps.size != colores.size + 1) return 0
+            val diffs = ArrayList<Int>()
+            for (i in colores.indices) {
+                if (colores[i] != lado) continue
+                val a = cps[i].coerceIn(-1000, 1000)
+                val b = cps[i + 1].coerceIn(-1000, 1000)
+                val perdida = if (lado == Side.WHITE) a - b else b - a
+                diffs.add(perdida.coerceAtLeast(0))
+            }
+            return if (diffs.isEmpty()) 0 else Math.round(diffs.average()).toInt()
+        }
+    }
 
     fun ejecutar(progreso: (Int, Int) -> Unit = { _, _ -> }): Resultado {
         val linea = partida.lineaPrincipal
@@ -66,6 +236,7 @@ class Analisis(
         val jugadas = ArrayList<Eval>()
         val evaluaciones = ArrayList<Int>()
         val delUsuario = ArrayList<Eval>()
+        val rasgos = ArrayList<Metricas.Rasgo>()
 
         // centipeones de la posición, desde el punto de vista del ALUMNO
         var cpUsuario: Int? = null
@@ -75,7 +246,6 @@ class Analisis(
             val ev = motor.evaluar(partida.inicio)
             cpUsuario = cpDesde(ev, bandoUsuario)      // el motor da centipeones de las blancas
             evalInicial = fromWhite(cpUsuario, bandoUsuario)
-            evaluaciones.add(evalInicial)
         }
 
         for ((i, nodo) in linea.withIndex()) {
@@ -88,6 +258,7 @@ class Analisis(
                 // pero no lleva nota, ni marca, ni entra en la precisión del alumno
                 val cpAntes = cpUsuario ?: 0
                 tablero.doMove(nodo.jugada!!)
+                rasgos.add(Metricas.rasgo(tablero))
                 val cpDespues = when {
                     tablero.isMated -> if (tablero.sideToMove == bandoUsuario) -MATE else MATE
                     tablero.isDraw || tablero.isStaleMate -> 0
@@ -129,10 +300,7 @@ class Analisis(
             val cpPv2 = pv2?.let { cpDesde(it, bandoUsuario) }
             cpUsuario = cpPv1
 
-            if (i == 0) {
-                evalInicial = fromWhite(cpPv1, bandoUsuario)
-                if (evaluaciones.isEmpty()) evaluaciones.add(evalInicial)
-            }
+            if (i == 0) evalInicial = fromWhite(cpPv1, bandoUsuario)
 
             val cpAntesBlancas = fromWhite(cpPv1, bandoUsuario)
             val uciHecha = nodo.jugada?.toString() ?: ""
@@ -143,6 +311,7 @@ class Analisis(
             val fenAntes = antesBoard.fen
             val materialAntes = materialDe(tablero, bandoUsuario)
             tablero.doMove(nodo.jugada!!)
+            rasgos.add(Metricas.rasgo(tablero))
 
             // ---- nota de después: sin llamar al motor si la jugada era de las dos mejores ----
             val cpDespues: Int = when {
@@ -214,18 +383,60 @@ class Analisis(
         // la barra necesita una nota por media jugada; el último tramo del rival se rellena con la última
         while (evaluaciones.size < linea.size) evaluaciones.add(evaluaciones.lastOrNull() ?: 0)
 
+        // ---- fases al estilo de Lichess: apertura / medio juego / final ----
+        val division = Metricas.dividir(rasgos)
+        for (k in jugadas.indices) {
+            val nueva = Metricas.fase(k + 1, division)
+            if (nueva != jugadas[k].fase) jugadas[k] = jugadas[k].copy(fase = nueva)
+        }
+
         val blancas = jugadas.filter { it.color == Side.WHITE }
         val negras = jugadas.filter { it.color == Side.BLACK }
         fun media(l: List<Eval>) = if (l.isEmpty()) 0.0 else l.sumOf { it.precision } / l.size
+
+        val colores = jugadas.map { it.color }
+        val cps = ArrayList<Int>()
+        cps.add(evalInicial)
+        cps.addAll(evaluaciones.take(jugadas.size))
+        while (cps.size < jugadas.size + 1) cps.add(cps.lastOrNull() ?: 0)
+        val ganancias = cps.map { ganancia(it) }
+
+        val exactitudB = Metricas.exactitud(colores, ganancias, Side.WHITE)
+        val exactitudN = Metricas.exactitud(colores, ganancias, Side.BLACK)
+        val exactitudU = Metricas.exactitud(colores, ganancias, bandoUsuario)
+
+        // exactitud por fase (solo si la partida tiene medio juego, como hace Lichess)
+        val porFaseB = HashMap<String, Double>()
+        val porFaseN = HashMap<String, Double>()
+        if (division.medio != null) {
+            for (f in listOf("apertura", "medio juego", "final")) {
+                val idx = jugadas.indices.filter { jugadas[it].fase == f }
+                if (idx.isEmpty()) continue
+                val desde = idx.first()
+                val hasta = idx.last() + 1
+                val coloresFase = colores.subList(desde, hasta)
+                val ganFase = ganancias.subList(desde, hasta + 1)
+                Metricas.exactitud(coloresFase, ganFase, Side.WHITE)?.let { porFaseB[f] = it }
+                Metricas.exactitud(coloresFase, ganFase, Side.BLACK)?.let { porFaseN[f] = it }
+            }
+        }
 
         return Resultado(
             jugadas = jugadas,
             evaluaciones = evaluaciones,
             evalInicial = evalInicial,
-            precisionBlancas = media(blancas),
-            precisionNegras = media(negras),
+            precisionBlancas = exactitudB ?: media(blancas),
+            precisionNegras = exactitudN ?: media(negras),
             bandoUsuario = bandoUsuario,
-            precisionUsuario = media(delUsuario)
+            precisionUsuario = exactitudU ?: media(delUsuario),
+            exactitudBlancas = exactitudB ?: media(blancas),
+            exactitudNegras = exactitudN ?: media(negras),
+            acplBlancas = Metricas.acpl(cps, colores, Side.WHITE),
+            acplNegras = Metricas.acpl(cps, colores, Side.BLACK),
+            faseMedio = division.medio,
+            faseFinal = division.final,
+            exactitudFaseBlancas = porFaseB,
+            exactitudFaseNegras = porFaseN
         )
     }
 
@@ -326,8 +537,10 @@ class Analisis(
             return 50 + 50 * (2 / (1 + exp(-0.00368208 * c)) - 1)
         }
 
+        /** Exactamente la de Lichess (AccuracyPercent.scala): el +1 es el bonus por incertidumbre. */
         fun precision(pierde: Double): Double {
-            val a = 103.1668 * exp(-0.04354 * pierde.coerceAtLeast(0.0)) - 3.1669
+            if (pierde <= 0.0) return 100.0
+            val a = 103.1668100711649 * exp(-0.04354415386753951 * pierde) - 3.166924740191411 + 1
             return a.coerceIn(0.0, 100.0)
         }
 

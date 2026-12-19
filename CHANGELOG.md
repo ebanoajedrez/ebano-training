@@ -3,6 +3,26 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.63.0 — 19 de diciembre de 2026 · Gráfica de evaluación y porcentajes como Lichess
+
+- **Gráfica de evaluación en el informe**, como la del análisis de Lichess: la probabilidad de ganar
+  de las blancas a lo largo de la partida, con el área clara cuando va ganando el blanco y oscura
+  cuando el negro, la línea naranja de la evaluación y las tres fases (apertura · medio juego · final)
+  separadas por líneas con su nombre. **Tocando la gráfica se va a esa jugada** del análisis.
+- **Porcentajes por jugador**: precisión global, **precisión por fase** (apertura / medio juego /
+  final) y **pérdida media en centipeones** (ACPL), además de imprecisiones, errores y errores graves.
+- **Fórmulas y cortes calcados de Lichess** (su `AccuracyPercent.scala` y `scalachess/Divider.scala`):
+  - El +1 de bonificación por incertidumbre en la exactitud de cada jugada.
+  - Exactitud global = media entre la media ponderada por volatilidad y la media armónica.
+  - Fases según piezas menores y mayores que quedan, trasera desarrollada y peones dispersos.
+  - ACPL con las evaluaciones limitadas a ±10 peones.
+- **Botón «Revisar mis errores (blancas/negras)»**: salta a tu peor error y te deja el análisis puesto
+  en esa jugada para repasarlo.
+- **Arreglado de paso**: la lista de evaluaciones iba desfasada una jugada (llevaba la inicial dentro),
+  así que la barra y la gráfica estaban corridas; ahora cada evaluación corresponde a su jugada.
+- **Cinco pruebas nuevas** de las métricas (partida perfecta, error grave, ACPL, corte de fases,
+  tablero tras la apertura): 51 en verde.
+
 ## 0.62.11 — 8 de diciembre de 2026 · Precisión de verdad y PGN que abre en cualquier sitio
 
 - **La precisión estaba mal calculada**: se le pasaban centipeones a la fórmula de Lichess, que los

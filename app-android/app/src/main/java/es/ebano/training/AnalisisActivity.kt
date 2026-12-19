@@ -28,6 +28,7 @@ class AnalisisActivity : Activity() {
     private var resultado: Analisis.Resultado? = null
     private var informe = ""
     private var pgnAnotado = ""
+    private val CODIGO_INFORME = 4712
     private var jugador = Side.WHITE
     private var bandoPreguntado = false
 
@@ -527,12 +528,38 @@ class AnalisisActivity : Activity() {
             return
         }
         val nombre = (cabeceras["White"] ?: "partida") + "-" + (cabeceras["Date"] ?: "informe")
-        startActivity(
-            Intent(this, InformeActivity::class.java)
-                .putExtra("informe", informe)
-                .putExtra("pgn", pgnAnotado)
-                .putExtra("nombre", nombre)
-        )
+        val i = Intent(this, InformeActivity::class.java)
+            .putExtra("informe", informe)
+            .putExtra("pgn", pgnAnotado)
+            .putExtra("nombre", nombre)
+        val r = resultado
+        if (r != null) {
+            // datos de la gráfica: probabilidad de ganar de las blancas en cada posición
+            val cps = ArrayList<Int>()
+            cps.add(r.evalInicial)
+            cps.addAll(r.evaluaciones.take(r.jugadas.size))
+            while (cps.size < r.jugadas.size + 1) cps.add(cps.lastOrNull() ?: 0)
+            i.putExtra("ganancias", DoubleArray(cps.size) { Analisis.ganancia(cps[it]) })
+            i.putExtra("medio", r.faseMedio ?: 0)
+            i.putExtra("final", r.faseFinal ?: 0)
+            i.putExtra("yoBlancas", jugador == Side.WHITE)
+            // los errores del alumno, del peor al menos, en plies (1..n)
+            val errores = r.jugadas.mapIndexedNotNull { k, j ->
+                if (j.color == jugador && (j.clasificacion == "error" || j.clasificacion == "error grave")) {
+                    (k + 1) to j.pierde
+                } else null
+            }.sortedByDescending { it.second }.map { it.first }
+            i.putExtra("errores", errores.toIntArray())
+        }
+        startActivityForResult(i, CODIGO_INFORME)
+    }
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == CODIGO_INFORME && resultCode == RESULT_OK) {
+            val ply = data?.getIntExtra("irAPly", -1) ?: -1
+            if (ply >= 0) irAPly(ply)
+        }
     }
 
     override fun onDestroy() {
