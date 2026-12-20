@@ -25,7 +25,9 @@ object Informe {
         val gano = (resultado == "1-0" && jugador == Side.WHITE) || (resultado == "0-1" && jugador == Side.BLACK)
 
         // a partir de medio peón perdido, para que la lista no llene de ruido
+        // los tres que más costaron, pero enseñados en el orden en que se jugaron
         val peores = mios.sortedByDescending { it.pierde }.filter { it.pierde >= 50 }.take(3)
+            .sortedBy { it.numero }
         val buenas = mios.count { it.clasificacion == "buena" }
         val brillantes = mios.count { it.clasificacion == "brillante" }
         val grandes = mios.count { it.clasificacion == "gran jugada" }
@@ -158,7 +160,8 @@ object Informe {
         gano: Boolean
     ): String = when {
         graves.isNotEmpty() ->
-            "La partida se decidió en la jugada ${graves.first().numero}: un error grave cambió el signo. " +
+            "La partida se decidió en la jugada ${graves.maxByOrNull { it.pierde }!!.numero}: " +
+                "un error grave cambió el signo. " +
                 "Tu precisión fue del ${miPrecision.toInt()} %."
         gano -> "Partida controlada: ${miPrecision.toInt()} % de precisión y ningún error grave."
         miPrecision >= 70 ->

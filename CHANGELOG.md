@@ -3,6 +3,18 @@
 Todo lo que cambia en ÉbanoTraining, de lo más nuevo a lo más viejo. Las versiones publicadas están
 en [Releases](https://github.com/ebanoajedrez/ebano-training/releases).
 
+## 0.63.1 — 20 de diciembre de 2026 · Barra de fases (A · M · F) e informe en orden
+
+- **Barra de fases en la gráfica**: encima de la curva hay tres tramos con su letra y su nombre
+  — **A · Apertura**, **M · Medio juego** y **F · Final** — cada uno con su color, y líneas
+  verticales que cortan la curva donde empieza cada fase. Si un tramo es muy corto se queda en la
+  letra (F). Las partidas que no salen de la apertura muestran un solo tramo: A · Apertura.
+- **El informe va en orden de jugada**: los tres momentos que más costaron salen ahora por el orden
+  en que se jugaron (primero el que vino antes), no del peor al menos malo; igual que el resto de
+  listas. La frase «la partida se decidió en la jugada…» usa el error grave más gordo.
+- Comprobado en el emulador con una partida de 32 jugadas: A · Apertura hasta la 11, M · Medio
+  juego hasta la 29 y F · Final en las últimas; precisión 97 % / 98 % y 6 centipeones de pérdida.
+
 ## 0.63.0 — 19 de diciembre de 2026 · Gráfica de evaluación y porcentajes como Lichess
 
 - **Gráfica de evaluación en el informe**, como la del análisis de Lichess: la probabilidad de ganar
